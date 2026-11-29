@@ -141,7 +141,10 @@ build actually works first.
   `{% if %}` checks on `subscriber.tags`, and the email is saved as a Buttondown
   **draft** with the archive disabled and the `classic` template. It refuses to
   create a second email with the same week subject (`--replace` overwrites a
-  draft). The workflow runs it on Mondays after the deploy, with the
+  draft). A Sunday calendar date uses the coming Monday for the subject and the
+  "next two weeks" window; "new this week" is first seen in the 7 days ending
+  that Sunday. The workflow creates the draft on Sunday evening after the deploy
+  (Monday's daily run is a fallback), with the
   `BUTTONDOWN_API_KEY` secret (skips if the secret is missing).
 - Size: Gmail clips emails over ~102 KB, and a reader with no filters gets every
   row. "New this week" is always one-line rows; the top section uses the fullest

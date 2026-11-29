@@ -19,10 +19,18 @@ on:
     # Deliberately ahead of the n8n social workflow's 08:00 run, so its morning post
     # draws on a feed refreshed the same morning rather than the previous run's.
     - cron: "0 5 * * *"
+    # Sunday evening run (17:40 UTC = 18:40 CET / 19:40 CEST): the full refresh, then
+    # the weekly digest draft, ready for the owner to send on Monday morning.
+    # Staggered after France (17:00 UTC) and Germany (17:20 UTC).
+    - cron: "40 17 * * 0"
   workflow_dispatch:
     inputs:
       deploy_only:
         description: "Skip research; just build and deploy what's on main"
+        type: boolean
+        default: false
+      force_digest:
+        description: "Build the weekly Buttondown digest DRAFT now (does not send)"
         type: boolean
         default: false
 
@@ -247,18 +255,33 @@ jobs:
           git --work-tree=dist commit -m "Deploy: daily refresh $(date -u +%Y-%m-%d)"
           git push origin HEAD:gh-pages --force
 
-      - name: Create the weekly digest draft (Mondays)
+      - name: Create the weekly digest draft (Sunday evening, Monday fallback)
         # Runs after the deploy so every event link in the email already works.
-        # Saves a DRAFT in Buttondown (newsletter "swissdataevents") from events first
-        # seen in the last 7 days; Marcin reviews and sends it from the dashboard.
-        # Skips on other days, and when the secret is not set yet.
+        # Saves a DRAFT in Buttondown (newsletter "swissdataevents"): next two weeks
+        # from Monday, plus events first seen in the 7 days ending Sunday. The owner
+        # reviews and sends it from the dashboard.
+        # Primary run: Sunday evening. Monday's daily run is a fallback (same subject,
+        # no second draft). force_digest runs it on any day, including deploy-only.
+        # Skips when the secret is not set yet.
         # The deploy step left the refreshed files in the working tree, so the
         # script reads this run's src/data/events.json.
         env:
           BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}
         run: |
-          if [ "$(date -u +%u)" != "1" ] || [ "${{ inputs.deploy_only }}" = "true" ]; then
-            echo "Not Monday (or deploy-only run), so no digest."
+          force="${{ inputs.force_digest }}"
+          deploy_only="${{ inputs.deploy_only }}"
+          dow="$(date -u +%u)"
+          if [ -z "$BUTTONDOWN_API_KEY" ]; then
+            echo "BUTTONDOWN_API_KEY is not set: no digest."
+            exit 0
+          fi
+          if [ "$force" = "true" ]; then
+            echo "force_digest: building the weekly digest draft."
+          elif [ "$deploy_only" = "true" ]; then
+            echo "Deploy-only run without force_digest: no digest."
+            exit 0
+          elif [ "$dow" != "7" ] && [ "$dow" != "1" ]; then
+            echo "Not Sunday or Monday: no digest."
             exit 0
           fi
           node scripts/build-digest.mjs

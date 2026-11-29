@@ -27,6 +27,7 @@ import {
 	cityTag,
 	formatTag,
 } from '../src/lib/newsletter.mjs';
+import { addDays, isoWeek, resolveDigestDates } from './lib/digest-date.mjs';
 
 const SITE_URL = 'https://swissdataevents.ch';
 const API = 'https://api.buttondown.com/v1';
@@ -40,21 +41,15 @@ const args = Object.fromEntries(
 const dryRun = Boolean(args['dry-run']);
 const days = Number(args.days ?? 7);
 const ahead = Number(args.ahead ?? 14);
-const today = args.today ?? new Date().toISOString().slice(0, 10);
-
-const addDays = (iso, n) => {
-	const d = new Date(`${iso}T00:00:00Z`);
-	d.setUTCDate(d.getUTCDate() + n);
-	return d.toISOString().slice(0, 10);
-};
-
-function isoWeek(iso) {
-	const d = new Date(`${iso}T00:00:00Z`);
-	const day = d.getUTCDay() || 7;
-	d.setUTCDate(d.getUTCDate() + 4 - day);
-	const yearStart = new Date(Date.UTC(d.getUTCFullYear(), 0, 1));
-	return { week: Math.ceil(((d - yearStart) / 86400000 + 1) / 7), year: d.getUTCFullYear() };
-}
+const calendarDate = args.today ?? new Date().toISOString().slice(0, 10);
+const { weekStart, sunday, since, horizon, from } = resolveDigestDates(calendarDate, {
+	days,
+	ahead,
+	from: args.from,
+});
+// Subject and the "next two weeks" window use the Monday; "new this week"
+// uses the 7 days ending the Sunday before that Monday.
+const today = weekStart;
 
 // ---- Pick the events --------------------------------------------------------
 
@@ -63,15 +58,13 @@ function isoWeek(iso) {
 //   2. "New this week": first seen in the last `days` days, later than section 1.
 // An event never shows twice: new events inside the two weeks stay in section 1
 // and get the site's red "new" dot there.
-const since = addDays(today, -days); // exclusive
-const horizon = addDays(today, ahead - 1); // inclusive
-// --from drops events already over by then (e.g. --from=2026-11-10 when the
-// draft goes out on Tuesday). It doesn't change the week or the "new" window.
-const from = args.from ?? today;
+// --from drops events already over by then (e.g. --from=2026-12-01 when the
+// draft goes out late). It doesn't change the week or the "new" window.
+// since / horizon / from come from resolveDigestDates above.
 const upcoming = JSON.parse(readFileSync('src/data/events.json', 'utf8'))
 	.filter((e) => (e.endDate ?? e.date) >= from)
 	.sort((a, b) => a.date.localeCompare(b.date) || a.title.localeCompare(b.title));
-const isNew = (e) => e.firstSeen > since && e.firstSeen <= today;
+const isNew = (e) => e.firstSeen > since && e.firstSeen <= sunday;
 // Already running counts only for short events (a conference's last day), not
 // long series that started weeks ago.
 const startsSoon = (e) => e.date >= from || addDays(e.date, 7) >= (e.endDate ?? e.date);
