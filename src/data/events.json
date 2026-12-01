@@ -3878,5 +3878,88 @@
     "source": "databash.live",
     "blurb": "Free full-day online conference on the Microsoft data platform, streamed live on YouTube. Organised by an international volunteer crew since 2022; contact and president is Zurich-based Microsoft MVP Kay Sauter.",
     "firstSeen": "2026-12-01"
+  },
+  {
+    "id": "fabric-user-group-zurich-89th-2026",
+    "title": "Fabric User Group Zürich #89 — Synapse and Fabric Under One Roof",
+    "date": "2026-12-03",
+    "endDate": "2026-12-03",
+    "time": "17:00",
+    "city": "Online (CH)",
+    "format": "Webinar",
+    "topics": [
+      "Microsoft Fabric",
+      "Data platform",
+      "Microsoft ecosystem"
+    ],
+    "organiser": "Microsoft Fabric User Group Switzerland",
+    "cost": "Free",
+    "url": "https://www.meetup.com/microsoft-fabric-user-group-switzerland/events/317663174/",
+    "source": "meetup.com",
+    "blurb": "Monthly online session of the Swiss Fabric user group: Denis Selimovic on what's new in Fabric, then Simeon Mendgen on running the Dragonfly self-service data mesh platform across both Azure Synapse and Microsoft Fabric.",
+    "firstSeen": "2026-12-01"
+  },
+  {
+    "id": "ai-in-food-eth-zurich-2026",
+    "title": "AI in Food",
+    "date": "2026-12-02",
+    "endDate": "2026-12-02",
+    "time": "09:30–12:00",
+    "city": "Zurich",
+    "venue": "ETH Zürich Hauptgebäude, Rämistrasse 101 (room HG F 26.3)",
+    "format": "Workshop",
+    "topics": [
+      "Applied AI",
+      "AI for science",
+      "Data governance"
+    ],
+    "organiser": "ETH Zürich World Food System Center, with Swiss Food & Nutrition Valley",
+    "cost": "Free",
+    "url": "https://www.eventbrite.ch/e/ai-in-food-tickets-2002116885500",
+    "source": "eventbrite.ch",
+    "blurb": "Morning workshop in English bringing academia, AI research, industry, venture capital and startups together on where AI already adds value in food and agricultural research, which research bottlenecks it could unblock, and the open questions around data ownership, scientific integrity and transparency.",
+    "firstSeen": "2026-12-01"
+  },
+  {
+    "id": "aws-reinvent-recap-lausanne-2026",
+    "title": "AWS re:Invent re:Cap 2026 — Lausanne",
+    "date": "2026-12-15",
+    "endDate": "2026-12-15",
+    "time": "17:30–21:30",
+    "city": "Lausanne",
+    "venue": "Digicomp Academy Suisse Romande, Av. de la Gare 50",
+    "format": "Meetup",
+    "topics": [
+      "Cloud",
+      "Data platform",
+      "Applied AI"
+    ],
+    "organiser": "AWS Swiss User Group – Lausanne",
+    "cost": "Free",
+    "url": "https://www.meetup.com/aws-swiss-user-group-lausanne/events/317605811/",
+    "source": "meetup.com",
+    "blurb": "The Geneva and Lausanne AWS communities walk through the announcements from re:Invent 2026 and what they mean in practice, closing with a quiz and an apéro.",
+    "firstSeen": "2026-12-01"
+  },
+  {
+    "id": "drupal-zurich-agentic-cms-december-2026",
+    "title": "Drupal Zurich Meetup — Agentic CMS Use Cases",
+    "date": "2026-12-15",
+    "endDate": "2026-12-15",
+    "time": "18:00–21:00",
+    "city": "Zurich",
+    "venue": "Liip AG, Limmatstrasse 183",
+    "format": "Meetup",
+    "topics": [
+      "AI agents",
+      "Applied AI",
+      "Web platforms"
+    ],
+    "organiser": "Drupal Switzerland",
+    "cost": "Free",
+    "url": "https://www.meetup.com/drupal-switzerland/events/317616233/",
+    "source": "meetup.com",
+    "blurb": "In-person evening on Drupal and AI, opening with Dan Lemon of amazee.io on how teams are wiring AI into their Drupal setups, followed by open talk slots and a walk to the Europaallee Christmas market.",
+    "firstSeen": "2026-12-01"
   }
 ]
