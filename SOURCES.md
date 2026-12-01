@@ -51,6 +51,7 @@ adding a source here means "check this for leads," not "trust it blindly."
 - panoramai.ch
 - digitalswitzerland.com
 - swissdataalliance.ch
+- databash.live — DATA BASH, free annual online Microsoft Data Platform conference (volunteer crew; contact/president is Zurich-based Microsoft MVP Kay Sauter)
 
 ## General aggregators
 

@@ -3943,5 +3943,24 @@
     "source": "eventbrite.ch",
     "blurb": "Half-day symposium of the Zug Institute for Blockchain Research bringing academia, industry and government together on AI and society — where the technology is headed, the regulatory and security questions it raises, and how it is reshaping work and daily life; opened by Zug cantonal government member Heinz Tännler.",
     "firstSeen": "2026-11-30"
+  },
+  {
+    "id": "data-bash-2026",
+    "title": "DATA BASH 2026",
+    "date": "2026-12-05",
+    "endDate": "2026-12-05",
+    "time": "09:00–17:00",
+    "city": "Online (CH)",
+    "format": "Conference",
+    "topics": [
+      "Microsoft ecosystem",
+      "Data platform"
+    ],
+    "organiser": "DATA BASH",
+    "cost": "Free",
+    "url": "https://databash.live/",
+    "source": "databash.live",
+    "blurb": "Free full-day online conference on the Microsoft data platform, streamed live on YouTube. Organised by an international volunteer crew since 2022; contact and president is Zurich-based Microsoft MVP Kay Sauter.",
+    "firstSeen": "2026-12-01"
   }
 ]
