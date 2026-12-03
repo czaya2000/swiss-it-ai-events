@@ -6300,6 +6300,26 @@
     "firstSeen": "2026-11-07"
   },
   {
+    "id": "hack-apertus-onsite-zurich-2026",
+    "title": "Hack Apertus — Onsite Hackathon Zurich",
+    "date": "2026-11-27",
+    "endDate": "2026-11-28",
+    "city": "Zurich",
+    "venue": "AI Startup Center, Technopark Zürich",
+    "format": "Workshop",
+    "topics": [
+      "Open-source LLMs",
+      "Hackathon",
+      "Applied AI"
+    ],
+    "organiser": "AI Startup Center",
+    "cost": "Not listed",
+    "url": "https://ai-startup-center.com/hack-apertus-onsite-hackathon/",
+    "source": "ai-startup-center.com",
+    "blurb": "The on-site leg of the national Apertus hackathon: build on the open Apertus 8B model, strengthen its multilingual abilities and ship applications for private- and public-sector problems, with everything released as Open Commons.",
+    "firstSeen": "2026-09-21"
+  },
+  {
     "id": "sdsc-ai-insights-chief-executives-2026",
     "title": "AI Insights for Chief Executives",
     "date": "2026-11-27",
@@ -6340,5 +6360,67 @@
     "source": "meetup.com",
     "blurb": "Two short talks for the Zurich web community: driving and customising the Omarchy desktop with AI agents and its plugin ecosystem, and a live demo of Gordon, a food app that generates recipes and compares prices across Swiss supermarkets.",
     "firstSeen": "2026-11-19"
+  },
+  {
+    "id": "hack-apertus-zurich-finals-2026",
+    "title": "Hack Apertus — Zurich Finals",
+    "date": "2026-11-28",
+    "endDate": "2026-11-28",
+    "time": "17:00–21:30",
+    "city": "Zurich",
+    "venue": "AI Startup Center, Technopark Zürich, Technoparkstrasse 1",
+    "format": "Conference",
+    "topics": [
+      "Open-source LLMs",
+      "Sovereign AI",
+      "Applied AI"
+    ],
+    "organiser": "aiLights Association",
+    "cost": "Free (registration required)",
+    "url": "https://luma.com/w9u4ksog",
+    "source": "kinewsletter.ch",
+    "blurb": "The public closing evening of the Zurich leg of Hack Apertus: the six best teams pitch prototypes built on Switzerland’s open Apertus model, with a fireside chat with Phoeniqs, local partner introductions and an award ceremony.",
+    "firstSeen": "2026-11-14"
+  },
+  {
+    "id": "saic-build-your-own-ai-assistant-geneva-2026",
+    "title": "Build Your Own AI Personal Assistant: No Coding Needed",
+    "date": "2026-11-28",
+    "endDate": "2026-11-28",
+    "time": "10:30–14:30",
+    "city": "Geneva",
+    "venue": "Exponent, Quai du Seujet 12 (1st floor)",
+    "format": "Workshop",
+    "topics": [
+      "Applied AI",
+      "AI assistants",
+      "Hands-on"
+    ],
+    "organiser": "Switzerland AI Community",
+    "cost": "CHF 70 early bird, CHF 100 standard",
+    "url": "https://luma.com/i1oz28oe",
+    "source": "switzerland-ai.com",
+    "blurb": "A beginner-friendly Saturday workshop where you set up a personal AI assistant on your own laptop and learn to message it from your phone, with no coding required.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "coffee-and-prompt-013-geneva-2026",
+    "title": "Coffee & Prompt #013",
+    "date": "2026-11-29",
+    "endDate": "2026-11-29",
+    "city": "Geneva",
+    "venue": "Exponent, Quai du Seujet 12",
+    "format": "Meetup",
+    "topics": [
+      "Applied AI",
+      "AI community",
+      "Coworking"
+    ],
+    "organiser": "Switzerland AI Community",
+    "cost": "Not listed (registration required)",
+    "url": "https://luma.com/on72npj4",
+    "source": "switzerland-ai.com",
+    "blurb": "Relaxed weekend-morning coworking session where builders and AI-curious newcomers work on their own projects, with optional short talks and feedback rounds.",
+    "firstSeen": "2026-11-23"
   }
 ]
