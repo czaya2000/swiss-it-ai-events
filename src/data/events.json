@@ -1,67 +1,5 @@
 [
   {
-    "id": "azure-zurich-ai-infrastructure-night-2026",
-    "title": "Azure Zurich AI Infrastructure Night",
-    "date": "2026-11-30",
-    "endDate": "2026-11-30",
-    "time": "18:00–20:30",
-    "city": "Zurich",
-    "venue": "Digicomp Academy AG, Limmatstrasse 50",
-    "format": "Meetup",
-    "topics": [
-      "Azure",
-      "AI infrastructure",
-      "Microsoft Cloud"
-    ],
-    "organiser": "Microsoft Azure Zürich User Group",
-    "cost": "Free",
-    "url": "https://www.meetup.com/microsoft-azure-zurich-user-group/events/317195691/",
-    "source": "meetup.com",
-    "blurb": "In-person evening at Digicomp on the infrastructure side of running AI workloads on Azure.",
-    "firstSeen": "2026-11-05"
-  },
-  {
-    "id": "ai-for-business-network-learn-grow-zurich-2026-11-30",
-    "title": "AI for Business: Network, Learn & Grow in Zurich",
-    "date": "2026-11-30",
-    "endDate": "2026-11-30",
-    "time": "19:00–22:00",
-    "city": "Zurich",
-    "venue": "ibis Styles Zurich City Center, Stampfenbachstrasse 60",
-    "format": "Networking",
-    "topics": [
-      "AI adoption",
-      "Applied AI",
-      "AI community"
-    ],
-    "organiser": "Financial Network Zurich",
-    "cost": "Ticket required via Eventfrog (some early-bird tickets free; drinks not included)",
-    "url": "https://www.meetup.com/financialnetworkzurich/events/316740071/",
-    "source": "Meetup",
-    "blurb": "A deliberately small room of founders and executives comparing how they actually use AI: an invited talk, then group conversations on what worked, what failed and what they are trying next, followed by open networking.",
-    "firstSeen": "2026-11-06"
-  },
-  {
-    "id": "databricks-executive-roundtable-zurich-2026",
-    "title": "Databricks Executive Roundtable — Data + AI World Tour Zurich",
-    "date": "2026-11-30",
-    "endDate": "2026-11-30",
-    "city": "Zurich",
-    "venue": "Restaurant Haute, Talstrasse 65",
-    "format": "Networking",
-    "topics": [
-      "Databricks",
-      "Data leadership",
-      "AI strategy"
-    ],
-    "organiser": "Databricks",
-    "cost": "Not listed (Executive Program pass, apply to attend)",
-    "url": "https://dataaisummit.databricks.com/flow/db/wt26zrh/regexecforum/page/landing",
-    "source": "databricks.com",
-    "blurb": "An invitation-based dinner and discussion for data and technology executives the evening before the Data + AI World Tour, with a welcome from Databricks leadership and a Swiss customer segment; sessions and speakers are still to be announced.",
-    "firstSeen": "2026-11-09"
-  },
-  {
     "id": "airistoteles-4-hslu-lucerne-2026",
     "title": "AIristoteles 4.0 — Bis dass der Strom uns scheidet",
     "date": "2026-12-01",
@@ -1452,27 +1390,6 @@
     "firstSeen": "2026-11-14"
   },
   {
-    "id": "ai-salon-guardie-e-ladri-bioggio-2026",
-    "title": "AI Salon | Guardie e ladri — Hacker: come attaccano, come difenderci",
-    "date": "2026-11-30",
-    "endDate": "2026-11-30",
-    "time": "17:00–21:00",
-    "city": "Bioggio (Lugano)",
-    "venue": "Acer Europe, Via della Posta 28",
-    "format": "Meetup",
-    "topics": [
-      "Generative AI",
-      "Cybersecurity",
-      "Applied AI"
-    ],
-    "organiser": "AI Salon Ticino, hosted by Acer Europe",
-    "cost": "Free (registration required)",
-    "url": "https://luma.com/78ydatof",
-    "source": "ai-weeks.ch",
-    "blurb": "An Italian- and English-language evening in Ticino on how recent, well-known cyberattacks actually worked and how generative AI is shifting the balance between attackers and defenders, with a social-engineering quiz and a networking aperitif.",
-    "firstSeen": "2026-11-15"
-  },
-  {
     "id": "swiss-ai-weeks-lausanne-hackathon-2026",
     "title": "Lausanne Hackathon — Swiss {ai} Weeks",
     "date": "2026-12-04",
@@ -2351,27 +2268,6 @@
     "firstSeen": "2026-11-23"
   },
   {
-    "id": "fer-geneve-comprendre-utiliser-ia-generatives-session-4-2026",
-    "title": "Comprendre et utiliser les intelligences artificielles génératives — Session 4",
-    "date": "2026-11-30",
-    "endDate": "2026-11-30",
-    "time": "09:00–17:00",
-    "city": "Plan-les-Ouates (Geneva)",
-    "venue": "Centre de formation FER Genève – SPARK, Chemin du Champ-des-Filles 4B",
-    "format": "Workshop",
-    "topics": [
-      "Generative AI",
-      "Prompting",
-      "AI literacy"
-    ],
-    "organiser": "FER Genève",
-    "cost": "CHF 500 members / CHF 700 non-members",
-    "url": "https://www.formations.fer-ge.ch/comprendre-et-utiliser-les-intelligences-artificielles-generatives-session-4-2026",
-    "source": "formations.fer-ge.ch",
-    "blurb": "One-day French-language seminar on how generative AI tools work, with hands-on prompting practice for text, image, sound and video models and a look at the ethical questions.",
-    "firstSeen": "2026-11-23"
-  },
-  {
     "id": "fer-geneve-masterclass-ia-roadmap-2027",
     "title": "AI Masterclass: 2027 Roadmap",
     "date": "2026-12-03",
@@ -2924,7 +2820,7 @@
       "AI governance"
     ],
     "organiser": "hoi — House of Innovation Switzerland",
-    "cost": "Not announced (single sessions or full days; ticket sales opening soon)",
+    "cost": "CHF 195 per session / CHF 365 full day (18 Jan), CHF 49 (22 Jan, CHF 10 students); 21 Jan evening by invitation",
     "url": "https://hoi.swiss/en/global-innovation-week",
     "source": "innovation.zuerich",
     "blurb": "Independently organised programme in Zurich during WEF week: a Monday on AI-ready data centres with René Raeber (Microsoft Switzerland) and Stefan Berg (Swisscom) plus roundtables on power and storage, connectivity and cooling, and defending against AI-driven attacks; a Thursday on technology and the future of capital; and a Friday dialogue on AI and trust.",
@@ -3288,27 +3184,6 @@
     "source": "digitale-gesellschaft.ch",
     "blurb": "Two-day non-commercial congress of the Digitale Gesellschaft with four tracks — digital self-defence, ethics and society, law and politics, and networks, security, hard- and software — covering data protection and AI policy; presale opens in mid-December.",
     "firstSeen": "2026-11-28"
-  },
-  {
-    "id": "ai-bridge-friends-winter-edition-vol-6-zurich-2026",
-    "title": "AI Bridge & Friends 2026 Winter Edition (Vol 6)",
-    "date": "2026-11-30",
-    "endDate": "2026-11-30",
-    "time": "18:00–21:00",
-    "city": "Zurich",
-    "venue": "Technopark Zurich, Technoparkstrasse 1",
-    "format": "Networking",
-    "topics": [
-      "Applied AI",
-      "AI and work",
-      "Agentic AI"
-    ],
-    "organiser": "AI Bridge AG",
-    "cost": "45 CHF",
-    "url": "https://luma.com/lffpzy92",
-    "source": "luma.com",
-    "blurb": "Interactive evening for the AI Bridge community on what happens to junior office roles once agents take over the research, first drafts and analyses juniors used to learn on.",
-    "firstSeen": "2026-11-29"
   },
   {
     "id": "frontier-research-club-33-zurich-2026",
@@ -4131,5 +4006,89 @@
     "source": "luma.com",
     "blurb": "Open evening bringing Geneva’s technical, governance and UN/NGO crowds together over the basics of AI safety, followed by short presentations and discussion.",
     "firstSeen": "2026-12-03"
+  },
+  {
+    "id": "webmardi-178-process-design-agents-ia-lausanne-2027",
+    "title": "Webmardi #178 — Repenser le process design avec des agents IA",
+    "date": "2027-01-19",
+    "endDate": "2027-01-19",
+    "time": "19:00–21:00",
+    "city": "Lausanne",
+    "venue": "Liip SA, Rue Étraz 4",
+    "format": "Meetup",
+    "topics": [
+      "AI agents",
+      "Applied AI",
+      "Product design"
+    ],
+    "organiser": "Webmardi",
+    "cost": "Not listed (registration required)",
+    "url": "https://www.meetup.com/webmardi/events/317568339/",
+    "source": "meetup.com",
+    "blurb": "Talk in French by product designer Pierre Le Salver on rebuilding a design process around AI agents — reliability rules, a method shared across a team and self-updating skills — followed by an apéro.",
+    "firstSeen": "2026-12-04"
+  },
+  {
+    "id": "swiss-tech-community-cheese-fest-bern-2027",
+    "title": "Swiss Tech Community Cheese Fest 2027",
+    "date": "2027-02-19",
+    "endDate": "2027-02-19",
+    "time": "17:30–22:00",
+    "city": "Bern",
+    "venue": "Genossenschaft Berchtolderkeller, Postgasse 60",
+    "format": "Networking",
+    "topics": [
+      "Azure",
+      "Microsoft ecosystem",
+      "AI community"
+    ],
+    "organiser": "Microsoft Azure Zürich User Group",
+    "cost": "Ticket required via Eventfrog (dinner and drinks included)",
+    "url": "https://www.meetup.com/microsoft-azure-zurich-user-group/events/317672876/",
+    "source": "meetup.com",
+    "blurb": "The Swiss Azure and Microsoft community’s annual get-together, moved to a new cellar venue in Bern: fondue or raclette, drinks and no sessions at all.",
+    "firstSeen": "2026-12-04"
+  },
+  {
+    "id": "ai-lunch-basel-brown-bag-march-2027",
+    "title": "AI-Lunch Basel: Brown Bag über Mittag",
+    "date": "2027-03-16",
+    "endDate": "2027-03-16",
+    "time": "12:00–14:00",
+    "city": "Basel",
+    "venue": "iRIX Software Engineering AG, Gundeldinger Feld, Bau 5, Dornacherstrasse 192",
+    "format": "Networking",
+    "topics": [
+      "Applied AI",
+      "AI adoption",
+      "AI community"
+    ],
+    "organiser": "AI@iRIX",
+    "cost": "Free",
+    "url": "https://www.meetup.com/basel-ai-stammtisch/events/317256256/",
+    "source": "meetup.com",
+    "blurb": "Bring-your-own-lunch session for Basel’s AI crowd in German and English: a short input on the topic of the day, then open discussion — no slides, no preparation.",
+    "firstSeen": "2026-12-04"
+  },
+  {
+    "id": "fer-geneve-ia-fonctions-administratives-session-1-2027",
+    "title": "L’IA au service des fonctions administratives — Session 1",
+    "date": "2027-03-17",
+    "endDate": "2027-03-17",
+    "time": "09:00–12:30",
+    "city": "Plan-les-Ouates (Geneva)",
+    "venue": "Centre de formation FER Genève – SPARK, Chemin du Champ-des-Filles 4B",
+    "format": "Workshop",
+    "topics": [
+      "Applied AI",
+      "AI adoption",
+      "Productivity"
+    ],
+    "organiser": "FER Genève",
+    "cost": "CHF 300 members / CHF 420 non-members",
+    "url": "https://www.formations.fer-ge.ch/l-ia-au-service-des-fonctions-administratives-session-1-2027",
+    "source": "formations.fer-ge.ch",
+    "blurb": "Half-day hands-on course in French on cutting repetitive administrative work with AI — drafting, summarising, email and meeting reports — where participants build reusable templates to take away.",
+    "firstSeen": "2026-12-04"
   }
 ]

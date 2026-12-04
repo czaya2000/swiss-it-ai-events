@@ -6422,5 +6422,130 @@
     "source": "switzerland-ai.com",
     "blurb": "Relaxed weekend-morning coworking session where builders and AI-curious newcomers work on their own projects, with optional short talks and feedback rounds.",
     "firstSeen": "2026-11-23"
+  },
+  {
+    "id": "ai-bridge-friends-winter-edition-vol-6-zurich-2026",
+    "title": "AI Bridge & Friends 2026 Winter Edition (Vol 6)",
+    "date": "2026-11-30",
+    "endDate": "2026-11-30",
+    "time": "18:00–21:00",
+    "city": "Zurich",
+    "venue": "Technopark Zurich, Technoparkstrasse 1",
+    "format": "Networking",
+    "topics": [
+      "Applied AI",
+      "AI and work",
+      "Agentic AI"
+    ],
+    "organiser": "AI Bridge AG",
+    "cost": "45 CHF",
+    "url": "https://luma.com/lffpzy92",
+    "source": "luma.com",
+    "blurb": "Interactive evening for the AI Bridge community on what happens to junior office roles once agents take over the research, first drafts and analyses juniors used to learn on.",
+    "firstSeen": "2026-11-29"
+  },
+  {
+    "id": "ai-for-business-network-learn-grow-zurich-2026-11-30",
+    "title": "AI for Business: Network, Learn & Grow in Zurich",
+    "date": "2026-11-30",
+    "endDate": "2026-11-30",
+    "time": "19:00–22:00",
+    "city": "Zurich",
+    "venue": "ibis Styles Zurich City Center, Stampfenbachstrasse 60",
+    "format": "Networking",
+    "topics": [
+      "AI adoption",
+      "Applied AI",
+      "AI community"
+    ],
+    "organiser": "Financial Network Zurich",
+    "cost": "Ticket required via Eventfrog (some early-bird tickets free; drinks not included)",
+    "url": "https://www.meetup.com/financialnetworkzurich/events/316740071/",
+    "source": "Meetup",
+    "blurb": "A deliberately small room of founders and executives comparing how they actually use AI: an invited talk, then group conversations on what worked, what failed and what they are trying next, followed by open networking.",
+    "firstSeen": "2026-11-06"
+  },
+  {
+    "id": "ai-salon-guardie-e-ladri-bioggio-2026",
+    "title": "AI Salon | Guardie e ladri — Hacker: come attaccano, come difenderci",
+    "date": "2026-11-30",
+    "endDate": "2026-11-30",
+    "time": "17:00–21:00",
+    "city": "Bioggio (Lugano)",
+    "venue": "Acer Europe, Via della Posta 28",
+    "format": "Meetup",
+    "topics": [
+      "Generative AI",
+      "Cybersecurity",
+      "Applied AI"
+    ],
+    "organiser": "AI Salon Ticino, hosted by Acer Europe",
+    "cost": "Free (registration required)",
+    "url": "https://luma.com/78ydatof",
+    "source": "ai-weeks.ch",
+    "blurb": "An Italian- and English-language evening in Ticino on how recent, well-known cyberattacks actually worked and how generative AI is shifting the balance between attackers and defenders, with a social-engineering quiz and a networking aperitif.",
+    "firstSeen": "2026-11-15"
+  },
+  {
+    "id": "azure-zurich-ai-infrastructure-night-2026",
+    "title": "Azure Zurich AI Infrastructure Night",
+    "date": "2026-11-30",
+    "endDate": "2026-11-30",
+    "time": "18:00–20:30",
+    "city": "Zurich",
+    "venue": "Digicomp Academy AG, Limmatstrasse 50",
+    "format": "Meetup",
+    "topics": [
+      "Azure",
+      "AI infrastructure",
+      "Microsoft Cloud"
+    ],
+    "organiser": "Microsoft Azure Zürich User Group",
+    "cost": "Free",
+    "url": "https://www.meetup.com/microsoft-azure-zurich-user-group/events/317195691/",
+    "source": "meetup.com",
+    "blurb": "In-person evening at Digicomp on the infrastructure side of running AI workloads on Azure.",
+    "firstSeen": "2026-11-05"
+  },
+  {
+    "id": "databricks-executive-roundtable-zurich-2026",
+    "title": "Databricks Executive Roundtable — Data + AI World Tour Zurich",
+    "date": "2026-11-30",
+    "endDate": "2026-11-30",
+    "city": "Zurich",
+    "venue": "Restaurant Haute, Talstrasse 65",
+    "format": "Networking",
+    "topics": [
+      "Databricks",
+      "Data leadership",
+      "AI strategy"
+    ],
+    "organiser": "Databricks",
+    "cost": "Not listed (Executive Program pass, apply to attend)",
+    "url": "https://dataaisummit.databricks.com/flow/db/wt26zrh/regexecforum/page/landing",
+    "source": "databricks.com",
+    "blurb": "An invitation-based dinner and discussion for data and technology executives the evening before the Data + AI World Tour, with a welcome from Databricks leadership and a Swiss customer segment; sessions and speakers are still to be announced.",
+    "firstSeen": "2026-11-09"
+  },
+  {
+    "id": "fer-geneve-comprendre-utiliser-ia-generatives-session-4-2026",
+    "title": "Comprendre et utiliser les intelligences artificielles génératives — Session 4",
+    "date": "2026-11-30",
+    "endDate": "2026-11-30",
+    "time": "09:00–17:00",
+    "city": "Plan-les-Ouates (Geneva)",
+    "venue": "Centre de formation FER Genève – SPARK, Chemin du Champ-des-Filles 4B",
+    "format": "Workshop",
+    "topics": [
+      "Generative AI",
+      "Prompting",
+      "AI literacy"
+    ],
+    "organiser": "FER Genève",
+    "cost": "CHF 500 members / CHF 700 non-members",
+    "url": "https://www.formations.fer-ge.ch/comprendre-et-utiliser-les-intelligences-artificielles-generatives-session-4-2026",
+    "source": "formations.fer-ge.ch",
+    "blurb": "One-day French-language seminar on how generative AI tools work, with hands-on prompting practice for text, image, sound and video models and a look at the ethical questions.",
+    "firstSeen": "2026-11-23"
   }
 ]
