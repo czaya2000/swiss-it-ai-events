@@ -1,172 +1,5 @@
 [
   {
-    "id": "airistoteles-4-hslu-lucerne-2026",
-    "title": "AIristoteles 4.0 — Bis dass der Strom uns scheidet",
-    "date": "2026-12-01",
-    "endDate": "2026-12-01",
-    "time": "19:00–20:30",
-    "city": "Lucerne",
-    "venue": "Hochschule Luzern – Wirtschaft, Walter-von-Moos-Promenade 1",
-    "format": "Networking",
-    "topics": [
-      "AI & society",
-      "Applied AI"
-    ],
-    "organiser": "HSLU Institut für Kommunikation und Marketing (IKM)",
-    "cost": "CHF 15",
-    "url": "https://www.hslu.ch/de-ch/wirtschaft/agenda/veranstaltungen/2026/12/01/ikm-event-airistoteles-20261201/",
-    "source": "ai-community.ch",
-    "blurb": "Fourth edition of HSLU’s AIristoteles series: an EPFL evolutionary psychologist and a psychotherapist discuss what it means when people enter long-term relationships with AI bots, moderated by Stephan Klapproth and followed by an apéro.",
-    "firstSeen": "2026-10-30"
-  },
-  {
-    "id": "databricks-data-ai-world-tour-zurich-2026",
-    "title": "Databricks Data + AI World Tour Zurich 2026",
-    "date": "2026-12-01",
-    "endDate": "2026-12-01",
-    "time": "08:00–18:30",
-    "city": "Zurich",
-    "venue": "StageOne Event & Convention Hall, Oerlikon",
-    "format": "Conference",
-    "topics": [
-      "Databricks",
-      "Lakehouse",
-      "Unity Catalog"
-    ],
-    "organiser": "Databricks",
-    "cost": "Free (apply to attend)",
-    "url": "https://dataaisummit.databricks.com/flow/db/wt26zrh/reg/page/landing",
-    "source": "databricks.com",
-    "blurb": "Databricks' flagship Swiss stop on the Data + AI World Tour: keynotes, breakout sessions and hands-on training on Genie and Lakebase, plus an expo, with speakers from Databricks and Zurich Insurance.",
-    "firstSeen": "2026-09-03"
-  },
-  {
-    "id": "epfl-reshaping-information-research-with-ai-2026",
-    "title": "Reshaping Information Research with AI",
-    "date": "2026-12-01",
-    "endDate": "2026-12-01",
-    "time": "14:30–16:30",
-    "city": "Lausanne",
-    "venue": "EPFL, room MED 0 1618",
-    "format": "Workshop",
-    "topics": [
-      "Applied AI",
-      "AI research assistants",
-      "Information retrieval"
-    ],
-    "organiser": "EPFL Library",
-    "cost": "Not listed",
-    "url": "https://bookwhen.com/epfl_library?focus=ev-s7bt-20261201143000",
-    "source": "memento.epfl.ch",
-    "blurb": "Two-hour on-site workshop from the EPFL Library comparing four AI-powered research assistants, how they work and where they differ from traditional information retrieval. Open to the public, registration required.",
-    "firstSeen": "2026-10-26"
-  },
-  {
-    "id": "ibm-bob-coding-watch-party-zurich-december-2026",
-    "title": "IBM Bob Coding Watch Party Zürich — Final Edition",
-    "date": "2026-12-01",
-    "endDate": "2026-12-01",
-    "time": "16:00–20:00",
-    "city": "Zurich",
-    "venue": "IBM Switzerland AG, Vulkanstrasse 106 (+ online)",
-    "format": "Meetup",
-    "topics": [
-      "AI-assisted development",
-      "Enterprise AI",
-      "Applied AI"
-    ],
-    "organiser": "IBM Switzerland",
-    "cost": "Free (limited on-site places)",
-    "url": "https://www.meetup.com/big-data-developers-switzerland/events/316255515/",
-    "source": "Meetup",
-    "blurb": "The closing session of IBM's 2026 hybrid series on IBM Bob, its AI development assistant — coding live alongside other European cities, with beginner, intermediate and expert tracks covering everything from first idea to modernising legacy applications.",
-    "firstSeen": "2026-09-25"
-  },
-  {
-    "id": "schwyz-next-ki-strategie-governance-immensee-2026",
-    "title": "KI-Strategie und -Governance für KMUs",
-    "date": "2026-12-01",
-    "endDate": "2026-12-01",
-    "time": "17:00–18:30",
-    "city": "Immensee",
-    "venue": "Hohle Gasse AG, Coworking «Connect», Artherstrasse 60",
-    "format": "Workshop",
-    "topics": [
-      "AI governance",
-      "AI strategy",
-      "Regulation"
-    ],
-    "organiser": "Schwyz Next",
-    "cost": "CHF 150 members / CHF 200 non-members",
-    "url": "https://schwyz-next.ch/events/workshop-ki-strategie-und-governance-fuer-kmus-2/",
-    "source": "ai-community.ch",
-    "blurb": "A 90-minute German-language session for SME decision-makers on steering generative AI use rather than letting it spread: setting a strategic frame, drafting an internal AI policy, weighing data-protection, liability and wrong-output risks, and planning a safe rollout under Swiss data protection law and the EU AI Act. Fifteen places.",
-    "firstSeen": "2026-10-19"
-  },
-  {
-    "id": "techtalk-30-nine-zurich-2026",
-    "title": "TechTalk #30 @ Nine — What Tools Won’t Do for You",
-    "date": "2026-12-01",
-    "endDate": "2026-12-01",
-    "time": "17:45–19:45",
-    "city": "Zurich",
-    "venue": "Nine Internet Solutions, Badenerstrasse 47",
-    "format": "Meetup",
-    "topics": [
-      "Azure",
-      "Cloud",
-      "Software engineering"
-    ],
-    "organiser": "Nine Internet Solutions (TechTalk @ Nine)",
-    "cost": "Not listed",
-    "url": "https://www.meetup.com/ninetechtalk/events/315396770/",
-    "source": "Meetup",
-    "blurb": "Build-and-deploy evening at Nine: nxt Engineering on how not to wreck an Azure migration, and Access for all on why manual accessibility testing still matters alongside automated and AI-assisted checks. Also livestreamed.",
-    "firstSeen": "2026-11-02"
-  },
-  {
-    "id": "aws-swiss-user-group-bern-december-2026",
-    "title": "AWS Swiss User Group Bern — December Meetup",
-    "date": "2026-12-01",
-    "endDate": "2026-12-01",
-    "time": "17:30",
-    "city": "Bern",
-    "venue": "Axians Amanox AG, Dammweg 9",
-    "format": "Meetup",
-    "topics": [
-      "Cloud",
-      "Data engineering",
-      "Applied AI"
-    ],
-    "organiser": "AWS Swiss User Group – Bern",
-    "cost": "Free",
-    "url": "https://www.meetup.com/aws-swiss-user-group-bern/events/316959686/",
-    "source": "Meetup",
-    "blurb": "Final Bern meetup of the year for the Swiss AWS community: a mix of community talks plus discussion and networking, with the agenda announced closer to the date.",
-    "firstSeen": "2026-11-04"
-  },
-  {
-    "id": "energia-conference-geneva-2026",
-    "title": "energIA 2026 — IA & décarbonation",
-    "date": "2026-12-01",
-    "endDate": "2026-12-01",
-    "time": "16:00–20:00",
-    "city": "Geneva",
-    "venue": "L’iceBergues",
-    "format": "Conference",
-    "topics": [
-      "Applied AI",
-      "Energy",
-      "AI and sustainability"
-    ],
-    "organiser": "Energ-IA Transition with MCI",
-    "cost": "Free (registration required, limited places)",
-    "url": "https://www.energ-ia.ch/",
-    "source": "energ-ia.ch",
-    "blurb": "Second edition of the Geneva conference on AI and the energy transition, debating whether AI genuinely helps reach net zero by 2050 or mostly adds resource consumption and rebound effects, with public, private and academic participants and the Energ-IACK hackathon projects presenting their results.",
-    "firstSeen": "2026-11-12"
-  },
-  {
     "id": "agile-breakfast-zurich-viele-agenten-2026",
     "title": "Ein Team, ein Plan und viele Agenten",
     "date": "2026-12-02",
@@ -1882,26 +1715,6 @@
     "firstSeen": "2026-11-18"
   },
   {
-    "id": "bob-tv-episode-4-mainframe-ai-2026",
-    "title": "Bob TV Episode 4: Why Generic AI Fails at Mainframe Scale",
-    "date": "2026-12-01",
-    "endDate": "2026-12-01",
-    "time": "17:00",
-    "city": "Online (CH)",
-    "format": "Webinar",
-    "topics": [
-      "Enterprise AI",
-      "AI-assisted development",
-      "Legacy modernisation"
-    ],
-    "organiser": "IBM Switzerland (Data, Cloud and AI in Switzerland)",
-    "cost": "Free",
-    "url": "https://www.meetup.com/big-data-developers-switzerland/events/317470674",
-    "source": "meetup.com",
-    "blurb": "IBM’s Ethan Mendel explains why general-purpose AI models become unreliable on mainframe-scale codebases, and how static code analysis combined with metadata-enriched models makes AI dependable for modernisation work.",
-    "firstSeen": "2026-11-19"
-  },
-  {
     "id": "mindstone-zurich-ai-meetup-december-2026",
     "title": "Mindstone Zurich December AI Meetup",
     "date": "2026-12-02",
@@ -2028,25 +1841,6 @@
     "firstSeen": "2026-11-20"
   },
   {
-    "id": "gaigi-global-south-ai-leadership-dialogue-geneva-2026",
-    "title": "Global South AI Leadership Dialogue — From Inclusion to Influence",
-    "date": "2026-12-01",
-    "endDate": "2026-12-01",
-    "city": "Geneva",
-    "format": "Conference",
-    "topics": [
-      "AI governance",
-      "AI policy",
-      "Digital sovereignty"
-    ],
-    "organiser": "GAIGI — Geneva AI Governance Institute",
-    "cost": "Not listed (by invitation, request to attend)",
-    "url": "https://www.gaigi.org/en/events/",
-    "source": "gaigi.org",
-    "blurb": "A high-level Geneva dialogue on the place of the Global South in AI governance, convened for diplomatic missions and international organisations under the Chatham House Rule, with a written synthesis afterwards.",
-    "firstSeen": "2026-11-21"
-  },
-  {
     "id": "neuroevolution-geometric-eth-agentic-systems-lab-zurich-2026",
     "title": "Neuroevolution with Geometric & ETH Zürich ASL",
     "date": "2026-12-02",
@@ -2164,27 +1958,6 @@
     "source": "meetup.com",
     "blurb": "End-of-year evening for the Geneva DevOps community, opening with “Boring Data, Smart Apps: Running Business Software on MariaDB in 2027”, a possible second talk, and a raclette dinner.",
     "firstSeen": "2026-11-22"
-  },
-  {
-    "id": "saic-042-boundaries-of-human-knowledge-geneva-2026",
-    "title": "SAIC #042: AI Is Challenging the Boundaries of Human Knowledge. Is Your Business Ready?",
-    "date": "2026-12-01",
-    "endDate": "2026-12-01",
-    "time": "18:30–21:00",
-    "city": "Geneva",
-    "venue": "Maison Internationale des Associations (MIA), Rue des Savoises 15",
-    "format": "Meetup",
-    "topics": [
-      "Applied AI",
-      "AI strategy",
-      "AI community"
-    ],
-    "organiser": "Switzerland AI Community",
-    "cost": "CHF 5 in person (40 places, drinks and snacks included); free online",
-    "url": "https://luma.com/6ssg0bns",
-    "source": "switzerland-ai.com",
-    "blurb": "Pascal Eichenberger uses the Riemann Hypothesis as a lens on how AI is pushing the limits of human knowledge, with practical takeaways for business leaders and networking afterwards.",
-    "firstSeen": "2026-11-23"
   },
   {
     "id": "coffee-and-prompt-014-geneva-2026",
@@ -2541,26 +2314,6 @@
     "firstSeen": "2026-11-24"
   },
   {
-    "id": "swissict-webinar-ki-digital-transformation-2026",
-    "title": "swissICT Webinar: KI & Digital Transformation — Planung, Umsetzung, Steuerung und Wirkungsmessung",
-    "date": "2026-12-01",
-    "endDate": "2026-12-01",
-    "time": "16:00–16:30",
-    "city": "Online (CH)",
-    "format": "Webinar",
-    "topics": [
-      "AI strategy",
-      "Digital transformation",
-      "KPI and OKR"
-    ],
-    "organiser": "swissICT Fachgruppe Digital Transformation Insight",
-    "cost": "Free",
-    "url": "https://www.swissict.ch/event/swissict-webinar-ki-digital-transformation-planung-umsetzung-steuerung-sowie-messung-der-ergebnisse-wirkung/",
-    "source": "swissict.ch",
-    "blurb": "Reiner Petzold on steering AI and digital transformation programmes through KPI- and OKR-based dashboards, and why the human side — culture, roles and decision logic — decides whether the strategy delivers anything.",
-    "firstSeen": "2026-11-24"
-  },
-  {
     "id": "dasscrumteam-webinar-ki-buchschreiben-outevolve-2026",
     "title": "Webinar: KI-gestütztes Buchschreiben — die Architektur hinter «Outevolve»",
     "date": "2026-12-02",
@@ -2742,27 +2495,6 @@
     "source": "dev.events",
     "blurb": "The Swiss WordPress community conference, moved from September 2026 to the Centre Loewenberg campus near Murten: a contributor day on the Friday and a full day of community talks and networking on the Saturday.",
     "firstSeen": "2026-11-24"
-  },
-  {
-    "id": "empa-technology-briefing-innovation-processes-ai-2026",
-    "title": "Technology Briefing: Accelerating Innovation Processes with AI",
-    "date": "2026-12-01",
-    "endDate": "2026-12-01",
-    "time": "14:00–17:45",
-    "city": "Dübendorf",
-    "venue": "Empa Akademie, Überlandstrasse 129",
-    "format": "Conference",
-    "topics": [
-      "Applied AI",
-      "Materials science",
-      "R&D automation"
-    ],
-    "organiser": "Empa Akademie, with CSEM and PSI",
-    "cost": "Free (all tickets taken; waiting list on the event page)",
-    "url": "https://www.empa.ch/web/tb/ai",
-    "source": "innovation.zuerich",
-    "blurb": "Afternoon briefing in English where researchers from Empa, CSEM and PSI and industry experts from ABB and Sulzer show how AI and automation are reshaping R&D — lab-to-fab translation, high-throughput thin-film materials discovery, innovation in expert-driven industries and low-carbon cement design — closing with an apéro.",
-    "firstSeen": "2026-11-25"
   },
   {
     "id": "forgis-research-night-schlieren-2026",
@@ -4090,5 +3822,108 @@
     "source": "formations.fer-ge.ch",
     "blurb": "Half-day hands-on course in French on cutting repetitive administrative work with AI — drafting, summarising, email and meeting reports — where participants build reusable templates to take away.",
     "firstSeen": "2026-12-04"
+  },
+  {
+    "id": "saic-043-feed-the-agent-geneva-2026",
+    "title": "SAIC #043: Feed the Agent — Workflows That Keep Every Salesperson in the Loop",
+    "date": "2026-12-15",
+    "endDate": "2026-12-15",
+    "time": "18:30–21:30",
+    "city": "Geneva",
+    "venue": "Maison Internationale des Associations (MIA), Rue des Savoises 15",
+    "format": "Meetup",
+    "topics": [
+      "AI agents",
+      "Applied AI",
+      "AI community"
+    ],
+    "organiser": "Switzerland AI Community",
+    "cost": "CHF 5 (in person and online)",
+    "url": "https://luma.com/u5s8hc4r",
+    "source": "switzerland-ai.com",
+    "blurb": "David Barrachina Aguerri of Ergaster gives a keynote and live demo of a sales team whose AI agents stay current with each salesperson’s CRM, meetings and billing, with a human approving every action before it goes out, followed by networking.",
+    "firstSeen": "2026-12-05"
+  },
+  {
+    "id": "dama-visium-everybody-wants-ai-webinar-2026",
+    "title": "Everybody Wants AI. Nobody Wants to Fix the Data.",
+    "date": "2026-12-17",
+    "endDate": "2026-12-17",
+    "time": "17:00–18:00",
+    "city": "Online (CH)",
+    "format": "Webinar",
+    "topics": [
+      "Data governance",
+      "Data quality",
+      "Enterprise AI"
+    ],
+    "organiser": "DAMA Switzerland – Zürich Chapter with Visium",
+    "cost": "Free (registration required)",
+    "url": "https://luma.com/visium-e5ik",
+    "source": "damaswiss.org",
+    "blurb": "Cristina Bote Ruiz of Visium and Aslam Cader, data governance officer at Swissquote, on why AI programmes stall on the state of the underlying data and what it takes to fix the foundations first.",
+    "firstSeen": "2026-12-05"
+  },
+  {
+    "id": "genai-360-ai-resolutions-2027-zurich",
+    "title": "AI Resolutions for 2027",
+    "date": "2027-01-19",
+    "endDate": "2027-01-19",
+    "time": "18:00",
+    "city": "Zurich",
+    "venue": "Adnovum, Badenerstrasse 170",
+    "format": "Meetup",
+    "topics": [
+      "Applied AI",
+      "AI strategy",
+      "AI agents"
+    ],
+    "organiser": "GenAI 360",
+    "cost": "Not listed (registration required)",
+    "url": "https://luma.com/x0c6xtbv",
+    "source": "meetup.com",
+    "blurb": "Practitioners from Adnovum, Wonderful.ai and wingsight.ai say what they will focus on in 2027 based on what already works rather than on predictions, followed by a panel and an apéro; attendees can submit their own team’s AI resolution when registering.",
+    "firstSeen": "2026-12-05"
+  },
+  {
+    "id": "gamespace-ai-and-game-development-zurich-2026",
+    "title": "Gamespace: AI & Game Development",
+    "date": "2026-12-10",
+    "endDate": "2026-12-10",
+    "time": "19:00",
+    "city": "Zurich",
+    "venue": "New Swiss Game Hub, Erika-Mann-Strasse 11",
+    "format": "Meetup",
+    "topics": [
+      "Applied AI",
+      "AI ethics",
+      "Developer tooling"
+    ],
+    "organiser": "Game Developers Zurich",
+    "cost": "Free",
+    "url": "https://www.meetup.com/game-developers-zurich/events/317536433/",
+    "source": "meetup.com",
+    "blurb": "An open evening at the Swiss Game Hub on how AI is changing programming and asset creation in games, and on the ethical and labour questions studios now face when they disclose using it.",
+    "firstSeen": "2026-12-05"
+  },
+  {
+    "id": "good-ai-society-ai-survival-post-internet-crash-2027",
+    "title": "AI Survival for a Post-Internet Crash",
+    "date": "2027-01-28",
+    "endDate": "2027-01-28",
+    "time": "18:00",
+    "city": "Online (CH)",
+    "format": "Webinar",
+    "topics": [
+      "Local AI models",
+      "Applied AI",
+      "Resilience"
+    ],
+    "organiser": "Good AI Society",
+    "cost": "Free",
+    "url": "https://www.meetup.com/good-ai-society/events/317699835/",
+    "source": "meetup.com",
+    "blurb": "The Geneva-based Good AI Society looks at how to keep an AI assistant usable when the connection goes — power failures, cyberattacks, cable cuts — and what running models locally actually requires.",
+    "firstSeen": "2026-12-05"
   }
 ]
