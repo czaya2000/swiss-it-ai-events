@@ -1,0 +1,152 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Swiss Data Events//Calendar feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Swiss Data Events – Geneva – Meetup
+X-WR-CALDESC:Upcoming AI and data events in Switzerland\, from swissdataeve
+ nts.ch
+X-WR-TIMEZONE:Europe/Zurich
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Zurich
+X-LIC-LOCATION:Europe/Zurich
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19810329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19961027T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:coffee-and-prompt-014-geneva-2026@swissdataevents.ch
+DTSTAMP:20261205T141440Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Coffee & Prompt #014
+LOCATION:Exponent\, Quai du Seujet 12\, Geneva
+DESCRIPTION:Relaxed weekend-morning coworking session where builders and AI
+ -curious newcomers work on their own projects\, with optional short talks 
+ and feedback rounds.\n\nOrganiser: Switzerland AI Community\n\nDetails and
+  registration: https://swissdataevents.ch/events/coffee-and-prompt-014-gen
+ eva-2026/
+URL:https://swissdataevents.ch/events/coffee-and-prompt-014-geneva-2026/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:swiss-ai-dialogue-1-geneva-2026@swissdataevents.ch
+DTSTAMP:20261205T141440Z
+DTSTART;TZID=Europe/Zurich:20261209T180000
+DTEND;TZID=Europe/Zurich:20261209T210000
+SUMMARY:Swiss AI Dialogue #1
+LOCATION:Impact Hub Geneva\, Rue Fendt 1
+DESCRIPTION:First edition of a monthly Geneva forum for Swiss organisations
+ \, policymakers and AI builders ahead of the Geneva AI Summit\, opening wi
+ th Apertus — Switzerland’s open model — and a fireside chat with Ine
+ s Knäpper of Women in AI Switzerland.\n\nOrganiser: Traidupp with Swiss {
+ ai} Weeks\, Women in AI Switzerland and Impact Hub Geneva\n\nDetails and r
+ egistration: https://swissdataevents.ch/events/swiss-ai-dialogue-1-geneva-
+ 2026/
+URL:https://swissdataevents.ch/events/swiss-ai-dialogue-1-geneva-2026/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:devops-geneve-talks-raclette-2026@swissdataevents.ch
+DTSTAMP:20261205T141440Z
+DTSTART;TZID=Europe/Zurich:20261210T180000
+DTEND;TZID=Europe/Zurich:20261210T230000
+SUMMARY:DevOps Talks plus Raclette
+LOCATION:Techfirm\, Chemin des Aulx 12\, Plan-les-Ouates (Geneva)
+DESCRIPTION:End-of-year evening for the Geneva DevOps community\, opening w
+ ith “Boring Data\, Smart Apps: Running Business Software on MariaDB in 2
+ 027”\, a possible second talk\, and a raclette dinner.\n\nOrganiser: Dev
+ Ops Genève\n\nDetails and registration: https://swissdataevents.ch/events
+ /devops-geneve-talks-raclette-2026/
+URL:https://swissdataevents.ch/events/devops-geneve-talks-raclette-2026/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:coffee-and-prompt-015-geneva-2026@swissdataevents.ch
+DTSTAMP:20261205T141440Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Coffee & Prompt #015
+LOCATION:Exponent\, Quai du Seujet 12\, Geneva
+DESCRIPTION:Relaxed weekend-morning coworking session where builders and AI
+ -curious newcomers work on their own projects\, with optional short talks 
+ and feedback rounds.\n\nOrganiser: Switzerland AI Community\n\nDetails and
+  registration: https://swissdataevents.ch/events/coffee-and-prompt-015-gen
+ eva-2026/
+URL:https://swissdataevents.ch/events/coffee-and-prompt-015-geneva-2026/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:saic-043-feed-the-agent-geneva-2026@swissdataevents.ch
+DTSTAMP:20261205T141440Z
+DTSTART;TZID=Europe/Zurich:20261215T183000
+DTEND;TZID=Europe/Zurich:20261215T213000
+SUMMARY:SAIC #043: Feed the Agent — Workflows That Keep Every Salesperson
+  in the Loop
+LOCATION:Maison Internationale des Associations (MIA)\, Rue des Savoises 15
+ \, Geneva
+DESCRIPTION:David Barrachina Aguerri of Ergaster gives a keynote and live d
+ emo of a sales team whose AI agents stay current with each salesperson’s
+  CRM\, meetings and billing\, with a human approving every action before i
+ t goes out\, followed by networking.\n\nOrganiser: Switzerland AI Communit
+ y\n\nDetails and registration: https://swissdataevents.ch/events/saic-043-
+ feed-the-agent-geneva-2026/
+URL:https://swissdataevents.ch/events/saic-043-feed-the-agent-geneva-2026/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chalet-azure-romandie-ignite-2026-debrief@swissdataevents.ch
+DTSTAMP:20261205T141440Z
+DTSTART;TZID=Europe/Zurich:20261217T180000
+DTEND;TZID=Europe/Zurich:20261217T210000
+SUMMARY:Microsoft Ignite 2026 — Le grand débrief du Chalet Azure Romandi
+ e
+LOCATION:Wavestone\, Place de Pont-Rouge 1\, Grand-Lancy (Geneva)
+DESCRIPTION:Round-table debrief of the Microsoft Ignite 2026 announcements 
+ for the Romandie Azure community\, covering Azure and Microsoft Cloud news
+ \, Copilot and agentic AI\, with open Q&A and pizza.\n\nOrganiser: Chalet 
+ Azure Romandie\n\nDetails and registration: https://swissdataevents.ch/eve
+ nts/chalet-azure-romandie-ignite-2026-debrief/
+URL:https://swissdataevents.ch/events/chalet-azure-romandie-ignite-2026-deb
+ rief/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:databricks-user-group-suisse-romande-5-lancy-2027@swissdataevents.ch
+DTSTAMP:20261205T141440Z
+DTSTART;TZID=Europe/Zurich:20270121T180000
+DTEND;TZID=Europe/Zurich:20270121T210000
+SUMMARY:Databricks User Group Suisse Romande #5
+LOCATION:Talan Genève\, Bâtiment ALTO\, Esplanade de Pont-Rouge 9\, Lancy
+  (Geneva)
+DESCRIPTION:Fifth Romandie Databricks evening\, in French and pitch-free: t
+ hree breakout sessions on real project experience — cluster costs after 
+ a migration\, Unity Catalog and Delta Live Tables — then an apéro. Spea
+ kers still wanted.\n\nOrganiser: Databricks User Group Suisse Romande\n\nD
+ etails and registration: https://swissdataevents.ch/events/databricks-user
+ -group-suisse-romande-5-lancy-2027/
+URL:https://swissdataevents.ch/events/databricks-user-group-suisse-romande-
+ 5-lancy-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

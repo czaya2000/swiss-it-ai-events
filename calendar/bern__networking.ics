@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Swiss Data Events//Calendar feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Swiss Data Events – Bern – Networking
+X-WR-CALDESC:Upcoming AI and data events in Switzerland\, from swissdataeve
+ nts.ch
+X-WR-TIMEZONE:Europe/Zurich
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Zurich
+X-LIC-LOCATION:Europe/Zurich
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19810329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19961027T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:swiss-tech-community-cheese-fest-bern-2027@swissdataevents.ch
+DTSTAMP:20261205T141440Z
+DTSTART;TZID=Europe/Zurich:20270219T173000
+DTEND;TZID=Europe/Zurich:20270219T220000
+SUMMARY:Swiss Tech Community Cheese Fest 2027
+LOCATION:Genossenschaft Berchtolderkeller\, Postgasse 60\, Bern
+DESCRIPTION:The Swiss Azure and Microsoft community’s annual get-together
+ \, moved to a new cellar venue in Bern: fondue or raclette\, drinks and no
+  sessions at all.\n\nOrganiser: Microsoft Azure Zürich User Group\n\nDeta
+ ils and registration: https://swissdataevents.ch/events/swiss-tech-communi
+ ty-cheese-fest-bern-2027/
+URL:https://swissdataevents.ch/events/swiss-tech-community-cheese-fest-bern
+ -2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

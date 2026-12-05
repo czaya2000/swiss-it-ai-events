@@ -1,0 +1,83 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Swiss Data Events//Calendar feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Swiss Data Events – Geneva – Networking
+X-WR-CALDESC:Upcoming AI and data events in Switzerland\, from swissdataeve
+ nts.ch
+X-WR-TIMEZONE:Europe/Zurich
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Zurich
+X-LIC-LOCATION:Europe/Zurich
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19810329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19961027T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:commodity-thursdays-frontier-ai-geneva-2026@swissdataevents.ch
+DTSTAMP:20261205T141440Z
+DTSTART;TZID=Europe/Zurich:20261210T180000
+DTEND;TZID=Europe/Zurich:20261210T210000
+SUMMARY:Frontier AI: Managing Operational Volatility
+LOCATION:Breitling Kitchen\, Quai des Bergues 31\, Geneva
+DESCRIPTION:Evening for senior commodity-trading leaders in Geneva where Pu
+ blicis Sapient and Google Cloud demonstrate a trader workbench that turns 
+ a supply disruption into a decision\, followed by an open discussion and a
+  networking reception.\n\nOrganiser: CommodityThursdays with Publicis Sapi
+ ent and Google Cloud\n\nDetails and registration: https://swissdataevents.
+ ch/events/commodity-thursdays-frontier-ai-geneva-2026/
+URL:https://swissdataevents.ch/events/commodity-thursdays-frontier-ai-genev
+ a-2026/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gaigi-afterwork-signals-early-2027-geneva@swissdataevents.ch
+DTSTAMP:20261205T141440Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Reading the Signals of Early 2027 — AI Governance at the Start of
+  the Summit Year
+LOCATION:Geneva
+DESCRIPTION:The fourth afterwork in GAIGI’s Road to Geneva series\, readi
+ ng what the first months of 2027 say about the Summit year\, for diplomati
+ c missions and civil society under the Chatham House Rule.\n\nOrganiser: G
+ AIGI — Geneva AI Governance Institute\n\nDetails and registration: https
+ ://swissdataevents.ch/events/gaigi-afterwork-signals-early-2027-geneva/
+URL:https://swissdataevents.ch/events/gaigi-afterwork-signals-early-2027-ge
+ neva/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gaigi-afterwork-public-ai-register-geneva-2027@swissdataevents.ch
+DTSTAMP:20261205T141440Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:What Is a Public AI Register\, and What Is It For?
+LOCATION:Geneva
+DESCRIPTION:The fifth Road to Geneva afterwork\, presenting the Geneva Regi
+ ster to permanent missions and asking what a public register of AI systems
+  is actually for.\n\nOrganiser: GAIGI — Geneva AI Governance Institute\n
+ \nDetails and registration: https://swissdataevents.ch/events/gaigi-afterw
+ ork-public-ai-register-geneva-2027/
+URL:https://swissdataevents.ch/events/gaigi-afterwork-public-ai-register-ge
+ neva-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

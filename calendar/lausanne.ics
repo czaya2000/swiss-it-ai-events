@@ -1,0 +1,181 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Swiss Data Events//Calendar feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Swiss Data Events – Lausanne
+X-WR-CALDESC:Upcoming AI and data events in Switzerland\, from swissdataeve
+ nts.ch
+X-WR-TIMEZONE:Europe/Zurich
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Zurich
+X-LIC-LOCATION:Europe/Zurich
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19810329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19961027T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:swiss-ai-weeks-lausanne-hackathon-2026@swissdataevents.ch
+DTSTAMP:20261205T141440Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261206
+SUMMARY:Lausanne Hackathon — Swiss {ai} Weeks
+LOCATION:unlimitrust campus\, Route des Flumeaux 42\, Prilly (Lausanne)
+DESCRIPTION:An in-person hackathon where mixed teams of students\, develope
+ rs\, startups\, public-sector innovators and corporate experts build pract
+ ical AI solutions to challenges set by partner organisations\, open to all
+  skill levels.\n\nOrganiser: Swiss {ai} Weeks\n\nDetails and registration:
+  https://swissdataevents.ch/events/swiss-ai-weeks-lausanne-hackathon-2026/
+URL:https://swissdataevents.ch/events/swiss-ai-weeks-lausanne-hackathon-202
+ 6/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:innovaud-ateliers-ia-pme-prilly-2026@swissdataevents.ch
+DTSTAMP:20261205T141440Z
+DTSTART;TZID=Europe/Zurich:20261210T160000
+DTEND;TZID=Europe/Zurich:20261210T190000
+SUMMARY:Les ateliers IA — une soirée pratique pour les PME
+LOCATION:Campus Unlimitrust\, Route des Flumeaux 42\, Prilly (Lausanne)
+DESCRIPTION:Four parallel hands-on workshops for small and mid-sized compan
+ ies — structuring team knowledge so AI tools give useful answers\, respo
+ nsible generative AI\, being found in AI-generated answers\, and managing 
+ AI risk — followed by feedback from the Cohorte IA programme and network
+ ing drinks.\n\nOrganiser: Innovaud\n\nDetails and registration: https://sw
+ issdataevents.ch/events/innovaud-ateliers-ia-pme-prilly-2026/
+URL:https://swissdataevents.ch/events/innovaud-ateliers-ia-pme-prilly-2026/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:night-of-data-talents-lausanne-2026@swissdataevents.ch
+DTSTAMP:20261205T141440Z
+DTSTART;TZID=Europe/Zurich:20261210T173000
+DTEND;TZID=Europe/Zurich:20261210T233000
+SUMMARY:The Night of Data Talents: Startup Edition
+LOCATION:Base Bar\, Av. de Sévelin 46\, Lausanne
+DESCRIPTION:Swiss data startups pitch to an investor panel with community v
+ oting\, capping the year for the Suisse Romande data scene.\n\nOrganiser: 
+ DatAfterwork Suisse\n\nDetails and registration: https://swissdataevents.c
+ h/events/night-of-data-talents-lausanne-2026/
+URL:https://swissdataevents.ch/events/night-of-data-talents-lausanne-2026/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-reinvent-recap-lausanne-2026@swissdataevents.ch
+DTSTAMP:20261205T141440Z
+DTSTART;TZID=Europe/Zurich:20261215T173000
+DTEND;TZID=Europe/Zurich:20261215T213000
+SUMMARY:AWS re:Invent re:Cap 2026 — Lausanne
+LOCATION:Digicomp Academy Suisse Romande\, Av. de la Gare 50\, Lausanne
+DESCRIPTION:The Geneva and Lausanne AWS communities walk through the announ
+ cements from re:Invent 2026 and what they mean in practice\, closing with 
+ a quiz and an apéro.\n\nOrganiser: AWS Swiss User Group – Lausanne\n\nD
+ etails and registration: https://swissdataevents.ch/events/aws-reinvent-re
+ cap-lausanne-2026/
+URL:https://swissdataevents.ch/events/aws-reinvent-recap-lausanne-2026/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-governance-forum-2026-lausanne@swissdataevents.ch
+DTSTAMP:20261205T141440Z
+DTSTART;TZID=Europe/Zurich:20261217T090000
+DTEND;TZID=Europe/Zurich:20261217T164500
+SUMMARY:AI Governance Forum 2026
+LOCATION:Swiss Institute of Comparative Law\, University of Lausanne (and o
+ nline)
+DESCRIPTION:Eighth edition of the Swiss multi-stakeholder forum on safe\, t
+ rustworthy and sustainable AI\, with four panels — cognition and deskill
+ ing\, AI and the law\, AI safety and planetary boundaries — and a keynot
+ e from the OECD.\n\nOrganiser: AI Transparency Institute\n\nDetails and re
+ gistration: https://swissdataevents.ch/events/ai-governance-forum-2026-lau
+ sanne/
+URL:https://swissdataevents.ch/events/ai-governance-forum-2026-lausanne/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:webmardi-178-process-design-agents-ia-lausanne-2027@swissdataevents.ch
+DTSTAMP:20261205T141440Z
+DTSTART;TZID=Europe/Zurich:20270119T190000
+DTEND;TZID=Europe/Zurich:20270119T210000
+SUMMARY:Webmardi #178 — Repenser le process design avec des agents IA
+LOCATION:Liip SA\, Rue Étraz 4\, Lausanne
+DESCRIPTION:Talk in French by product designer Pierre Le Salver on rebuildi
+ ng a design process around AI agents — reliability rules\, a method shar
+ ed across a team and self-updating skills — followed by an apéro.\n\nOr
+ ganiser: Webmardi\n\nDetails and registration: https://swissdataevents.ch/
+ events/webmardi-178-process-design-agents-ia-lausanne-2027/
+URL:https://swissdataevents.ch/events/webmardi-178-process-design-agents-ia
+ -lausanne-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:insomnihack-2027-lausanne@swissdataevents.ch
+DTSTAMP:20261205T141440Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270206
+SUMMARY:Insomni'hack 2027
+LOCATION:SwissTech Convention Center\, Route Louis-Favre 2\, Ecublens (Laus
+ anne)
+DESCRIPTION:Switzerland’s largest security conference on the EPFL campus:
+  three days of hands-on workshops from 1 to 3 February\, then two conferen
+ ce days of talks on 4 and 5 February plus the overnight capture-the-flag c
+ ontest.\n\nOrganiser: Orange Cyberdefense Switzerland\n\nDetails and regis
+ tration: https://swissdataevents.ch/events/insomnihack-2027-lausanne/
+URL:https://swissdataevents.ch/events/insomnihack-2027-lausanne/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-days-2027-yverdon-les-bains@swissdataevents.ch
+DTSTAMP:20261205T141440Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:AI Days 2027 — Yverdon-les-Bains
+LOCATION:Yverdon-les-Bains
+DESCRIPTION:Yverdon-les-Bains leg of AI Days 2027\, the Swiss AI Center’s
+  applied-AI conference for SMEs\, with workshops\, talks and demos. Regist
+ ration not yet open.\n\nOrganiser: HES-SO / Swiss AI Center\n\nDetails and
+  registration: https://swissdataevents.ch/events/ai-days-2027-yverdon-les-
+ bains/
+URL:https://swissdataevents.ch/events/ai-days-2027-yverdon-les-bains/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amld-intelligence-summit-2027-lausanne@swissdataevents.ch
+DTSTAMP:20261205T141440Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270312
+SUMMARY:AMLD Intelligence Summit 2027
+LOCATION:SwissTech Convention Center\, EPFL\, Ecublens\, Lausanne
+DESCRIPTION:The Applied Machine Learning Days return under a new name: two 
+ days of keynotes\, tracks\, demos\, posters and an open stage for startup 
+ pitches on the move from generative AI to agentic systems in production\, 
+ followed by a day of hands-on workshops.\n\nOrganiser: EPFL AI Center (App
+ lied Machine Learning Days)\n\nDetails and registration: https://swissdata
+ events.ch/events/amld-intelligence-summit-2027-lausanne/
+URL:https://swissdataevents.ch/events/amld-intelligence-summit-2027-lausann
+ e/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

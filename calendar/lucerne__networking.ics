@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Swiss Data Events//Calendar feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Swiss Data Events – Lucerne – Networking
+X-WR-CALDESC:Upcoming AI and data events in Switzerland\, from swissdataeve
+ nts.ch
+X-WR-TIMEZONE:Europe/Zurich
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Zurich
+X-LIC-LOCATION:Europe/Zurich
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19810329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19961027T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:swiss-viz-awards-2026-emmenbruecke@swissdataevents.ch
+DTSTAMP:20261205T141440Z
+DTSTART;TZID=Europe/Zurich:20261210T180000
+DTEND;TZID=Europe/Zurich:20261210T210000
+SUMMARY:Swiss Viz Awards 2026 — Award Ceremony
+LOCATION:HSLU Design Film Kunst\, Project Space Building 745\, Nylsuissepla
+ tz 1\, Emmenbrücke (Lucerne)
+DESCRIPTION:The Swiss Viz Awards ceremony at the Lucerne School of Design\,
+  Film and Art: a keynote from data-visualisation designer Moritz Stefaner\
+ , the awards themselves with entrants and jury in the room\, then an apér
+ o — joined by the Data Visualization Zurich community as a field trip.\n
+ \nOrganiser: Swiss Viz Awards (Interactive Things) with Data Visualization
+  Zurich\n\nDetails and registration: https://swissdataevents.ch/events/swi
+ ss-viz-awards-2026-emmenbruecke/
+URL:https://swissdataevents.ch/events/swiss-viz-awards-2026-emmenbruecke/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

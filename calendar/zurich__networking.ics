@@ -1,0 +1,98 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Swiss Data Events//Calendar feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Swiss Data Events – Zurich – Networking
+X-WR-CALDESC:Upcoming AI and data events in Switzerland\, from swissdataeve
+ nts.ch
+X-WR-TIMEZONE:Europe/Zurich
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Zurich
+X-LIC-LOCATION:Europe/Zurich
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19810329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19961027T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:azure-zurich-user-group-xmas-special-2026@swissdataevents.ch
+DTSTAMP:20261205T141440Z
+DTSTART;TZID=Europe/Zurich:20261208T180000
+DTEND;TZID=Europe/Zurich:20261208T220000
+SUMMARY:Azure Zurich User Group X-Mas Special 2026
+LOCATION:Frau Gerolds Garten\, Geroldstrasse 23\, Zurich
+DESCRIPTION:The Azure Zürich User Group closes the year with its Christmas
+  get-together at Frau Gerolds Wintergarten — no agenda\, just food\, gl
+ ühwein and the Swiss Azure community. Places are limited.\n\nOrganiser: M
+ icrosoft Azure Zürich User Group\n\nDetails and registration: https://swi
+ ssdataevents.ch/events/azure-zurich-user-group-xmas-special-2026/
+URL:https://swissdataevents.ch/events/azure-zurich-user-group-xmas-special-
+ 2026/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gluehwein-and-ai-agents-zurich-2026@swissdataevents.ch
+DTSTAMP:20261205T141440Z
+DTSTART;TZID=Europe/Zurich:20261215T180000
+DTEND;TZID=Europe/Zurich:20261215T193000
+SUMMARY:Glühwein & AI Agents — A Christmas Meet & Greet
+LOCATION:Europaallee Christmas market (meet in front of VITO Pizzeria)\, Zu
+ rich
+DESCRIPTION:Informal end-of-year gathering of Zurich’s AI agents communit
+ y at the Europaallee Christmas market — warm drinks\, no laptops and a s
+ hort Christmas quiz.\n\nOrganiser: Coffee & AI Agents (Zurich AI Agents Me
+ etup)\n\nDetails and registration: https://swissdataevents.ch/events/glueh
+ wein-and-ai-agents-zurich-2026/
+URL:https://swissdataevents.ch/events/gluehwein-and-ai-agents-zurich-2026/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-for-business-network-learn-grow-zurich-2026-12-28@swissdataevents.ch
+DTSTAMP:20261205T141440Z
+DTSTART;TZID=Europe/Zurich:20261228T190000
+DTEND;TZID=Europe/Zurich:20261228T220000
+SUMMARY:AI for Business: Network\, Learn & Grow in Zurich
+LOCATION:ibis Styles Zurich City Center\, Stampfenbachstrasse 60
+DESCRIPTION:December edition of the small-room series where founders and ex
+ ecutives compare how they actually use AI: an invited talk\, group convers
+ ations on what worked and what failed\, then open networking.\n\nOrganiser
+ : Financial Network Zurich\n\nDetails and registration: https://swissdatae
+ vents.ch/events/ai-for-business-network-learn-grow-zurich-2026-12-28/
+URL:https://swissdataevents.ch/events/ai-for-business-network-learn-grow-zu
+ rich-2026-12-28/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:digitalswitzerland-davos-2027@swissdataevents.ch
+DTSTAMP:20261205T141440Z
+DTSTART;TZID=Europe/Zurich:20270119T090000
+DTEND;TZID=Europe/Zurich:20270119T180000
+SUMMARY:digitalswitzerland @ Davos
+LOCATION:Davos
+DESCRIPTION:A full day in Davos on Switzerland's digital future\, with spea
+ kers from business\, government and research building on the national AI A
+ ction Plan and looking ahead to the Geneva AI Summit 2027. Programme detai
+ ls still to be published.\n\nOrganiser: digitalswitzerland\n\nDetails and 
+ registration: https://swissdataevents.ch/events/digitalswitzerland-davos-2
+ 027/
+URL:https://swissdataevents.ch/events/digitalswitzerland-davos-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
