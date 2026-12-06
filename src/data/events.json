@@ -1774,7 +1774,7 @@
   },
   {
     "id": "coffee-and-prompt-015-geneva-2026",
-    "title": "Coffee & Prompt #015",
+    "title": "Coffee & Prompt #015 — Xmas Edition",
     "date": "2026-12-12",
     "endDate": "2026-12-12",
     "city": "Geneva",
@@ -1790,7 +1790,8 @@
     "url": "https://luma.com/asthbvgm",
     "source": "switzerland-ai.com",
     "blurb": "Relaxed weekend-morning coworking session where builders and AI-curious newcomers work on their own projects, with optional short talks and feedback rounds.",
-    "firstSeen": "2026-11-23"
+    "firstSeen": "2026-11-23",
+    "time": "09:30–12:00"
   },
   {
     "id": "votation-2032-young-ai-leaders-geneva-2026",
@@ -3656,6 +3657,69 @@
     "url": "https://www.isai2027.org/",
     "source": "isai2027.org",
     "blurb": "First edition of a University of Geneva symposium bringing researchers, educators, industry and public bodies together on three themes where AI is reshaping practice — education, digital sovereignty and trustworthiness — with expert panels, workshops and a poster session.",
+    "firstSeen": "2026-12-06"
+  },
+  {
+    "id": "eth-ai-club-founderful-demo-night-3-zurich-2026",
+    "title": "DEMO NIGHT #3 — ETH AI Club × Founderful",
+    "date": "2026-12-15",
+    "endDate": "2026-12-15",
+    "time": "18:00–21:00",
+    "city": "Zurich",
+    "venue": "Zurich (address shared on registration)",
+    "format": "Meetup",
+    "topics": [
+      "Applied AI",
+      "AI community",
+      "Open source"
+    ],
+    "organiser": "ETH AI Club with Founderful",
+    "cost": "Free (registration subject to host approval)",
+    "url": "https://luma.com/aiclub-ff-demoday",
+    "source": "luma.com",
+    "blurb": "ETH AI Club members demo their own AI side projects live — five minutes each, no slides, questions after — covering open-source tools, early startups and non-profits, with an apéro for networking afterwards.",
+    "firstSeen": "2026-12-06"
+  },
+  {
+    "id": "symposium-generations-durables-5-bussigny-2027",
+    "title": "5ᵉ Symposium des Générations Durables — l’IA entre les générations au travail",
+    "date": "2027-01-19",
+    "endDate": "2027-01-19",
+    "time": "From 17:30",
+    "city": "Bussigny (Lausanne)",
+    "venue": "QoQa, Bussigny",
+    "format": "Conference",
+    "topics": [
+      "Applied AI",
+      "Future of work",
+      "AI adoption"
+    ],
+    "organiser": "Fondation AAA",
+    "cost": "Not listed (registration required)",
+    "url": "https://fondation-aaa.org/",
+    "source": "genevaaisummit.swiss",
+    "blurb": "An evening at QoQa in Bussigny on what AI changes between colleagues aged 25, 45 and 60, and how to make it a bridge between generations rather than a divide — an official pre-event on the road to the Geneva AI Summit 2027.",
+    "firstSeen": "2026-12-06"
+  },
+  {
+    "id": "mrs-robotics-leadership-forum-davos-2027",
+    "title": "MRS Robotics Leadership Forum — Davos 2027",
+    "date": "2027-01-19",
+    "endDate": "2027-01-19",
+    "time": "16:00–18:00",
+    "city": "Davos",
+    "venue": "Waldhotel Davos, Buolstrasse 3",
+    "format": "Conference",
+    "topics": [
+      "Robotics",
+      "Physical AI",
+      "AI strategy"
+    ],
+    "organiser": "Monaco Robot Show (MRS) / WAIB Summit Monaco",
+    "cost": "Free (invitation only, 50 places)",
+    "url": "https://luma.com/waib-55dp",
+    "source": "allai.events",
+    "blurb": "A two-hour forum during World Economic Forum week bringing robotics leaders, executives, investors and policymakers together for leadership panels, live robot demonstrations and networking as physical AI moves out of the lab.",
     "firstSeen": "2026-12-06"
   }
 ]
