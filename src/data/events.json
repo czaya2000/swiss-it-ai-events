@@ -20,27 +20,6 @@
     "venue": "FHNW Campus Dreispitz"
   },
   {
-    "id": "ai-society-coffee-chats-zurich-2026-12-04",
-    "title": "AI Society — AI Coffee Chats Zurich (4 December)",
-    "date": "2026-12-04",
-    "endDate": "2026-12-04",
-    "time": "09:00–10:00",
-    "city": "Zurich",
-    "venue": "BRIDGE, Eisgasse 20 / Europaallee 22",
-    "format": "Networking",
-    "topics": [
-      "Applied AI",
-      "AI community",
-      "AI safety"
-    ],
-    "organiser": "AI Society",
-    "cost": "Free",
-    "url": "https://luma.com/pgbd1nwi",
-    "source": "luma.com",
-    "blurb": "Fortnightly drop-in coffee hour for Zurich's AI practitioners: bring a question or a workflow to show, stay for as much of the hour as you like.",
-    "firstSeen": "2026-11-04"
-  },
-  {
     "id": "databricks-christmas-hackathon-zurich-2026",
     "title": "Christmas Special Hackathon — Operation Silent Night",
     "date": "2026-12-07",
@@ -737,7 +716,7 @@
       "Enterprise AI"
     ],
     "organiser": "GenAI Zürich",
-    "cost": "From CHF 250 (Phase 1 conference pass)",
+    "cost": "From CHF 350 (Phase 2 conference pass)",
     "url": "https://www.genaizurich.ch/",
     "source": "genaizurich.ch",
     "blurb": "A two-day European summit on applied generative AI at the Volkshaus: keynotes, panels, workshops, roundtables, a hackathon, startup pitches and the GenAI Zürich Award, focused on what works in production.",
@@ -825,27 +804,6 @@
     "source": "confs.tech",
     "blurb": "One-day developer conference at the Sihlcity cinemas with nine tracks, among them agentic engineering and tooling (agents, RAG, evals, LLMOps) and a cloud native, data and infrastructure track covering streaming, vector databases and model serving.",
     "firstSeen": "2026-11-13"
-  },
-  {
-    "id": "a4q-ai-foundation-kuesnacht-2026",
-    "title": "A4Q AI Foundation — Zertifizierungskurs",
-    "date": "2026-12-03",
-    "endDate": "2026-12-04",
-    "time": "09:00–17:00",
-    "city": "Küsnacht (Zurich)",
-    "venue": "Shajan Academy",
-    "format": "Workshop",
-    "topics": [
-      "AI fundamentals",
-      "Certification",
-      "Applied AI"
-    ],
-    "organiser": "Obvious Works GmbH with Shajan Academy",
-    "cost": "CHF 2,500 (10% early bird)",
-    "url": "https://www.tickettailor.com/events/obviousworksgmbh/2309471",
-    "source": "tickettailor.com",
-    "blurb": "A two-day German-language course leading to the A4Q AI Foundation certificate, covering how AI and machine learning systems work, where they fit in a business, and the risks and limits that come with them.",
-    "firstSeen": "2026-11-14"
   },
   {
     "id": "hack-apertus-basel-finals-2026",
@@ -2546,28 +2504,6 @@
     "firstSeen": "2026-11-29"
   },
   {
-    "id": "hack-apertus-student-award-rotkreuz-2026",
-    "title": "Hack Apertus — Student Award",
-    "date": "2026-12-18",
-    "endDate": "2026-12-18",
-    "time": "17:00–20:30",
-    "city": "Rotkreuz",
-    "venue": "Hochschule Luzern – Informatik, Campus Zug-Rotkreuz, Suurstoffi 1",
-    "format": "Conference",
-    "topics": [
-      "Apertus",
-      "Open-source AI",
-      "Sovereign AI",
-      "AI research"
-    ],
-    "organiser": "Hochschule Luzern with Hack Apertus (aiLights Association)",
-    "cost": "Free",
-    "url": "https://luma.com/xfcgukp9",
-    "source": "luma.com",
-    "blurb": "Poster exhibition, pitching competition and award ceremony for students from HSLU, FHNW, OST and ZHAW who turned their Hack Apertus hackathon projects into semester-long work on Switzerland’s open Apertus model.",
-    "firstSeen": "2026-11-29"
-  },
-  {
     "id": "ocei-forum-economie-numerique-geneva-2027",
     "title": "Forum économie numérique 2027 — Données et intelligence artificielle",
     "date": "2027-01-14",
@@ -3713,5 +3649,87 @@
     "source": "staatslabor.ch",
     "blurb": "An advanced German-language day on getting dependable results out of generative AI in public administration, for people who already use chatbots and want to go beyond simple prompts.",
     "firstSeen": "2026-12-07"
+  },
+  {
+    "id": "snowflake-swissflakes-christmas-special-kilchberg-2026",
+    "title": "Swissflakes Christmas Special at Lindt Home of Chocolate",
+    "date": "2026-12-10",
+    "endDate": "2026-12-10",
+    "time": "18:15–21:00",
+    "city": "Kilchberg (Zurich)",
+    "venue": "Lindt Home of Chocolate, Seestrasse 204",
+    "format": "Networking",
+    "topics": [
+      "Snowflake",
+      "Data platform",
+      "Community"
+    ],
+    "organiser": "Snowflake User Group Swiss German Region",
+    "cost": "Not listed",
+    "url": "https://usergroups.snowflake.com/events/details/snowflake-swiss-german-region-presents-swissflakes-christmas-special-at-lindt-home-of-chocolate/",
+    "source": "usergroups.snowflake.com",
+    "blurb": "Festive year-end gathering of the Swiss Snowflake user group at the Lindt Home of Chocolate: a walk through the Christmas town, a round-up of the latest Snowflake news by Martin Seifert, and networking with other Snowflake practitioners.",
+    "firstSeen": "2026-12-08"
+  },
+  {
+    "id": "snowflake-expedition-meetup-ai-ready-data-foundation-zurich-2027",
+    "title": "Expedition Meetup Zurich: Build an AI-Ready Data Foundation",
+    "date": "2027-01-19",
+    "endDate": "2027-01-19",
+    "time": "18:00–21:00",
+    "city": "Zurich",
+    "venue": "Snowflake Zurich office, Stockerstrasse 38",
+    "format": "Meetup",
+    "topics": [
+      "Snowflake",
+      "Data engineering",
+      "Hands-on lab"
+    ],
+    "organiser": "Snowflake User Group Swiss German Region",
+    "cost": "Not listed",
+    "url": "https://usergroups.snowflake.com/events/details/snowflake-swiss-german-region-presents-expedition-meetup-zurich-build-an-ai-ready-data-foundation/",
+    "source": "usergroups.snowflake.com",
+    "blurb": "Snowflake user-group evening in Zurich with a recap of the latest Expedition announcements and a 90-minute hands-on lab building an AI-ready data foundation, ending with natural-language questions over the data; laptop required and a trial account provided, with food and drinks afterwards.",
+    "firstSeen": "2026-12-08"
+  },
+  {
+    "id": "global-power-platform-bootcamp-2027-switzerland",
+    "title": "Global Power Platform Bootcamp 2027 — Switzerland Edition",
+    "date": "2027-02-19",
+    "endDate": "2027-02-20",
+    "time": "08:00–17:30",
+    "city": "Online (CH)",
+    "format": "Conference",
+    "topics": [
+      "Power Platform",
+      "Power BI",
+      "Copilot Studio"
+    ],
+    "organiser": "Power Platform User Group Deutschschweiz",
+    "cost": "Free",
+    "url": "https://gppb.ppugs.ch/",
+    "source": "gppb.ppugs.ch",
+    "blurb": "The Swiss edition of the worldwide community bootcamp, run over two days as a free Teams webinar in German and English: community sessions on Power Apps, Power Automate, Power BI, Power Pages and Copilot Studio, from first flows to building and running agents.",
+    "firstSeen": "2026-12-08"
+  },
+  {
+    "id": "ailights-ai-swiss-cantons-basel-landschaft-2026",
+    "title": "AI @ Swiss Cantons | Basel-Landschaft",
+    "date": "2026-12-10",
+    "endDate": "2026-12-10",
+    "time": "09:00–09:45",
+    "city": "Online (CH)",
+    "format": "Webinar",
+    "topics": [
+      "AI governance",
+      "Public sector AI",
+      "AI platforms"
+    ],
+    "organiser": "aiLights Association",
+    "cost": "Not listed",
+    "url": "https://luma.com/1j2eyn6j",
+    "source": "luma.com",
+    "blurb": "Johannes Hool of the canton's Amt für Daten und Statistik previews Basel-Landschaft's AI plans for the coming year — a shared AI platform, technical infrastructure, and governance and security foundations — plus concrete uses in public administration, in a 30-minute German-language talk with Q&A.",
+    "firstSeen": "2026-12-08"
   }
 ]

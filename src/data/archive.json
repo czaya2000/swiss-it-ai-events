@@ -7149,6 +7149,27 @@
     "firstSeen": "2026-11-18"
   },
   {
+    "id": "a4q-ai-foundation-kuesnacht-2026",
+    "title": "A4Q AI Foundation — Zertifizierungskurs",
+    "date": "2026-12-03",
+    "endDate": "2026-12-04",
+    "time": "09:00–17:00",
+    "city": "Küsnacht (Zurich)",
+    "venue": "Shajan Academy",
+    "format": "Workshop",
+    "topics": [
+      "AI fundamentals",
+      "Certification",
+      "Applied AI"
+    ],
+    "organiser": "Obvious Works GmbH with Shajan Academy",
+    "cost": "CHF 2,500 (10% early bird)",
+    "url": "https://www.tickettailor.com/events/obviousworksgmbh/2309471",
+    "source": "tickettailor.com",
+    "blurb": "A two-day German-language course leading to the A4Q AI Foundation certificate, covering how AI and machine learning systems work, where they fit in a business, and the risks and limits that come with them.",
+    "firstSeen": "2026-11-14"
+  },
+  {
     "id": "after-llms-world-models-entropy-prilly-2026",
     "title": "After LLMs: World Models, Entropy, and Engineering for Autonomy",
     "date": "2026-12-03",
@@ -7567,5 +7588,26 @@
     "source": "Meetup",
     "blurb": "Full day of community sessions on Microsoft endpoint, identity and security work, including securing agent identities, privileged-access strategy with Entra and Intune, secure low-code on the Power Platform, and label engineering.",
     "firstSeen": "2026-11-02"
+  },
+  {
+    "id": "ai-society-coffee-chats-zurich-2026-12-04",
+    "title": "AI Society — AI Coffee Chats Zurich (4 December)",
+    "date": "2026-12-04",
+    "endDate": "2026-12-04",
+    "time": "09:00–10:00",
+    "city": "Zurich",
+    "venue": "BRIDGE, Eisgasse 20 / Europaallee 22",
+    "format": "Networking",
+    "topics": [
+      "Applied AI",
+      "AI community",
+      "AI safety"
+    ],
+    "organiser": "AI Society",
+    "cost": "Free",
+    "url": "https://luma.com/pgbd1nwi",
+    "source": "luma.com",
+    "blurb": "Fortnightly drop-in coffee hour for Zurich's AI practitioners: bring a question or a workflow to show, stay for as much of the hour as you like.",
+    "firstSeen": "2026-11-04"
   }
 ]
