@@ -7609,5 +7609,106 @@
     "source": "luma.com",
     "blurb": "Fortnightly drop-in coffee hour for Zurich's AI practitioners: bring a question or a workflow to show, stay for as much of the hour as you like.",
     "firstSeen": "2026-11-04"
+  },
+  {
+    "id": "hack-apertus-onsite-basel-2026",
+    "title": "Hack Apertus — Onsite Hackathon Basel",
+    "date": "2026-12-04",
+    "endDate": "2026-12-05",
+    "city": "Basel",
+    "format": "Workshop",
+    "topics": [
+      "Open-source LLMs",
+      "Hackathon",
+      "Applied AI"
+    ],
+    "organiser": "aiLights Association",
+    "cost": "Not listed",
+    "url": "https://hackapertus.ch/",
+    "source": "hackapertus.ch",
+    "blurb": "The Basel leg of the national Apertus hackathon series, building applications and multilingual improvements on Switzerland’s open Apertus model at FHNW Campus Dreispitz, with everything produced released for reuse.",
+    "firstSeen": "2026-10-09",
+    "venue": "FHNW Campus Dreispitz"
+  },
+  {
+    "id": "swiss-ai-weeks-lausanne-hackathon-2026",
+    "title": "Lausanne Hackathon — Swiss {ai} Weeks",
+    "date": "2026-12-04",
+    "endDate": "2026-12-05",
+    "time": "Fri 10:00 – Sat 18:00",
+    "city": "Prilly (Lausanne)",
+    "venue": "unlimitrust campus, Route des Flumeaux 42",
+    "format": "Workshop",
+    "topics": [
+      "Hackathon",
+      "Applied AI",
+      "Open models"
+    ],
+    "organiser": "Swiss {ai} Weeks",
+    "cost": "Free",
+    "url": "https://ai-weeks.ch/events/lausanne-hackathon",
+    "source": "ai-weeks.ch",
+    "blurb": "An in-person hackathon where mixed teams of students, developers, startups, public-sector innovators and corporate experts build practical AI solutions to challenges set by partner organisations, open to all skill levels.",
+    "firstSeen": "2026-11-15"
+  },
+  {
+    "id": "coffee-and-prompt-014-geneva-2026",
+    "title": "Coffee & Prompt #014",
+    "date": "2026-12-05",
+    "endDate": "2026-12-05",
+    "city": "Geneva",
+    "venue": "Exponent, Quai du Seujet 12",
+    "format": "Meetup",
+    "topics": [
+      "Applied AI",
+      "AI community",
+      "Coworking"
+    ],
+    "organiser": "Switzerland AI Community",
+    "cost": "Not listed (registration required)",
+    "url": "https://luma.com/409bah9l",
+    "source": "switzerland-ai.com",
+    "blurb": "Relaxed weekend-morning coworking session where builders and AI-curious newcomers work on their own projects, with optional short talks and feedback rounds.",
+    "firstSeen": "2026-11-23"
+  },
+  {
+    "id": "data-bash-2026",
+    "title": "DATA BASH 2026",
+    "date": "2026-12-05",
+    "endDate": "2026-12-05",
+    "time": "09:00–17:00",
+    "city": "Online (CH)",
+    "format": "Conference",
+    "topics": [
+      "Microsoft ecosystem",
+      "Data platform"
+    ],
+    "organiser": "DATA BASH",
+    "cost": "Free",
+    "url": "https://databash.live/",
+    "source": "databash.live",
+    "blurb": "Free full-day online conference on the Microsoft data platform, streamed live on YouTube. Organised by an international volunteer crew since 2022; contact and president is Zurich-based Microsoft MVP Kay Sauter.",
+    "firstSeen": "2026-12-01"
+  },
+  {
+    "id": "hack-apertus-basel-finals-2026",
+    "title": "Hack Apertus — Basel Finals",
+    "date": "2026-12-05",
+    "endDate": "2026-12-05",
+    "time": "17:00–22:00",
+    "city": "Basel",
+    "venue": "FHNW Campus Dreispitz, Dornacherstrasse 394",
+    "format": "Conference",
+    "topics": [
+      "Open-source LLMs",
+      "Sovereign AI",
+      "Applied AI"
+    ],
+    "organiser": "aiLights Association",
+    "cost": "Free (registration required)",
+    "url": "https://luma.com/rivvlso7",
+    "source": "kinewsletter.ch",
+    "blurb": "The public closing evening of the Basel leg of Hack Apertus: the top teams pitch prototypes built on Switzerland’s open Apertus model, with a fireside chat with Phoeniqs, partner introductions from BaselTech, FHNW and ICT Scouts, and the award ceremony.",
+    "firstSeen": "2026-11-14"
   }
 ]
