@@ -2191,26 +2191,6 @@
     "firstSeen": "2026-11-28"
   },
   {
-    "id": "intel-physical-ai-challenge-zurich-2026",
-    "title": "Intel Physical AI Challenge — European Robotics House",
-    "date": "2026-12-04",
-    "endDate": "2026-12-06",
-    "city": "Zurich",
-    "format": "Workshop",
-    "topics": [
-      "Physical AI",
-      "Robotics",
-      "Computer vision",
-      "Edge AI"
-    ],
-    "organiser": "European Robotics House (EuroTech Federation, ESRA and Edelweiss) with Intel and Ignite Next",
-    "cost": "Free (registration closed)",
-    "url": "https://luma.com/d3pjvggt",
-    "source": "luma.com",
-    "blurb": "Forty-hour hackathon in which teams of three to four build a physical AI system — computer vision, reasoning and a robotic arm that sorts defective objects — on Intel hardware and open-source robotics tooling, with Intel engineers on site.",
-    "firstSeen": "2026-11-29"
-  },
-  {
     "id": "autoresearch-log-003-zurich-2026",
     "title": "Autoresearch Log 003 — Train the Context, Not the Weights",
     "date": "2026-12-08",
@@ -3674,5 +3654,261 @@
     "source": "swiss-insights.ch",
     "blurb": "Repeat of the January session: Anna Fuchs (Social Data Science and AI Lab, LMU Munich) on a study that benchmarked five large language models and three prompting techniques against the Survey Quality Predictor, and where LLM-written survey items still fall short.",
     "firstSeen": "2026-12-09"
+  },
+  {
+    "id": "forgis-nvidia-physical-ai-hackathon-schlieren-2026",
+    "title": "Forgis x NVIDIA Physical AI Hackathon",
+    "date": "2026-12-11",
+    "endDate": "2026-12-13",
+    "time": "From 18:00 (Fri)",
+    "city": "Schlieren",
+    "venue": "Forgis HQ, DARE Campus, Zürcherstrasse 39d",
+    "format": "Workshop",
+    "topics": [
+      "Physical AI",
+      "Robotics",
+      "Industrial automation",
+      "Datasets"
+    ],
+    "organiser": "Forgis AG (The Forge community), supported by NVIDIA Inception and Silicon Highway",
+    "cost": "Free (application and host approval required)",
+    "url": "https://luma.com/oj617tvc",
+    "source": "luma.com",
+    "blurb": "Two days of hands-on work with real industrial robot cells in Schlieren, where teams tackle contact-rich manipulation tasks such as cable insertion, assembly and inspection, with every run recorded into an open benchmark dataset.",
+    "firstSeen": "2026-12-10"
+  },
+  {
+    "id": "boss-info-ki-datenschutz-webinar-2026",
+    "title": "KI ja – aber sicher: Datenschutz im Arbeitsalltag mit ChatGPT, Copilot & Co.",
+    "date": "2026-12-17",
+    "endDate": "2026-12-17",
+    "time": "11:00–11:45",
+    "city": "Online (CH)",
+    "format": "Webinar",
+    "topics": [
+      "AI governance",
+      "Data protection",
+      "Microsoft Copilot",
+      "AI policy"
+    ],
+    "organiser": "Boss Info AG",
+    "cost": "Free",
+    "url": "https://www.bossinfo.com/event/ki-datenschutz/",
+    "source": "bossinfo.com",
+    "blurb": "A 45-minute German-language webinar on using ChatGPT and Microsoft Copilot without breaching the Swiss Data Protection Act, including what never belongs in a public AI tool and how to draft an internal AI policy.",
+    "firstSeen": "2026-12-10"
+  },
+  {
+    "id": "netzmedien-itris-speicherkrise-souveraene-ki-webinar-2027",
+    "title": "Speicherkrise und souveräne KI — das muss 2027 auf der Agenda stehen",
+    "date": "2027-01-21",
+    "endDate": "2027-01-21",
+    "time": "10:00–10:55",
+    "city": "Online (CH)",
+    "format": "Webinar",
+    "topics": [
+      "Sovereign AI",
+      "Data infrastructure",
+      "Storage",
+      "AI strategy"
+    ],
+    "organiser": "Netzmedien AG with ITRIS One",
+    "cost": "Free",
+    "url": "https://www.swisscybersecurity.net/news/2026-12-10/einladung-zum-webinar-speicherkrise-und-souveraene-ki-das-muss-2027-auf-der-agenda",
+    "source": "swisscybersecurity.net",
+    "blurb": "ITRIS One CTO Anatol Studler on why storage capacity and sovereign AI belong on the 2027 agenda for Swiss IT teams, in a short moderated webinar run by Netzmedien.",
+    "firstSeen": "2026-12-10"
+  },
+  {
+    "id": "bfh-weiterbildung-data-management-open-government-data-2027",
+    "title": "Weiterbildung Data Management & Open Government Data",
+    "date": "2027-01-21",
+    "endDate": "2027-01-23",
+    "time": "08:45–16:45 (Thu/Fri), 08:45–15:00 (Sat)",
+    "city": "Bern",
+    "venue": "BFH Departement Wirtschaft (hybrid, also online)",
+    "format": "Workshop",
+    "topics": [
+      "Data management",
+      "Open government data",
+      "Data governance",
+      "DCAT",
+      "Metadata"
+    ],
+    "organiser": "Berner Fachhochschule (BFH), Institut Public Sector Information",
+    "cost": "CHF 1,400 (free for public sector employees)",
+    "url": "https://www.bfh.ch/wirtschaft/de/aktuell/fachveranstaltungen/weiterbildung-data-management-open-government-data/",
+    "source": "bfh.ch",
+    "blurb": "A three-day hybrid course on the foundations of data management and open government data, covering the legal framework, cataloguing and publishing with DCAT, measuring data use, and cases from federal and cantonal administrations.",
+    "firstSeen": "2026-12-10"
+  },
+  {
+    "id": "etherlaken-sprints-ai-edition-2027",
+    "title": "ETHERLAKEN Sprints · AI Edition",
+    "date": "2027-01-22",
+    "endDate": "2027-01-24",
+    "time": "From 17:00 (Fri)",
+    "city": "Matten bei Interlaken (Bern)",
+    "venue": "ETHERLAKEN campus, Bönigstrasse 100",
+    "format": "Workshop",
+    "topics": [
+      "Applied AI",
+      "AI agents",
+      "Document intelligence",
+      "Enterprise data"
+    ],
+    "organiser": "sprintd, hosted by ETHERLAKEN",
+    "cost": "Free (applications close 15 January 2027; CHF 2,000 prize pool)",
+    "url": "https://app.sprintd.org/events/etherlaken-ai",
+    "source": "sprintd.org",
+    "blurb": "A weekend sprint for up to 200 builders turning real AI cases from Swiss companies — document and tender reading, full-population checking, assistants and agents — into working demos judged on the Sunday.",
+    "firstSeen": "2026-12-10"
+  },
+  {
+    "id": "genai-zurich-hackathon-2027",
+    "title": "GenAI Zürich Hackathon: From Prompt to Product",
+    "date": "2027-01-25",
+    "endDate": "2027-02-25",
+    "city": "Zurich",
+    "venue": "Online, with the on-site finals at Volkshaus Zürich, Stauffacherstrasse 60",
+    "format": "Workshop",
+    "topics": [
+      "Generative AI",
+      "Prototyping",
+      "Hackathon"
+    ],
+    "organiser": "GenAI Zürich GmbH",
+    "cost": "Not listed",
+    "url": "https://www.genaizurich.ch/hackathon",
+    "source": "genaizurich.ch",
+    "blurb": "Teams of two to five build prototypes for real partner challenges over about two weeks remotely, then finish with two days on site and a Main Stage pitch at the GenAI Zürich conference.",
+    "firstSeen": "2026-12-10"
+  },
+  {
+    "id": "bfh-ki-days-digitale-achtsamkeit-bern-2027",
+    "title": "KI-Days: Müssen wir alle meditieren? Digitale Achtsamkeit und die Wirksamkeit von KI-Einsatz",
+    "date": "2027-01-26",
+    "endDate": "2027-01-26",
+    "time": "16:30–19:00",
+    "city": "Bern",
+    "venue": "BFH, Effingerstrasse 47",
+    "format": "Workshop",
+    "topics": [
+      "Applied AI",
+      "Future of work",
+      "AI agents"
+    ],
+    "organiser": "Berner Fachhochschule (BFH), Think Tank «Future of Work»",
+    "cost": "Free",
+    "url": "https://www.bfh.ch/wirtschaft/de/aktuell/fachveranstaltungen/ki-days-muessen-wir-alle-meditieren/",
+    "source": "bfh.ch",
+    "blurb": "Alexander Hunziker and Joël Krapf on why constantly switching roles between client, critic, decision-maker and implementer when working with AI agents makes conscious self-management a practical skill, with a talk, workshop and apéro.",
+    "firstSeen": "2026-12-10"
+  },
+  {
+    "id": "nature-conference-digital-biomarkers-zurich-2027",
+    "title": "Nature Conference: Digital Biomarkers",
+    "date": "2027-02-03",
+    "endDate": "2027-02-04",
+    "city": "Zurich",
+    "venue": "ETH Zurich",
+    "format": "Conference",
+    "topics": [
+      "Digital biomarkers",
+      "AI in healthcare",
+      "Data analysis",
+      "Sensors",
+      "AI ethics"
+    ],
+    "organiser": "Nature Conferences with ETH Zurich, Charité and the University of St. Gallen",
+    "cost": "CHF 250 students, CHF 900 academic, CHF 2,100 industry",
+    "url": "https://natureconferences.streamgo.live/digital-biomarkers/lobby",
+    "source": "natureconferences.streamgo.live",
+    "blurb": "Two days at ETH Zurich on wearable and implantable sensing, AI-based data analysis and decision-making, large-scale validation and the ethics of digital biomarkers, with optional pre-conference workshops on 2 February.",
+    "firstSeen": "2026-12-10"
+  },
+  {
+    "id": "swiss-excellence-forum-ki-kompetenz-fuehrungsalltag-2027",
+    "title": "KI-Kompetenz im Führungsalltag — Webinar in vier Modulen",
+    "date": "2027-02-18",
+    "endDate": "2027-04-15",
+    "time": "08:30–11:00 per module (18 Feb, 3 Mar, 18 Mar, 15 Apr)",
+    "city": "Online (CH)",
+    "format": "Workshop",
+    "topics": [
+      "AI strategy",
+      "Data leadership",
+      "Microsoft Copilot",
+      "AI agents",
+      "Data protection"
+    ],
+    "organiser": "Swiss Excellence Forum",
+    "cost": "CHF 1,200 (CHF 1,050 for Digital & AI Community, SAQ and STV members; CHF 950 for Swiss Excellence Forum members)",
+    "url": "https://www.swiss-excellence-forum.ch/2026/03/20/ki-praxisorientierte-anwendung-und-fuehrungsunterstuetzung-5/",
+    "source": "swiss-excellence-forum.ch",
+    "blurb": "A four-module online course for managers on prompting and context, using Copilot, ChatGPT and NotebookLM, automating workflows with agents, data protection, and drafting an organisation-wide AI roadmap.",
+    "firstSeen": "2026-12-10"
+  },
+  {
+    "id": "bfh-digital-snack-ai-first-headhunting-2027",
+    "title": "Digital Snack: AI First im Headhunting — was KI-Agenten in der Talent-Akquise heute leisten",
+    "date": "2027-02-23",
+    "endDate": "2027-02-23",
+    "time": "12:00–13:00",
+    "city": "Online (CH)",
+    "format": "Webinar",
+    "topics": [
+      "AI agents",
+      "Enterprise AI",
+      "Applied AI"
+    ],
+    "organiser": "Berner Fachhochschule (BFH), Departement Wirtschaft (Business Skills Box)",
+    "cost": "Free",
+    "url": "https://www.bfh.ch/wirtschaft/de/aktuell/fachveranstaltungen/digital-snack-ai-im-headhunting/",
+    "source": "bfh.ch",
+    "blurb": "CareerTeam Schweiz founder Fabian Weber on replacing most of an executive search firm’s research team with AI agents in 2026: which tools, how they work together, and where they still fall short.",
+    "firstSeen": "2026-12-10"
+  },
+  {
+    "id": "bfh-ki-days-fuehren-mit-ki-bern-2027",
+    "title": "KI-Days: Führen mit KI — innovativ oder unglaubwürdig?",
+    "date": "2027-03-16",
+    "endDate": "2027-03-16",
+    "time": "16:30–19:00",
+    "city": "Bern",
+    "venue": "BFH, Effingerstrasse 47",
+    "format": "Workshop",
+    "topics": [
+      "AI leadership",
+      "AI strategy",
+      "Future of work"
+    ],
+    "organiser": "Berner Fachhochschule (BFH), Think Tank «Future of Work»",
+    "cost": "Free",
+    "url": "https://www.bfh.ch/wirtschaft/de/aktuell/fachveranstaltungen/ki-days-fuehren-mit-ki-innovativ-oder-unglaubwuerdig/",
+    "source": "bfh.ch",
+    "blurb": "Professors Nikolaus Obwegeser and Jennifer Hehn on how managers can lean on AI without eroding authenticity and trust, in a talk-and-workshop evening with an apéro.",
+    "firstSeen": "2026-12-10"
+  },
+  {
+    "id": "abraxas-work-smart-ki-chat-zum-ki-agenten-2027",
+    "title": "Work Smart: Vom KI-Chat zum KI-Agenten — Die nächste Stufe mit Microsoft Copilot",
+    "date": "2027-03-16",
+    "endDate": "2027-03-16",
+    "time": "10:30–11:30",
+    "city": "Online (CH)",
+    "format": "Webinar",
+    "topics": [
+      "Microsoft Copilot",
+      "AI agents",
+      "Public sector",
+      "Data protection"
+    ],
+    "organiser": "Abraxas Informatik AG",
+    "cost": "Free",
+    "url": "https://www.abraxas.ch/de/uber-uns/events/work-smart-vom-ki-chat-zum-ki-agenten",
+    "source": "abraxas.ch",
+    "blurb": "The tenth Work Smart webinar traces the step from Copilot chat to agents that act on their own, with a live demo of building one and lessons on rolling it out securely in municipal and cantonal administrations.",
+    "firstSeen": "2026-12-10"
   }
 ]

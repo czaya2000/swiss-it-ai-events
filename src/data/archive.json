@@ -7631,6 +7631,26 @@
     "venue": "FHNW Campus Dreispitz"
   },
   {
+    "id": "intel-physical-ai-challenge-zurich-2026",
+    "title": "Intel Physical AI Challenge — European Robotics House",
+    "date": "2026-12-04",
+    "endDate": "2026-12-06",
+    "city": "Zurich",
+    "format": "Workshop",
+    "topics": [
+      "Physical AI",
+      "Robotics",
+      "Computer vision",
+      "Edge AI"
+    ],
+    "organiser": "European Robotics House (EuroTech Federation, ESRA and Edelweiss) with Intel and Ignite Next",
+    "cost": "Free (registration closed)",
+    "url": "https://luma.com/d3pjvggt",
+    "source": "luma.com",
+    "blurb": "Forty-hour hackathon in which teams of three to four build a physical AI system — computer vision, reasoning and a robotic arm that sorts defective objects — on Intel hardware and open-source robotics tooling, with Intel engineers on site.",
+    "firstSeen": "2026-11-29"
+  },
+  {
     "id": "swiss-ai-weeks-lausanne-hackathon-2026",
     "title": "Lausanne Hackathon — Swiss {ai} Weeks",
     "date": "2026-12-04",
