@@ -1,26 +1,5 @@
 [
   {
-    "id": "databricks-christmas-hackathon-zurich-2026",
-    "title": "Christmas Special Hackathon — Operation Silent Night",
-    "date": "2026-12-07",
-    "endDate": "2026-12-07",
-    "time": "17:30–20:00",
-    "city": "Zurich",
-    "venue": "Headsquarter – The Artistic, Stockerstrasse 33",
-    "format": "Workshop",
-    "topics": [
-      "Databricks",
-      "Genie",
-      "Lakebase"
-    ],
-    "organiser": "Zurich Databricks User Group",
-    "cost": "Free",
-    "url": "https://usergroups.databricks.com/events/details/databricks-user-groups-zurich-databricks-user-group-presents-christmas-special-hackathon-operation-silent-night-1/",
-    "source": "usergroups.databricks.com",
-    "blurb": "Festive team hackathon where the Zurich Databricks User Group turns a sabotage mystery into hands-on practice with Genie, Lakebase and Databricks Apps.",
-    "firstSeen": "2026-10-26"
-  },
-  {
     "id": "azure-zurich-user-group-xmas-special-2026",
     "title": "Azure Zurich User Group X-Mas Special 2026",
     "date": "2026-12-08",
@@ -297,7 +276,7 @@
     "id": "davos-catalyst-ai-summit-2027",
     "title": "Davos Catalyst: AI Summit 2027",
     "date": "2027-01-22",
-    "endDate": "2027-01-22",
+    "endDate": "2027-01-23",
     "city": "Davos",
     "venue": "Rätia Center, Promenade 40",
     "format": "Conference",
@@ -2745,8 +2724,8 @@
   {
     "id": "ai-builders-zurich-6-2027",
     "title": "AI Builders Zurich #6",
-    "date": "2027-02-04",
-    "endDate": "2027-02-04",
+    "date": "2027-02-03",
+    "endDate": "2027-02-03",
     "time": "18:30–21:00",
     "city": "Zurich",
     "venue": "Google Zurich, Europaallee (address shared after registration)",
@@ -3910,5 +3889,46 @@
     "source": "abraxas.ch",
     "blurb": "The tenth Work Smart webinar traces the step from Copilot chat to agents that act on their own, with a live demo of building one and lessons on rolling it out securely in municipal and cantonal administrations.",
     "firstSeen": "2026-12-10"
+  },
+  {
+    "id": "staatslabor-staatskantine-83-digital-public-infrastructure-2027",
+    "title": "staatskantine #83 — Digital Public Infrastructure",
+    "date": "2027-01-19",
+    "endDate": "2027-01-19",
+    "time": "12:00–13:15",
+    "city": "Online (CH)",
+    "format": "Webinar",
+    "topics": [
+      "Digital public infrastructure",
+      "Data infrastructure",
+      "Public sector"
+    ],
+    "organiser": "staatslabor",
+    "cost": "Free (registration required; for public-administration staff)",
+    "url": "https://www.staatslabor.ch/de/staatskantine-83-digital-public-infrastructure-building-foundations-of-modern-government",
+    "source": "staatslabor.ch",
+    "blurb": "English-language lunchtime session with David Eaves of UCL’s Institute for Innovation and Public Purpose on moving public administrations from siloed systems to shared digital public infrastructure — the capabilities it demands and the financing models that could sustain it — followed by discussion.",
+    "firstSeen": "2026-12-11"
+  },
+  {
+    "id": "implement-scaling-ai-use-case-factory-zurich-2027",
+    "title": "Scaling AI: How to Build an AI Use Case Factory",
+    "date": "2027-03-11",
+    "endDate": "2027-03-11",
+    "time": "16:00–18:30",
+    "city": "Zurich",
+    "venue": "Implement Consulting Group, Gutenbergstrasse 9",
+    "format": "Meetup",
+    "topics": [
+      "AI strategy",
+      "AI governance",
+      "AI-ready data"
+    ],
+    "organiser": "Implement Consulting Group",
+    "cost": "Free (registration required)",
+    "url": "https://implementconsultinggroup.com/events/scaling-ai-how-to-build-an-ai-use-case-factory",
+    "source": "implementconsultinggroup.com",
+    "blurb": "Afternoon session on getting AI past the pilot stage — making data AI-ready, setting up AI governance and operating models, and driving adoption — with Ben Torben-Nielsen of Roche and David Bader and Visho Jesudasan of Aveniq, followed by an apéro.",
+    "firstSeen": "2026-12-11"
   }
 ]
