@@ -1,0 +1,706 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Swiss Data Events//Calendar feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Swiss Data Events – Workshop
+X-WR-CALDESC:Upcoming AI and data events in Switzerland\, from swissdataeve
+ nts.ch
+X-WR-TIMEZONE:Europe/Zurich
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Zurich
+X-LIC-LOCATION:Europe/Zurich
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19810329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19961027T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:forgis-nvidia-physical-ai-hackathon-schlieren-2026@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261214
+SUMMARY:Forgis x NVIDIA Physical AI Hackathon
+LOCATION:Forgis HQ\, DARE Campus\, Zürcherstrasse 39d\, Schlieren
+DESCRIPTION:Two days of hands-on work with real industrial robot cells in S
+ chlieren\, where teams tackle contact-rich manipulation tasks such as cabl
+ e insertion\, assembly and inspection\, with every run recorded into an op
+ en benchmark dataset.\n\nOrganiser: Forgis AG (The Forge community)\, supp
+ orted by NVIDIA Inception and Silicon Highway\n\nDetails and registration:
+  https://swissdataevents.ch/events/forgis-nvidia-physical-ai-hackathon-sch
+ lieren-2026/
+URL:https://swissdataevents.ch/events/forgis-nvidia-physical-ai-hackathon-s
+ chlieren-2026/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mit-claude-in-die-agentic-economy-zurich-2026@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20261211T083000
+DTEND;TZID=Europe/Zurich:20261211T123000
+SUMMARY:Mit Claude in die Agentic Economy
+LOCATION:Fernfachhochschule Schweiz (FFHS) — Campus Gleisarena\, Zollstra
+ sse 17\, Zurich
+DESCRIPTION:A four-hour German-language hands-on workshop for non-programme
+ rs on using Claude and Claude Code to build their own office tools for quo
+ tes\, reports and filing.\n\nOrganiser: SPEKTRUM Partner GmbH\n\nDetails a
+ nd registration: https://swissdataevents.ch/events/mit-claude-in-die-agent
+ ic-economy-zurich-2026/
+URL:https://swissdataevents.ch/events/mit-claude-in-die-agentic-economy-zur
+ ich-2026/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ocei-atelier-ia-fondations-geneva-2026@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20261211T081500
+DTEND;TZID=Europe/Zurich:20261211T133000
+SUMMARY:Atelier IA pour les fondations et associations philanthropiques
+LOCATION:Société suisse des entrepreneurs (SSE)\, Rue de Malatrex 14\, Ge
+ neva
+DESCRIPTION:A practical French-language morning for Geneva foundations and 
+ philanthropic associations: an introduction to the common AI tools\, then 
+ guided exercises on admin work\, reviewing grant applications and reportin
+ g impact\, with attention to confidentiality and checking what the model p
+ roduces.\n\nOrganiser: Office cantonal de l'économie et de l'innovation (
+ OCEI) with SwissFoundations and proFonds\n\nDetails and registration: http
+ s://swissdataevents.ch/events/ocei-atelier-ia-fondations-geneva-2026/
+URL:https://swissdataevents.ch/events/ocei-atelier-ia-fondations-geneva-202
+ 6/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eth-ai-club-impulse-hack-6-zurich-2026@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20261214T170000
+DTEND;TZID=Europe/Zurich:20261214T200000
+SUMMARY:Impulse Hack #6
+LOCATION:Address shared on registration\, Zurich
+DESCRIPTION:A short evening hacking session where participants turn an AI i
+ dea into a working prototype in two to three hours\, followed by demos\, d
+ rinks and snacks.\n\nOrganiser: ETH AI Club with VMI and the ETH Student P
+ roject House\n\nDetails and registration: https://swissdataevents.ch/event
+ s/eth-ai-club-impulse-hack-6-zurich-2026/
+URL:https://swissdataevents.ch/events/eth-ai-club-impulse-hack-6-zurich-202
+ 6/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gluehwein-workshop-machine-learning-high-energy-physics-cern-2026@swiss
+ dataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261217
+SUMMARY:Glühwein Workshop 2026 — Machine Learning in High-Energy Physics
+LOCATION:CERN\, Salle Marie Skłodowska-Curie (40/S2-C01)\, Meyrin (Geneva)
+DESCRIPTION:Three-day workshop at CERN on recent machine-learning developme
+ nts and how they are applied in high-energy physics\, with an open call fo
+ r abstracts and guided tours of the ATLAS cavern.\n\nOrganiser: Universit
+ é de Genève (Tobias Golling group)\, hosted at CERN\n\nDetails and regis
+ tration: https://swissdataevents.ch/events/gluehwein-workshop-machine-lear
+ ning-high-energy-physics-cern-2026/
+URL:https://swissdataevents.ch/events/gluehwein-workshop-machine-learning-h
+ igh-energy-physics-cern-2026/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:swiss-ai-weeks-build-your-business-with-ai-zurich-2026@swissdataevents.
+ ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20261216T190000
+DTEND;TZID=Europe/Zurich:20261216T203000
+SUMMARY:Build Your Business with AI in 60 Minutes!
+LOCATION:Kraftwerk\, Selnaustrasse 25\, Zurich
+DESCRIPTION:A hands-on evening at the Kraftwerk where you take one idea thr
+ ough AI tools end to end — brand\, website or app prototype by vibe codi
+ ng\, and marketing copy — with no coding experience needed\, followed by
+  informal coffee and networking.\n\nOrganiser: Swiss {ai} Weeks with AIRIE
+ S\n\nDetails and registration: https://swissdataevents.ch/events/swiss-ai-
+ weeks-build-your-business-with-ai-zurich-2026/
+URL:https://swissdataevents.ch/events/swiss-ai-weeks-build-your-business-wi
+ th-ai-zurich-2026/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fer-geneve-masterclass-ia-2027-session-1@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270112T123000
+DTEND;TZID=Europe/Zurich:20270112T133000
+SUMMARY:AI Masterclass 2027 — Session 1
+LOCATION:Atrium\, Campus SPARK\, Chemin du Champ-des-Filles 4\, Plan-les-Ou
+ ates (Geneva)
+DESCRIPTION:First of FER Genève's ten free lunchtime masterclasses of 2027
+ \, on how a company can get started with AI\, presented by Pascal Eichenbe
+ rger.\n\nOrganiser: FER Genève\n\nDetails and registration: https://swiss
+ dataevents.ch/events/fer-geneve-masterclass-ia-2027-session-1/
+URL:https://swissdataevents.ch/events/fer-geneve-masterclass-ia-2027-sessio
+ n-1/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fer-geneve-preparer-deployer-ia-organisation-session-1-2027@swissdataev
+ ents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270112T090000
+DTEND;TZID=Europe/Zurich:20270112T170000
+SUMMARY:Préparer et déployer l'intelligence artificielle dans son organis
+ ation — Session 1
+LOCATION:Centre de formation FER Genève – SPARK\, Chemin du Champ-des-Fi
+ lles 4B\, Plan-les-Ouates (Geneva)
+DESCRIPTION:Two-day French-language seminar (12 and 19 January) on mapping 
+ business processes\, using the AI Business Canvas to identify and prioriti
+ se AI projects\, and leaving with a roadmap for a first deployment.\n\nRun
+ s until 19 Jan — see the event page for session dates.\n\nOrganiser: FER
+  Genève\n\nDetails and registration: https://swissdataevents.ch/events/fe
+ r-geneve-preparer-deployer-ia-organisation-session-1-2027/
+URL:https://swissdataevents.ch/events/fer-geneve-preparer-deployer-ia-organ
+ isation-session-1-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fer-geneve-comprendre-utiliser-ia-generatives-session-1-2027@swissdatae
+ vents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270113T090000
+DTEND;TZID=Europe/Zurich:20270113T170000
+SUMMARY:Comprendre et utiliser les intelligences artificielles générative
+ s — Session 1
+LOCATION:Centre de formation FER Genève – SPARK\, Chemin du Champ-des-Fi
+ lles 4B\, Plan-les-Ouates (Geneva)
+DESCRIPTION:One-day French-language seminar on how generative AI tools work
+ \, with hands-on prompting practice for text\, image\, sound and video mod
+ els\, aimed at communicators\, marketers and entrepreneurs.\n\nOrganiser: 
+ FER Genève\n\nDetails and registration: https://swissdataevents.ch/events
+ /fer-geneve-comprendre-utiliser-ia-generatives-session-1-2027/
+URL:https://swissdataevents.ch/events/fer-geneve-comprendre-utiliser-ia-gen
+ eratives-session-1-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ccif-mieux-decider-anticiper-ia-fribourg-2027@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270114T150000
+DTEND;TZID=Europe/Zurich:20270114T200000
+SUMMARY:Mieux décider et anticiper les transformations à l'ère de l'IA
+LOCATION:CCIF\, Route du Jura 37B\, Fribourg
+DESCRIPTION:Four-hour workshop at the Fribourg chamber of commerce\, led by
+  Vincent Nassar of IntoFlow\, for SME executives and board members: spotti
+ ng blind spots in an organisation\, human-centred leadership and responsib
+ le AI governance\, ending with one concrete first action and an apéro.\n\
+ nOrganiser: CCIF — Chambre de commerce et d'industrie du canton de Fribo
+ urg\n\nDetails and registration: https://swissdataevents.ch/events/ccif-mi
+ eux-decider-anticiper-ia-fribourg-2027/
+URL:https://swissdataevents.ch/events/ccif-mieux-decider-anticiper-ia-fribo
+ urg-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ost-software-engineering-vibe-code-aera-rapperswil-2027@swissdataevents
+ .ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270115T081500
+DTEND;TZID=Europe/Zurich:20270115T180000
+SUMMARY:Software Engineering in der Vibe-Code-Ära
+LOCATION:OST – Ostschweizer Fachhochschule\, Campus Rapperswil\, Raum 1.2
+ 13\, Rapperswil-Jona
+DESCRIPTION:One-day German-language course for senior engineers\, tech lead
+ s and CTOs who already code with agentic tools: build your own eval suite\
+ , an MCP tool wired to your build and test commands\, a CI hook that block
+ s bad AI patches\, and a cost-per-feature model comparison — working on 
+ your own repository. Limited to 16 participants.\n\nOrganiser: OST – Ost
+ schweizer Fachhochschule (Institut für Computational Engineering)\n\nDeta
+ ils and registration: https://swissdataevents.ch/events/ost-software-engin
+ eering-vibe-code-aera-rapperswil-2027/
+URL:https://swissdataevents.ch/events/ost-software-engineering-vibe-code-ae
+ ra-rapperswil-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bfh-weiterbildung-data-management-open-government-data-2027@swissdataev
+ ents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270124
+SUMMARY:Weiterbildung Data Management & Open Government Data
+LOCATION:BFH Departement Wirtschaft (hybrid\, also online)\, Bern
+DESCRIPTION:A three-day hybrid course on the foundations of data management
+  and open government data\, covering the legal framework\, cataloguing and
+  publishing with DCAT\, measuring data use\, and cases from federal and ca
+ ntonal administrations.\n\nOrganiser: Berner Fachhochschule (BFH)\, Instit
+ ut Public Sector Information\n\nDetails and registration: https://swissdat
+ aevents.ch/events/bfh-weiterbildung-data-management-open-government-data-2
+ 027/
+URL:https://swissdataevents.ch/events/bfh-weiterbildung-data-management-ope
+ n-government-data-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:epi-winterschool-generative-ai-wengen-2027@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270124
+SUMMARY:Generative AI for Epidemiology Researchers: Practical Skills and Re
+ sponsible Use
+LOCATION:Wengen\, Bernese Oberland\, Wengen (Bern)
+DESCRIPTION:A three-day course in Wengen on using generative AI responsibly
+  in research\, pairing lectures with computer practicals on analysis\, lit
+ erature searching\, scientific writing\, study websites and agentic AI —
+  and on where error\, bias and reproducibility break down.\n\nOrganiser: S
+ wiss Epidemiology Winter School\n\nDetails and registration: https://swiss
+ dataevents.ch/events/epi-winterschool-generative-ai-wengen-2027/
+URL:https://swissdataevents.ch/events/epi-winterschool-generative-ai-wengen
+ -2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:etherlaken-sprints-ai-edition-2027@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270125
+SUMMARY:ETHERLAKEN Sprints · AI Edition
+LOCATION:ETHERLAKEN campus\, Bönigstrasse 100\, Matten bei Interlaken (Ber
+ n)
+DESCRIPTION:A weekend sprint for up to 200 builders turning real AI cases f
+ rom Swiss companies — document and tender reading\, full-population chec
+ king\, assistants and agents — into working demos judged on the Sunday.\
+ n\nOrganiser: sprintd\, hosted by ETHERLAKEN\n\nDetails and registration: 
+ https://swissdataevents.ch/events/etherlaken-sprints-ai-edition-2027/
+URL:https://swissdataevents.ch/events/etherlaken-sprints-ai-edition-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sdsc-ai-for-decision-makers-eth-2027@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270122T090000
+DTEND;TZID=Europe/Zurich:20270122T170000
+SUMMARY:AI for Decision Makers — Executive Course at ETH Zurich
+LOCATION:Swiss AI Tower (Andreasturm)\, Andreasstrasse 5\, Oerlikon\, Zuric
+ h
+DESCRIPTION:A five-day English-language executive course for leaders who ne
+ ed to challenge assumptions on AI projects without becoming data scientist
+ s — data science foundations\, MLOps\, AI governance and ethics\, genera
+ tive AI and a first agent\, with an ETH Zurich certificate. Registration c
+ loses 15 January 2027.\n\nRuns until 5 Feb — see the event page for sess
+ ion dates.\n\nOrganiser: Swiss Data Science Center / ETH Zürich School fo
+ r Continuing Education\n\nDetails and registration: https://swissdataevent
+ s.ch/events/sdsc-ai-for-decision-makers-eth-2027/
+URL:https://swissdataevents.ch/events/sdsc-ai-for-decision-makers-eth-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:genai-zurich-hackathon-2027@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:GenAI Zürich Hackathon: From Prompt to Product
+LOCATION:Online\, with the on-site finals at Volkshaus Zürich\, Stauffache
+ rstrasse 60\, Zurich
+DESCRIPTION:Teams of two to five build prototypes for real partner challeng
+ es over about two weeks remotely\, then finish with two days on site and a
+  Main Stage pitch at the GenAI Zürich conference.\n\nRuns until 25 Feb 
+ — see the event page for session dates.\n\nOrganiser: GenAI Zürich GmbH
+ \n\nDetails and registration: https://swissdataevents.ch/events/genai-zuri
+ ch-hackathon-2027/
+URL:https://swissdataevents.ch/events/genai-zurich-hackathon-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bfh-ki-days-digitale-achtsamkeit-bern-2027@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270126T163000
+DTEND;TZID=Europe/Zurich:20270126T190000
+SUMMARY:KI-Days: Müssen wir alle meditieren? Digitale Achtsamkeit und die 
+ Wirksamkeit von KI-Einsatz
+LOCATION:BFH\, Effingerstrasse 47\, Bern
+DESCRIPTION:Alexander Hunziker and Joël Krapf on why constantly switching 
+ roles between client\, critic\, decision-maker and implementer when workin
+ g with AI agents makes conscious self-management a practical skill\, with 
+ a talk\, workshop and apéro.\n\nOrganiser: Berner Fachhochschule (BFH)\, 
+ Think Tank «Future of Work»\n\nDetails and registration: https://swissda
+ taevents.ch/events/bfh-ki-days-digitale-achtsamkeit-bern-2027/
+URL:https://swissdataevents.ch/events/bfh-ki-days-digitale-achtsamkeit-bern
+ -2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fer-geneve-anticiper-risques-ia-gouvernance-2027@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270129
+SUMMARY:Anticiper les risques des IA : exigences réglementaires et gouvern
+ ance
+LOCATION:Centre de formation FER Genève – SPARK\, Chemin du Champ-des-Fi
+ lles 4B\, Plan-les-Ouates (Geneva)
+DESCRIPTION:Two-day French-language seminar on assessing the security\, gov
+ ernance\, compliance and data-protection risks of AI solutions\, covering 
+ GDPR\, the AI Act and the Cyber Resilience Act and how to build a governan
+ ce approach that fits an SME.\n\nOrganiser: FER Genève\n\nDetails and reg
+ istration: https://swissdataevents.ch/events/fer-geneve-anticiper-risques-
+ ia-gouvernance-2027/
+URL:https://swissdataevents.ch/events/fer-geneve-anticiper-risques-ia-gouve
+ rnance-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ost-generative-ai-agentic-systems-rapperswil-2027@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270130
+SUMMARY:Generative AI & Agentische Systeme
+LOCATION:OST – Ostschweizer Fachhochschule\, Campus Rapperswil\, Rappersw
+ il-Jona
+DESCRIPTION:Two-day German-language course for developers\, architects\, da
+ ta scientists and ML engineers on building agentic LLM systems that surviv
+ e production: function calling\, hybrid-search RAG\, LangGraph topologies\
+ , security hardening and systematic evaluation. Places are limited.\n\nOrg
+ aniser: OST – Ostschweizer Fachhochschule (Institut für Computational E
+ ngineering)\n\nDetails and registration: https://swissdataevents.ch/events
+ /ost-generative-ai-agentic-systems-rapperswil-2027/
+URL:https://swissdataevents.ch/events/ost-generative-ai-agentic-systems-rap
+ perswil-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:staatslabor-ki-agenten-verwaltung-zurich-2027@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270202T091500
+DTEND;TZID=Europe/Zurich:20270202T170000
+SUMMARY:KI-Agenten in der öffentlichen Verwaltung — Potenziale\, Praxis 
+ und Grenzen von Agentic AI
+LOCATION:memox Europaallee\, Reitergasse 9\, Zurich
+DESCRIPTION:One-day course on how AI agents differ from chatbots and where 
+ they can realistically help public administrations\, with hands-on agent p
+ rototyping in Microsoft Azure tools and no programming experience needed.\
+ n\nOrganiser: staatslabor with AI Bridge\n\nDetails and registration: http
+ s://swissdataevents.ch/events/staatslabor-ki-agenten-verwaltung-zurich-202
+ 7/
+URL:https://swissdataevents.ch/events/staatslabor-ki-agenten-verwaltung-zur
+ ich-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fer-geneve-optimisez-productivite-microsoft-copilot-session-1-2027@swis
+ sdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270203T090000
+DTEND;TZID=Europe/Zurich:20270203T170000
+SUMMARY:Optimisez votre productivité avec Microsoft Copilot — Session 1
+LOCATION:Centre de formation FER Genève – SPARK\, Chemin du Champ-des-Fi
+ lles 4B\, Plan-les-Ouates (Geneva)
+DESCRIPTION:Hands-on French-language course on using Microsoft Copilot in e
+ veryday work — writing effective prompts and working with it in Word\, E
+ xcel\, PowerPoint and Teams\; a Copilot licence and a laptop are required.
+ \n\nOrganiser: FER Genève\n\nDetails and registration: https://swissdatae
+ vents.ch/events/fer-geneve-optimisez-productivite-microsoft-copilot-sessio
+ n-1-2027/
+URL:https://swissdataevents.ch/events/fer-geneve-optimisez-productivite-mic
+ rosoft-copilot-session-1-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:swiss-ai-summit-ai-quantum-course-zurich-2027@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270205T130000
+DTEND;TZID=Europe/Zurich:20270205T180000
+SUMMARY:AI & Quantum Course: From Foundations to Scalable Intelligence
+LOCATION:Headsquarter – The Artistic\, Stockerstrasse 33\, Zurich
+DESCRIPTION:An afternoon course run with Quantum Basel\, led by its CTO Jan
+  Mikolon\, bridging current AI practice and quantum technologies — from 
+ the foundations through to what it takes to scale.\n\nOrganiser: Swiss AI 
+ Summit / Quantum Basel\n\nDetails and registration: https://swissdataevent
+ s.ch/events/swiss-ai-summit-ai-quantum-course-zurich-2027/
+URL:https://swissdataevents.ch/events/swiss-ai-summit-ai-quantum-course-zur
+ ich-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fer-geneve-masterclass-ia-2027-session-2@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270209T123000
+DTEND;TZID=Europe/Zurich:20270209T133000
+SUMMARY:AI Masterclass 2027 — Session 2
+LOCATION:Atrium\, Campus SPARK\, Chemin du Champ-des-Filles 4\, Plan-les-Ou
+ ates (Geneva)
+DESCRIPTION:Second of FER Genève's free 2027 lunchtime masterclasses\, on 
+ how AI is changing what each job function actually does.\n\nOrganiser: FER
+  Genève\n\nDetails and registration: https://swissdataevents.ch/events/fe
+ r-geneve-masterclass-ia-2027-session-2/
+URL:https://swissdataevents.ch/events/fer-geneve-masterclass-ia-2027-sessio
+ n-2/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:swiss-excellence-forum-ki-kompetenz-fuehrungsalltag-2027@swissdataevent
+ s.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270218T083000
+DTEND;TZID=Europe/Zurich:20270218T110000
+SUMMARY:KI-Kompetenz im Führungsalltag — Webinar in vier Modulen
+LOCATION:Online
+DESCRIPTION:A four-module online course for managers on prompting and conte
+ xt\, using Copilot\, ChatGPT and NotebookLM\, automating workflows with ag
+ ents\, data protection\, and drafting an organisation-wide AI roadmap.\n\n
+ Runs until 15 Apr — see the event page for session dates.\n\nOrganiser: 
+ Swiss Excellence Forum\n\nDetails and registration: https://swissdataevent
+ s.ch/events/swiss-excellence-forum-ki-kompetenz-fuehrungsalltag-2027/
+URL:https://swissdataevents.ch/events/swiss-excellence-forum-ki-kompetenz-f
+ uehrungsalltag-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:staatslabor-agentische-workflows-expertenkurs-bern-2027@swissdataevents
+ .ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270223T091500
+DTEND;TZID=Europe/Zurich:20270223T170000
+SUMMARY:KI selbständig arbeiten lassen — Agentische Workflows mit Wissen
+ sbasis und Skills
+LOCATION:staatslabor\, Bundesgasse 16\, Bern
+DESCRIPTION:A no-code expert course for public-administration staff who alr
+ eady use AI daily: build a knowledge base\, write reusable skills\, wire u
+ p an agent that uses both\, and work out where human oversight has to stay
+ .\n\nOrganiser: staatslabor with AI Bridge\n\nDetails and registration: ht
+ tps://swissdataevents.ch/events/staatslabor-agentische-workflows-expertenk
+ urs-bern-2027/
+URL:https://swissdataevents.ch/events/staatslabor-agentische-workflows-expe
+ rtenkurs-bern-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eth-ai-club-pretrain-1-build-a-gpt-zurich-2027@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270224T170000
+DTEND;TZID=Europe/Zurich:20270224T203000
+SUMMARY:PRETRAIN #1: Build a GPT
+LOCATION:Address shared on registration\, Zurich
+DESCRIPTION:A hands-on PyTorch workshop where participants build a small au
+ toregressive transformer of the kind behind modern chatbots\, train it and
+  sample text from it.\n\nOrganiser: ETH AI Club\n\nDetails and registratio
+ n: https://swissdataevents.ch/events/eth-ai-club-pretrain-1-build-a-gpt-zu
+ rich-2027/
+URL:https://swissdataevents.ch/events/eth-ai-club-pretrain-1-build-a-gpt-zu
+ rich-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hack-apertus-davos-2027@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270304
+SUMMARY:Hack Apertus — Davos
+LOCATION:Davos Congress Centre
+DESCRIPTION:The Davos on-site stage of the Hack Apertus series: two days of
+  building with Apertus\, Switzerland’s open sovereign language model\, a
+ head of the Grand Finals in St. Gallen in May.\n\nOrganiser: aiLights Asso
+ ciation\, with Artifact and Swiss Engineering STV UTS ATS\n\nDetails and r
+ egistration: https://swissdataevents.ch/events/hack-apertus-davos-2027/
+URL:https://swissdataevents.ch/events/hack-apertus-davos-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dbta-ffhs-data-science-agentic-era-zurich-2027@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270305T133000
+DTEND;TZID=Europe/Zurich:20270305T170000
+SUMMARY:DBTA & FFHS Workshop: Data Science in the Agentic Era
+LOCATION:Fernfachhochschule Schweiz (FFHS)\, Campus Gleisarena\, Zollstrass
+ e 17\, Zurich
+DESCRIPTION:Afternoon workshop on what is left of the data scientist’s jo
+ b once agents write the queries\, clean the data and build the pipelines 
+ — who governs these systems\, who is accountable\, and what universities
+  should still teach.\n\nOrganiser: DBTA (Database Technology Association o
+ f the Swiss Informatics Society) with FFHS\n\nDetails and registration: ht
+ tps://swissdataevents.ch/events/dbta-ffhs-data-science-agentic-era-zurich-
+ 2027/
+URL:https://swissdataevents.ch/events/dbta-ffhs-data-science-agentic-era-zu
+ rich-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fer-geneve-masterclass-ia-2027-session-3@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270309T123000
+DTEND;TZID=Europe/Zurich:20270309T133000
+SUMMARY:AI Masterclass 2027 — Session 3
+LOCATION:Atrium\, Campus SPARK\, Chemin du Champ-des-Filles 4\, Plan-les-Ou
+ ates (Geneva)
+DESCRIPTION:Third of FER Genève's free 2027 lunchtime masterclasses\, on b
+ ringing AI into teams and supporting day-to-day adoption.\n\nOrganiser: FE
+ R Genève\n\nDetails and registration: https://swissdataevents.ch/events/f
+ er-geneve-masterclass-ia-2027-session-3/
+URL:https://swissdataevents.ch/events/fer-geneve-masterclass-ia-2027-sessio
+ n-3/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pictet-hackathon-2027-geneva@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270313
+SUMMARY:Pictet Hackathon 2027 — Agentic AI Meets Investment
+LOCATION:Pictet\, Lab 66\, Geneva
+DESCRIPTION:A two-day hackathon in Geneva\, run as an official side event o
+ f the Applied Machine Learning Days\, where mixed teams of Pictet employee
+ s\, students and external builders turn real financial-services challenges
+  into working agentic-AI prototypes\; applications close on 7 January 2027
+ .\n\nOrganiser: Tenity with the Pictet Group\n\nDetails and registration: 
+ https://swissdataevents.ch/events/pictet-hackathon-2027-geneva/
+URL:https://swissdataevents.ch/events/pictet-hackathon-2027-geneva/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ost-software-engineering-vibe-code-aera-st-gallen-2027@swissdataevents.
+ ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270312T080000
+DTEND;TZID=Europe/Zurich:20270312T180000
+SUMMARY:Software Engineering in der Vibe-Code-Ära
+LOCATION:OST – Ostschweizer Fachhochschule\, Campus St. Gallen\, Raum FZ.
+ 0211
+DESCRIPTION:One-day German-language course for senior engineers\, tech lead
+ s and CTOs who already code with agentic tools: build your own eval suite\
+ , an MCP tool wired to your build and test commands\, a CI hook that block
+ s bad AI patches\, and a cost-per-feature model comparison — working on 
+ your own repository. Limited to 16 participants.\n\nOrganiser: OST – Ost
+ schweizer Fachhochschule (Institut für Computational Engineering)\n\nDeta
+ ils and registration: https://swissdataevents.ch/events/ost-software-engin
+ eering-vibe-code-aera-st-gallen-2027/
+URL:https://swissdataevents.ch/events/ost-software-engineering-vibe-code-ae
+ ra-st-gallen-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bfh-ki-days-fuehren-mit-ki-bern-2027@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270316T163000
+DTEND;TZID=Europe/Zurich:20270316T190000
+SUMMARY:KI-Days: Führen mit KI — innovativ oder unglaubwürdig?
+LOCATION:BFH\, Effingerstrasse 47\, Bern
+DESCRIPTION:Professors Nikolaus Obwegeser and Jennifer Hehn on how managers
+  can lean on AI without eroding authenticity and trust\, in a talk-and-wor
+ kshop evening with an apéro.\n\nOrganiser: Berner Fachhochschule (BFH)\, 
+ Think Tank «Future of Work»\n\nDetails and registration: https://swissda
+ taevents.ch/events/bfh-ki-days-fuehren-mit-ki-bern-2027/
+URL:https://swissdataevents.ch/events/bfh-ki-days-fuehren-mit-ki-bern-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:staatslabor-ki-tools-prompting-st-gallen-2027@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270316T091500
+DTEND;TZID=Europe/Zurich:20270316T170000
+SUMMARY:Effizienter Arbeiten mit KI-Tools wie ChatGPT — Prompting für di
+ e öffentliche Verwaltung
+LOCATION:BVS St. Gallen\, Vadianstrasse 45
+DESCRIPTION:A full-day German-language basic course for public-sector staff
+  on how language models work and how to prompt them for real tasks — lon
+ g reports\, letters and research — within internal guidelines and data-p
+ rotection rules.\n\nOrganiser: staatslabor with AI Bridge\n\nDetails and r
+ egistration: https://swissdataevents.ch/events/staatslabor-ki-tools-prompt
+ ing-st-gallen-2027/
+URL:https://swissdataevents.ch/events/staatslabor-ki-tools-prompting-st-gal
+ len-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fer-geneve-ia-fonctions-administratives-session-1-2027@swissdataevents.
+ ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270317T090000
+DTEND;TZID=Europe/Zurich:20270317T123000
+SUMMARY:L’IA au service des fonctions administratives — Session 1
+LOCATION:Centre de formation FER Genève – SPARK\, Chemin du Champ-des-Fi
+ lles 4B\, Plan-les-Ouates (Geneva)
+DESCRIPTION:Half-day hands-on course in French on cutting repetitive admini
+ strative work with AI — drafting\, summarising\, email and meeting repor
+ ts — where participants build reusable templates to take away.\n\nOrgani
+ ser: FER Genève\n\nDetails and registration: https://swissdataevents.ch/e
+ vents/fer-geneve-ia-fonctions-administratives-session-1-2027/
+URL:https://swissdataevents.ch/events/fer-geneve-ia-fonctions-administrativ
+ es-session-1-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:staatslabor-ki-tools-prompting-zurich-2027@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270317T091500
+DTEND;TZID=Europe/Zurich:20270317T170000
+SUMMARY:Effizienter Arbeiten mit KI-Tools wie ChatGPT — Prompting für di
+ e öffentliche Verwaltung
+LOCATION:Venue announced closer to the date\, Zurich
+DESCRIPTION:The Zurich run of staatslabor’s full-day German-language prom
+ pting course for public administration: how language models work\, prompt 
+ techniques\, and practice on concrete day-to-day tasks.\n\nOrganiser: staa
+ tslabor with AI Bridge\n\nDetails and registration: https://swissdataevent
+ s.ch/events/staatslabor-ki-tools-prompting-zurich-2027/
+URL:https://swissdataevents.ch/events/staatslabor-ki-tools-prompting-zurich
+ -2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:staatslabor-advanced-prompting-verwaltung-zurich-2027-04@swissdataevent
+ s.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270406T091500
+DTEND;TZID=Europe/Zurich:20270406T170000
+SUMMARY:Bessere Ergebnisse mit generativer KI — Advanced Prompting für d
+ ie öffentliche Verwaltung
+LOCATION:Venue announced closer to the date\, Zurich
+DESCRIPTION:An advanced German-language day on getting dependable results o
+ ut of generative AI in public administration\, for people who already use 
+ chatbots and want to go beyond simple prompts.\n\nOrganiser: staatslabor w
+ ith AI Bridge\n\nDetails and registration: https://swissdataevents.ch/even
+ ts/staatslabor-advanced-prompting-verwaltung-zurich-2027-04/
+URL:https://swissdataevents.ch/events/staatslabor-advanced-prompting-verwal
+ tung-zurich-2027-04/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

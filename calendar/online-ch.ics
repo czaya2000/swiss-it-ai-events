@@ -1,0 +1,472 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Swiss Data Events//Calendar feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Swiss Data Events – Online (CH)
+X-WR-CALDESC:Upcoming AI and data events in Switzerland\, from swissdataeve
+ nts.ch
+X-WR-TIMEZONE:Europe/Zurich
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Zurich
+X-LIC-LOCATION:Europe/Zurich
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19810329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19961027T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:young-ai-leaders-geneva-summit-youth-webinar-2026@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20261214T171500
+DTEND;TZID=Europe/Zurich:20261214T174500
+SUMMARY:Geneva AI Summit 2027: Opportunities for Youth
+LOCATION:Online
+DESCRIPTION:Short online session with Milla Merazzi of the Federal Office o
+ f Communications on how the Geneva AI Summit 2027 is being prepared and ho
+ w young people can take part through the Road to Geneva and its Call for I
+ nput.\n\nOrganiser: Young AI Leaders — Geneva Hub\n\nDetails and registr
+ ation: https://swissdataevents.ch/events/young-ai-leaders-geneva-summit-yo
+ uth-webinar-2026/
+URL:https://swissdataevents.ch/events/young-ai-leaders-geneva-summit-youth-
+ webinar-2026/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smartfeld-webinar-quantencomputer-2026@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20261216T173000
+DTEND;TZID=Europe/Zurich:20261216T183000
+SUMMARY:Webinar: Wie funktioniert ein Quantencomputer?
+LOCATION:Online
+DESCRIPTION:Quantum optics researcher Wolfgang Geist gives a jargon-free in
+ troduction to quantum computing — superposition\, entanglement and measu
+ rement\, illustrated by quantum teleportation — and sorts out where it g
+ enuinely connects to AI and where that is still research.\n\nOrganiser: Ve
+ rein Smartfeld\, St. Gallen\n\nDetails and registration: https://swissdata
+ events.ch/events/smartfeld-webinar-quantencomputer-2026/
+URL:https://swissdataevents.ch/events/smartfeld-webinar-quantencomputer-202
+ 6/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:boss-info-ki-datenschutz-webinar-2026@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20261217T110000
+DTEND;TZID=Europe/Zurich:20261217T114500
+SUMMARY:KI ja – aber sicher: Datenschutz im Arbeitsalltag mit ChatGPT\, C
+ opilot & Co.
+LOCATION:Online
+DESCRIPTION:A 45-minute German-language webinar on using ChatGPT and Micros
+ oft Copilot without breaching the Swiss Data Protection Act\, including wh
+ at never belongs in a public AI tool and how to draft an internal AI polic
+ y.\n\nOrganiser: Boss Info AG\n\nDetails and registration: https://swissda
+ taevents.ch/events/boss-info-ki-datenschutz-webinar-2026/
+URL:https://swissdataevents.ch/events/boss-info-ki-datenschutz-webinar-2026
+ /
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dama-visium-everybody-wants-ai-webinar-2026@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20261217T170000
+DTEND;TZID=Europe/Zurich:20261217T180000
+SUMMARY:Everybody Wants AI. Nobody Wants to Fix the Data.
+LOCATION:Online
+DESCRIPTION:Cristina Bote Ruiz of Visium and Aslam Cader\, data governance 
+ officer at Swissquote\, on why AI programmes stall on the state of the und
+ erlying data and what it takes to fix the foundations first.\n\nOrganiser:
+  DAMA Switzerland – Zürich Chapter with Visium\n\nDetails and registrat
+ ion: https://swissdataevents.ch/events/dama-visium-everybody-wants-ai-webi
+ nar-2026/
+URL:https://swissdataevents.ch/events/dama-visium-everybody-wants-ai-webina
+ r-2026/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:swissict-webinar-ki-strategie-20-minuten-2027-01-12@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270112T163000
+DTEND;TZID=Europe/Zurich:20270112T170000
+SUMMARY:swissICT Webinar: KI-Strategie in 20 Minuten — vom Prinzip zur Pr
+ iorisierung
+LOCATION:Online
+DESCRIPTION:Prof. Bramwell Kaltenrieder of BFH compares six proven approach
+ es to AI strategy and hands over a Swiss-focused standard process\, from A
+ I ambition through use-case prioritisation to scaling\, with the EU AI Act
+  in the background.\n\nOrganiser: swissICT Fachgruppe Digital Transformati
+ on Insight\n\nDetails and registration: https://swissdataevents.ch/events/
+ swissict-webinar-ki-strategie-20-minuten-2027-01-12/
+URL:https://swissdataevents.ch/events/swissict-webinar-ki-strategie-20-minu
+ ten-2027-01-12/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ai4all-lunch-learn-deepfakes-2027@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270118T120000
+DTEND;TZID=Europe/Zurich:20270118T130000
+SUMMARY:Lunch & Learn: Täuschend echt — Deepfakes im Alltag erkennen und
+  einordnen
+LOCATION:Online
+DESCRIPTION:Lunchtime session with AI consultant Vero Sallenbach on how dee
+ pfakes are made\, why no single visual or audio tell is reliable\, and a s
+ tep-by-step check for source\, context and cross-referencing\, with a shor
+ t checklist to take away.\n\nOrganiser: AI4ALL Switzerland\n\nDetails and 
+ registration: https://swissdataevents.ch/events/ai4all-lunch-learn-deepfak
+ es-2027/
+URL:https://swissdataevents.ch/events/ai4all-lunch-learn-deepfakes-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:staatslabor-staatskantine-83-digital-public-infrastructure-2027@swissda
+ taevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270119T120000
+DTEND;TZID=Europe/Zurich:20270119T131500
+SUMMARY:staatskantine #83 — Digital Public Infrastructure
+LOCATION:Online
+DESCRIPTION:English-language lunchtime session with David Eaves of UCL’s 
+ Institute for Innovation and Public Purpose on moving public administratio
+ ns from siloed systems to shared digital public infrastructure — the cap
+ abilities it demands and the financing models that could sustain it — fo
+ llowed by discussion.\n\nOrganiser: staatslabor\n\nDetails and registratio
+ n: https://swissdataevents.ch/events/staatslabor-staatskantine-83-digital-
+ public-infrastructure-2027/
+URL:https://swissdataevents.ch/events/staatslabor-staatskantine-83-digital-
+ public-infrastructure-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:swiss-insights-training-survey-questions-llms-2027@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270119T160000
+DTEND;TZID=Europe/Zurich:20270119T170000
+SUMMARY:Swiss Insights TRAINING — Generating Survey Questions with LLMs
+LOCATION:Online
+DESCRIPTION:Anna Fuchs (Social Data Science and AI Lab\, LMU Munich) presen
+ ts a study that benchmarked five large language models and three prompting
+  techniques against the Survey Quality Predictor\, and what it says about 
+ where LLM-written items still fall short.\n\nOrganiser: Swiss Insights (Sw
+ iss Data Insights Association)\n\nDetails and registration: https://swissd
+ ataevents.ch/events/swiss-insights-training-survey-questions-llms-2027/
+URL:https://swissdataevents.ch/events/swiss-insights-training-survey-questi
+ ons-llms-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:netzmedien-itris-speicherkrise-souveraene-ki-webinar-2027@swissdataeven
+ ts.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270121T100000
+DTEND;TZID=Europe/Zurich:20270121T105500
+SUMMARY:Speicherkrise und souveräne KI — das muss 2027 auf der Agenda st
+ ehen
+LOCATION:Online
+DESCRIPTION:ITRIS One CTO Anatol Studler on why storage capacity and sovere
+ ign AI belong on the 2027 agenda for Swiss IT teams\, in a short moderated
+  webinar run by Netzmedien.\n\nOrganiser: Netzmedien AG with ITRIS One\n\n
+ Details and registration: https://swissdataevents.ch/events/netzmedien-itr
+ is-speicherkrise-souveraene-ki-webinar-2027/
+URL:https://swissdataevents.ch/events/netzmedien-itris-speicherkrise-souver
+ aene-ki-webinar-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alpict-techdemo-x-skilder-2027@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270126T123000
+DTEND;TZID=Europe/Zurich:20270126T130000
+SUMMARY:#TechDemo x skilder — l’agentisation des compétences
+LOCATION:Online
+DESCRIPTION:Half-hour live stream on Alp ICT’s channel with Nicolas Corod
+ \, founder of the Swiss start-up skilder\, on turning business know-how in
+ to skills that AI assistants and agents can actually use\, and how to shar
+ e and govern them across an organisation.\n\nOrganiser: Alp ICT\n\nDetails
+  and registration: https://swissdataevents.ch/events/alpict-techdemo-x-ski
+ lder-2027/
+URL:https://swissdataevents.ch/events/alpict-techdemo-x-skilder-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smartfeld-webinar-skill-building-2027@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270126T173000
+DTEND;TZID=Europe/Zurich:20270126T183000
+SUMMARY:Webinar: Skill Building statt Skill Skipping
+LOCATION:Online
+DESCRIPTION:Manuel Garzi of the PH St. Gallen on why people reach for the A
+ I shortcut\, what skill skipping\, cognitive offloading and deskilling do 
+ to learning\, and how to keep generative AI useful rather than corrosive i
+ n teaching.\n\nOrganiser: Verein Smartfeld\, St. Gallen\n\nDetails and reg
+ istration: https://swissdataevents.ch/events/smartfeld-webinar-skill-build
+ ing-2027/
+URL:https://swissdataevents.ch/events/smartfeld-webinar-skill-building-2027
+ /
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:swissict-webinar-ki-strategie-20-minuten-2027-01-27@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270127T163000
+DTEND;TZID=Europe/Zurich:20270127T170000
+SUMMARY:swissICT Webinar: KI-Strategie in 20 Minuten — vom Prinzip zur Pr
+ iorisierung (Januar-Wiederholung)
+LOCATION:Online
+DESCRIPTION:Repeat of the 20-minute AI strategy session with Prof. Bramwell
+  Kaltenrieder of BFH: six proven approaches compared and a Swiss-focused s
+ tandard process from AI ambition to use-case prioritisation and scaling.\n
+ \nOrganiser: swissICT Fachgruppe Digital Transformation Insight\n\nDetails
+  and registration: https://swissdataevents.ch/events/swissict-webinar-ki-s
+ trategie-20-minuten-2027-01-27/
+URL:https://swissdataevents.ch/events/swissict-webinar-ki-strategie-20-minu
+ ten-2027-01-27/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:good-ai-society-ai-survival-post-internet-crash-2027@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270128T180000
+DTEND;TZID=Europe/Zurich:20270128T200000
+SUMMARY:AI Survival for a Post-Internet Crash
+LOCATION:Online
+DESCRIPTION:The Geneva-based Good AI Society looks at how to keep an AI ass
+ istant usable when the connection goes — power failures\, cyberattacks\,
+  cable cuts — and what running models locally actually requires.\n\nOrga
+ niser: Good AI Society\n\nDetails and registration: https://swissdataevent
+ s.ch/events/good-ai-society-ai-survival-post-internet-crash-2027/
+URL:https://swissdataevents.ch/events/good-ai-society-ai-survival-post-inte
+ rnet-crash-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:swissict-webinar-ki-tools-effizienz-2027@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270209T160000
+DTEND;TZID=Europe/Zurich:20270209T163000
+SUMMARY:swissICT Webinar: KI-Tools für mehr Effizienz — welche passen zu
+  meinem Unternehmen?
+LOCATION:Online
+DESCRIPTION:Moritz Maier of BFH gives practical criteria for picking betwee
+ n ChatGPT\, Copilot\, Gemini\, Claude and the long tail of niche tools\, s
+ orted by use case\, data-protection requirements and team size.\n\nOrganis
+ er: swissICT Fachgruppe Digital Transformation Insight\n\nDetails and regi
+ stration: https://swissdataevents.ch/events/swissict-webinar-ki-tools-effi
+ zienz-2027/
+URL:https://swissdataevents.ch/events/swissict-webinar-ki-tools-effizienz-2
+ 027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:swiss-excellence-forum-ki-kompetenz-fuehrungsalltag-2027@swissdataevent
+ s.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270218T083000
+DTEND;TZID=Europe/Zurich:20270218T110000
+SUMMARY:KI-Kompetenz im Führungsalltag — Webinar in vier Modulen
+LOCATION:Online
+DESCRIPTION:A four-module online course for managers on prompting and conte
+ xt\, using Copilot\, ChatGPT and NotebookLM\, automating workflows with ag
+ ents\, data protection\, and drafting an organisation-wide AI roadmap.\n\n
+ Runs until 15 Apr — see the event page for session dates.\n\nOrganiser: 
+ Swiss Excellence Forum\n\nDetails and registration: https://swissdataevent
+ s.ch/events/swiss-excellence-forum-ki-kompetenz-fuehrungsalltag-2027/
+URL:https://swissdataevents.ch/events/swiss-excellence-forum-ki-kompetenz-f
+ uehrungsalltag-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:global-power-platform-bootcamp-2027-switzerland@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270221
+SUMMARY:Global Power Platform Bootcamp 2027 — Switzerland Edition
+LOCATION:Online
+DESCRIPTION:The Swiss edition of the worldwide community bootcamp\, run ove
+ r two days as a free Teams webinar in German and English: community sessio
+ ns on Power Apps\, Power Automate\, Power BI\, Power Pages and Copilot Stu
+ dio\, from first flows to building and running agents.\n\nOrganiser: Power
+  Platform User Group Deutschschweiz\n\nDetails and registration: https://s
+ wissdataevents.ch/events/global-power-platform-bootcamp-2027-switzerland/
+URL:https://swissdataevents.ch/events/global-power-platform-bootcamp-2027-s
+ witzerland/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bfh-digital-snack-ai-first-headhunting-2027@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270223T120000
+DTEND;TZID=Europe/Zurich:20270223T130000
+SUMMARY:Digital Snack: AI First im Headhunting — was KI-Agenten in der Ta
+ lent-Akquise heute leisten
+LOCATION:Online
+DESCRIPTION:CareerTeam Schweiz founder Fabian Weber on replacing most of an
+  executive search firm’s research team with AI agents in 2026: which too
+ ls\, how they work together\, and where they still fall short.\n\nOrganise
+ r: Berner Fachhochschule (BFH)\, Departement Wirtschaft (Business Skills B
+ ox)\n\nDetails and registration: https://swissdataevents.ch/events/bfh-dig
+ ital-snack-ai-first-headhunting-2027/
+URL:https://swissdataevents.ch/events/bfh-digital-snack-ai-first-headhuntin
+ g-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:swiss-insights-training-ki-betriebliche-marktforschung-2027@swissdataev
+ ents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270302T100000
+DTEND;TZID=Europe/Zurich:20270302T120000
+SUMMARY:Swiss Insights TRAINING — KI in der betrieblichen Marktforschung
+LOCATION:Online
+DESCRIPTION:German-language webinar with Karin Hagemann (S-Communication Se
+ rvices) on putting generative AI and agentic workflows to work in in-house
+  research teams\, including building small tools yourself and where the li
+ mits sit.\n\nOrganiser: Swiss Insights (Swiss Data Insights Association)\n
+ \nDetails and registration: https://swissdataevents.ch/events/swiss-insigh
+ ts-training-ki-betriebliche-marktforschung-2027/
+URL:https://swissdataevents.ch/events/swiss-insights-training-ki-betrieblic
+ he-marktforschung-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smartfeld-webinar-deepfakes-im-unterricht-2027@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270303T173000
+DTEND;TZID=Europe/Zurich:20270303T183000
+SUMMARY:Webinar: Chancen und Risiken von Deepfakes im Unterricht
+LOCATION:Online
+DESCRIPTION:A one-hour German-language webinar with researcher Patric Raemy
+  on AI-generated images\, video and voice in the classroom\, covering medi
+ a literacy\, disinformation and where the ethical limits sit.\n\nOrganiser
+ : Verein Smartfeld\, St. Gallen\n\nDetails and registration: https://swiss
+ dataevents.ch/events/smartfeld-webinar-deepfakes-im-unterricht-2027/
+URL:https://swissdataevents.ch/events/smartfeld-webinar-deepfakes-im-unterr
+ icht-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:swiss-insights-training-survey-questions-llms-2027-03@swissdataevents.c
+ h
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270309T160000
+DTEND;TZID=Europe/Zurich:20270309T170000
+SUMMARY:Swiss Insights TRAINING — Generating Survey Questions with LLMs (
+ repeat)
+LOCATION:Online
+DESCRIPTION:Repeat of the January session: Anna Fuchs (Social Data Science 
+ and AI Lab\, LMU Munich) on a study that benchmarked five large language m
+ odels and three prompting techniques against the Survey Quality Predictor\
+ , and where LLM-written survey items still fall short.\n\nOrganiser: Swiss
+  Insights (Swiss Data Insights Association)\n\nDetails and registration: h
+ ttps://swissdataevents.ch/events/swiss-insights-training-survey-questions-
+ llms-2027-03/
+URL:https://swissdataevents.ch/events/swiss-insights-training-survey-questi
+ ons-llms-2027-03/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smartfeld-webinar-feedback-mit-ki-2027@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270310T173000
+DTEND;TZID=Europe/Zurich:20270310T183000
+SUMMARY:Webinar: Mehr Aha\, weniger Warten – Feedback mit KI
+LOCATION:Online
+DESCRIPTION:Dan Vyleta\, Director of Education at Brian\, on using AI to gi
+ ve learners fast individual feedback on their work while the teacher keeps
+  oversight of the process\, followed by questions from the floor.\n\nOrgan
+ iser: Verein Smartfeld\, St. Gallen\n\nDetails and registration: https://s
+ wissdataevents.ch/events/smartfeld-webinar-feedback-mit-ki-2027/
+URL:https://swissdataevents.ch/events/smartfeld-webinar-feedback-mit-ki-202
+ 7/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:staatslabor-digitaler-impuls-bildungsdaten-datenschutz-2027@swissdataev
+ ents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270310T120000
+DTEND;TZID=Europe/Zurich:20270310T130000
+SUMMARY:Digitaler Impuls: Bildungsdaten verantwortungsvoll nutzen — Daten
+ schutz in der Praxis
+LOCATION:Online
+DESCRIPTION:A German-language lunchtime session with Dominika Blonski\, Dat
+ a Protection Commissioner of the Canton of Zurich\, on getting more out of
+  existing education data while handling especially sensitive school record
+ s properly.\n\nOrganiser: staatslabor\n\nDetails and registration: https:/
+ /swissdataevents.ch/events/staatslabor-digitaler-impuls-bildungsdaten-date
+ nschutz-2027/
+URL:https://swissdataevents.ch/events/staatslabor-digitaler-impuls-bildungs
+ daten-datenschutz-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:abraxas-work-smart-ki-chat-zum-ki-agenten-2027@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270316T103000
+DTEND;TZID=Europe/Zurich:20270316T113000
+SUMMARY:Work Smart: Vom KI-Chat zum KI-Agenten — Die nächste Stufe mit M
+ icrosoft Copilot
+LOCATION:Online
+DESCRIPTION:The tenth Work Smart webinar traces the step from Copilot chat 
+ to agents that act on their own\, with a live demo of building one and les
+ sons on rolling it out securely in municipal and cantonal administrations.
+ \n\nOrganiser: Abraxas Informatik AG\n\nDetails and registration: https://
+ swissdataevents.ch/events/abraxas-work-smart-ki-chat-zum-ki-agenten-2027/
+URL:https://swissdataevents.ch/events/abraxas-work-smart-ki-chat-zum-ki-age
+ nten-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smartfeld-webinar-copilot-datenschutz-2027@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270317T173000
+DTEND;TZID=Europe/Zurich:20270317T183000
+SUMMARY:Webinar: Copilot und Datenschutz im Schulalltag
+LOCATION:Online
+DESCRIPTION:Daniel von Büren\, Swiss Security Officer and Solution Enginee
+ r at Microsoft\, on what Copilot does with the data put into it — where 
+ it is stored\, who can reach it\, and how to handle confidential informati
+ on responsibly.\n\nOrganiser: Verein Smartfeld\, St. Gallen\n\nDetails and
+  registration: https://swissdataevents.ch/events/smartfeld-webinar-copilot
+ -datenschutz-2027/
+URL:https://swissdataevents.ch/events/smartfeld-webinar-copilot-datenschutz
+ -2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

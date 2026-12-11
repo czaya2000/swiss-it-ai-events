@@ -1,0 +1,297 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Swiss Data Events//Calendar feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Swiss Data Events – Bern
+X-WR-CALDESC:Upcoming AI and data events in Switzerland\, from swissdataeve
+ nts.ch
+X-WR-TIMEZONE:Europe/Zurich
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Zurich
+X-LIC-LOCATION:Europe/Zurich
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19810329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19961027T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ccif-mieux-decider-anticiper-ia-fribourg-2027@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270114T150000
+DTEND;TZID=Europe/Zurich:20270114T200000
+SUMMARY:Mieux décider et anticiper les transformations à l'ère de l'IA
+LOCATION:CCIF\, Route du Jura 37B\, Fribourg
+DESCRIPTION:Four-hour workshop at the Fribourg chamber of commerce\, led by
+  Vincent Nassar of IntoFlow\, for SME executives and board members: spotti
+ ng blind spots in an organisation\, human-centred leadership and responsib
+ le AI governance\, ending with one concrete first action and an apéro.\n\
+ nOrganiser: CCIF — Chambre de commerce et d'industrie du canton de Fribo
+ urg\n\nDetails and registration: https://swissdataevents.ch/events/ccif-mi
+ eux-decider-anticiper-ia-fribourg-2027/
+URL:https://swissdataevents.ch/events/ccif-mieux-decider-anticiper-ia-fribo
+ urg-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bfh-weiterbildung-data-management-open-government-data-2027@swissdataev
+ ents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270124
+SUMMARY:Weiterbildung Data Management & Open Government Data
+LOCATION:BFH Departement Wirtschaft (hybrid\, also online)\, Bern
+DESCRIPTION:A three-day hybrid course on the foundations of data management
+  and open government data\, covering the legal framework\, cataloguing and
+  publishing with DCAT\, measuring data use\, and cases from federal and ca
+ ntonal administrations.\n\nOrganiser: Berner Fachhochschule (BFH)\, Instit
+ ut Public Sector Information\n\nDetails and registration: https://swissdat
+ aevents.ch/events/bfh-weiterbildung-data-management-open-government-data-2
+ 027/
+URL:https://swissdataevents.ch/events/bfh-weiterbildung-data-management-ope
+ n-government-data-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:epi-winterschool-generative-ai-wengen-2027@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270124
+SUMMARY:Generative AI for Epidemiology Researchers: Practical Skills and Re
+ sponsible Use
+LOCATION:Wengen\, Bernese Oberland\, Wengen (Bern)
+DESCRIPTION:A three-day course in Wengen on using generative AI responsibly
+  in research\, pairing lectures with computer practicals on analysis\, lit
+ erature searching\, scientific writing\, study websites and agentic AI —
+  and on where error\, bias and reproducibility break down.\n\nOrganiser: S
+ wiss Epidemiology Winter School\n\nDetails and registration: https://swiss
+ dataevents.ch/events/epi-winterschool-generative-ai-wengen-2027/
+URL:https://swissdataevents.ch/events/epi-winterschool-generative-ai-wengen
+ -2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:etherlaken-sprints-ai-edition-2027@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270125
+SUMMARY:ETHERLAKEN Sprints · AI Edition
+LOCATION:ETHERLAKEN campus\, Bönigstrasse 100\, Matten bei Interlaken (Ber
+ n)
+DESCRIPTION:A weekend sprint for up to 200 builders turning real AI cases f
+ rom Swiss companies — document and tender reading\, full-population chec
+ king\, assistants and agents — into working demos judged on the Sunday.\
+ n\nOrganiser: sprintd\, hosted by ETHERLAKEN\n\nDetails and registration: 
+ https://swissdataevents.ch/events/etherlaken-sprints-ai-edition-2027/
+URL:https://swissdataevents.ch/events/etherlaken-sprints-ai-edition-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bfh-ki-days-digitale-achtsamkeit-bern-2027@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270126T163000
+DTEND;TZID=Europe/Zurich:20270126T190000
+SUMMARY:KI-Days: Müssen wir alle meditieren? Digitale Achtsamkeit und die 
+ Wirksamkeit von KI-Einsatz
+LOCATION:BFH\, Effingerstrasse 47\, Bern
+DESCRIPTION:Alexander Hunziker and Joël Krapf on why constantly switching 
+ roles between client\, critic\, decision-maker and implementer when workin
+ g with AI agents makes conscious self-management a practical skill\, with 
+ a talk\, workshop and apéro.\n\nOrganiser: Berner Fachhochschule (BFH)\, 
+ Think Tank «Future of Work»\n\nDetails and registration: https://swissda
+ taevents.ch/events/bfh-ki-days-digitale-achtsamkeit-bern-2027/
+URL:https://swissdataevents.ch/events/bfh-ki-days-digitale-achtsamkeit-bern
+ -2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-village-2027-fribourg@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270127T083000
+DTEND;TZID=Europe/Zurich:20270127T103000
+SUMMARY:AI Village 2027
+LOCATION:HEIA-FR\, Boulevard de Pérolles 80\, Fribourg
+DESCRIPTION:Day-long Swiss Cyber Storm spin-off bringing AI practitioners\,
+  students and security professionals together for hands-on workshops\, tal
+ ks\, demos and a CTF challenge on where AI and cybersecurity meet.\n\nOrga
+ niser: AI Village\, a spin-off of the Swiss Cyber Storm Association\n\nDet
+ ails and registration: https://swissdataevents.ch/events/ai-village-2027-f
+ ribourg/
+URL:https://swissdataevents.ch/events/ai-village-2027-fribourg/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sdsc-connect-environmental-sciences-bern-2027@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270203T090000
+DTEND;TZID=Europe/Zurich:20270203T163000
+SUMMARY:SDSC-Connect: Connecting Digital Environmental Sciences
+LOCATION:Central Bern venue to be announced
+DESCRIPTION:A day in Bern on making environmental data usable across discip
+ lines and institutions — data access and sharing\, data infrastructure\,
+  and the role of machine learning and AI across climate\, ecology\, hydrol
+ ogy\, the cryosphere\, natural hazards and agriculture\, with keynotes\, i
+ nvited talks\, break-outs and a poster fair. Seats are limited and the ven
+ ue is still to be announced.\n\nOrganiser: Swiss Data Science Center\n\nDe
+ tails and registration: https://swissdataevents.ch/events/sdsc-connect-env
+ ironmental-sciences-bern-2027/
+URL:https://swissdataevents.ch/events/sdsc-connect-environmental-sciences-b
+ ern-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-days-2027-fribourg@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:AI Days 2027 — Fribourg
+LOCATION:Fribourg
+DESCRIPTION:Fribourg leg of AI Days 2027\, the Swiss AI Center’s applied-
+ AI conference for SMEs\, closing the three-city edition with workshops\, t
+ alks and demos. Registration not yet open.\n\nOrganiser: HES-SO / Swiss AI
+  Center\n\nDetails and registration: https://swissdataevents.ch/events/ai-
+ days-2027-fribourg/
+URL:https://swissdataevents.ch/events/ai-days-2027-fribourg/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:swiss-tech-community-cheese-fest-bern-2027@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270219T173000
+DTEND;TZID=Europe/Zurich:20270219T220000
+SUMMARY:Swiss Tech Community Cheese Fest 2027
+LOCATION:Genossenschaft Berchtolderkeller\, Postgasse 60\, Bern
+DESCRIPTION:The Swiss Azure and Microsoft community’s annual get-together
+ \, moved to a new cellar venue in Bern: fondue or raclette\, drinks and no
+  sessions at all.\n\nOrganiser: Microsoft Azure Zürich User Group\n\nDeta
+ ils and registration: https://swissdataevents.ch/events/swiss-tech-communi
+ ty-cheese-fest-bern-2027/
+URL:https://swissdataevents.ch/events/swiss-tech-community-cheese-fest-bern
+ -2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:staatslabor-agentische-workflows-expertenkurs-bern-2027@swissdataevents
+ .ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270223T091500
+DTEND;TZID=Europe/Zurich:20270223T170000
+SUMMARY:KI selbständig arbeiten lassen — Agentische Workflows mit Wissen
+ sbasis und Skills
+LOCATION:staatslabor\, Bundesgasse 16\, Bern
+DESCRIPTION:A no-code expert course for public-administration staff who alr
+ eady use AI daily: build a knowledge base\, write reusable skills\, wire u
+ p an agent that uses both\, and work out where human oversight has to stay
+ .\n\nOrganiser: staatslabor with AI Bridge\n\nDetails and registration: ht
+ tps://swissdataevents.ch/events/staatslabor-agentische-workflows-expertenk
+ urs-bern-2027/
+URL:https://swissdataevents.ch/events/staatslabor-agentische-workflows-expe
+ rtenkurs-bern-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:swiss-cyber-security-days-2027-bern@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270225
+SUMMARY:Swiss Cyber Security Days 2027 — When AI Acts
+LOCATION:BernExpo\, Mingerstrasse 6
+DESCRIPTION:Two-day conference and exhibition built around AI shifting from
+  a supporting tool to an autonomous actor\, with keynotes and panels on th
+ e resulting questions of trust\, accountability and digital sovereignty.\n
+ \nOrganiser: BERNEXPO AG\n\nDetails and registration: https://swissdataeve
+ nts.ch/events/swiss-cyber-security-days-2027-bern/
+URL:https://swissdataevents.ch/events/swiss-cyber-security-days-2027-bern/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:international-humanoid-forum-2027-biel@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270227
+SUMMARY:3rd International Humanoid Forum
+LOCATION:Switzerland Innovation Park Biel/Bienne\, Biel/Bienne (Bern)
+DESCRIPTION:Two days on humanoid robots in industry — keynotes\, panels\,
+  live demonstrations\, hands-on sessions and matchmaking\, with speakers f
+ rom ETH Zurich\, Idiap\, Siemens\, NEURA Robotics and AGIBOT.\n\nOrganiser
+ : Switzerland Innovation Park Biel/Bienne (Swiss Smart Factory) with the S
+ wiss Robotics Association\n\nDetails and registration: https://swissdataev
+ ents.ch/events/international-humanoid-forum-2027-biel/
+URL:https://swissdataevents.ch/events/international-humanoid-forum-2027-bie
+ l/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wordcamp-switzerland-2027-murten@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270307
+SUMMARY:WordCamp Switzerland 2027
+LOCATION:Centre Loewenberg\, Murten (Bern)
+DESCRIPTION:The Swiss WordPress community conference\, moved from September
+  2026 to the Centre Loewenberg campus near Murten: a contributor day on th
+ e Friday and a full day of community talks and networking on the Saturday.
+ \n\nOrganiser: WordPress Switzerland community\n\nDetails and registration
+ : https://swissdataevents.ch/events/wordcamp-switzerland-2027-murten/
+URL:https://swissdataevents.ch/events/wordcamp-switzerland-2027-murten/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:digiday-bern-2027@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270315T100000
+DTEND;TZID=Europe/Zurich:20270315T180000
+SUMMARY:DigiDay Bern 2027 — Digitale Souveränität
+LOCATION:Kursaal Bern\, Kornhausstrasse 3
+DESCRIPTION:Day on digital sovereignty for the Swiss–Austrian e-governmen
+ t community\, covering the government cloud\, e-ID\, cybersecurity\, data 
+ governance and how AI is regulated and used across public administration a
+ nd industry.\n\nOrganiser: ADVANTAGE AUSTRIA Zürich\, in cooperation with
+  the Austrian Embassy in Bern\n\nDetails and registration: https://swissda
+ taevents.ch/events/digiday-bern-2027/
+URL:https://swissdataevents.ch/events/digiday-bern-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bfh-ki-days-fuehren-mit-ki-bern-2027@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270316T163000
+DTEND;TZID=Europe/Zurich:20270316T190000
+SUMMARY:KI-Days: Führen mit KI — innovativ oder unglaubwürdig?
+LOCATION:BFH\, Effingerstrasse 47\, Bern
+DESCRIPTION:Professors Nikolaus Obwegeser and Jennifer Hehn on how managers
+  can lean on AI without eroding authenticity and trust\, in a talk-and-wor
+ kshop evening with an apéro.\n\nOrganiser: Berner Fachhochschule (BFH)\, 
+ Think Tank «Future of Work»\n\nDetails and registration: https://swissda
+ taevents.ch/events/bfh-ki-days-fuehren-mit-ki-bern-2027/
+URL:https://swissdataevents.ch/events/bfh-ki-days-fuehren-mit-ki-bern-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

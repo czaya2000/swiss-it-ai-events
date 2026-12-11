@@ -1,0 +1,350 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Swiss Data Events//Calendar feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Swiss Data Events – Zurich – Workshop
+X-WR-CALDESC:Upcoming AI and data events in Switzerland\, from swissdataeve
+ nts.ch
+X-WR-TIMEZONE:Europe/Zurich
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Zurich
+X-LIC-LOCATION:Europe/Zurich
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19810329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19961027T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:forgis-nvidia-physical-ai-hackathon-schlieren-2026@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261214
+SUMMARY:Forgis x NVIDIA Physical AI Hackathon
+LOCATION:Forgis HQ\, DARE Campus\, Zürcherstrasse 39d\, Schlieren
+DESCRIPTION:Two days of hands-on work with real industrial robot cells in S
+ chlieren\, where teams tackle contact-rich manipulation tasks such as cabl
+ e insertion\, assembly and inspection\, with every run recorded into an op
+ en benchmark dataset.\n\nOrganiser: Forgis AG (The Forge community)\, supp
+ orted by NVIDIA Inception and Silicon Highway\n\nDetails and registration:
+  https://swissdataevents.ch/events/forgis-nvidia-physical-ai-hackathon-sch
+ lieren-2026/
+URL:https://swissdataevents.ch/events/forgis-nvidia-physical-ai-hackathon-s
+ chlieren-2026/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mit-claude-in-die-agentic-economy-zurich-2026@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20261211T083000
+DTEND;TZID=Europe/Zurich:20261211T123000
+SUMMARY:Mit Claude in die Agentic Economy
+LOCATION:Fernfachhochschule Schweiz (FFHS) — Campus Gleisarena\, Zollstra
+ sse 17\, Zurich
+DESCRIPTION:A four-hour German-language hands-on workshop for non-programme
+ rs on using Claude and Claude Code to build their own office tools for quo
+ tes\, reports and filing.\n\nOrganiser: SPEKTRUM Partner GmbH\n\nDetails a
+ nd registration: https://swissdataevents.ch/events/mit-claude-in-die-agent
+ ic-economy-zurich-2026/
+URL:https://swissdataevents.ch/events/mit-claude-in-die-agentic-economy-zur
+ ich-2026/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eth-ai-club-impulse-hack-6-zurich-2026@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20261214T170000
+DTEND;TZID=Europe/Zurich:20261214T200000
+SUMMARY:Impulse Hack #6
+LOCATION:Address shared on registration\, Zurich
+DESCRIPTION:A short evening hacking session where participants turn an AI i
+ dea into a working prototype in two to three hours\, followed by demos\, d
+ rinks and snacks.\n\nOrganiser: ETH AI Club with VMI and the ETH Student P
+ roject House\n\nDetails and registration: https://swissdataevents.ch/event
+ s/eth-ai-club-impulse-hack-6-zurich-2026/
+URL:https://swissdataevents.ch/events/eth-ai-club-impulse-hack-6-zurich-202
+ 6/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:swiss-ai-weeks-build-your-business-with-ai-zurich-2026@swissdataevents.
+ ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20261216T190000
+DTEND;TZID=Europe/Zurich:20261216T203000
+SUMMARY:Build Your Business with AI in 60 Minutes!
+LOCATION:Kraftwerk\, Selnaustrasse 25\, Zurich
+DESCRIPTION:A hands-on evening at the Kraftwerk where you take one idea thr
+ ough AI tools end to end — brand\, website or app prototype by vibe codi
+ ng\, and marketing copy — with no coding experience needed\, followed by
+  informal coffee and networking.\n\nOrganiser: Swiss {ai} Weeks with AIRIE
+ S\n\nDetails and registration: https://swissdataevents.ch/events/swiss-ai-
+ weeks-build-your-business-with-ai-zurich-2026/
+URL:https://swissdataevents.ch/events/swiss-ai-weeks-build-your-business-wi
+ th-ai-zurich-2026/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ost-software-engineering-vibe-code-aera-rapperswil-2027@swissdataevents
+ .ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270115T081500
+DTEND;TZID=Europe/Zurich:20270115T180000
+SUMMARY:Software Engineering in der Vibe-Code-Ära
+LOCATION:OST – Ostschweizer Fachhochschule\, Campus Rapperswil\, Raum 1.2
+ 13\, Rapperswil-Jona
+DESCRIPTION:One-day German-language course for senior engineers\, tech lead
+ s and CTOs who already code with agentic tools: build your own eval suite\
+ , an MCP tool wired to your build and test commands\, a CI hook that block
+ s bad AI patches\, and a cost-per-feature model comparison — working on 
+ your own repository. Limited to 16 participants.\n\nOrganiser: OST – Ost
+ schweizer Fachhochschule (Institut für Computational Engineering)\n\nDeta
+ ils and registration: https://swissdataevents.ch/events/ost-software-engin
+ eering-vibe-code-aera-rapperswil-2027/
+URL:https://swissdataevents.ch/events/ost-software-engineering-vibe-code-ae
+ ra-rapperswil-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sdsc-ai-for-decision-makers-eth-2027@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270122T090000
+DTEND;TZID=Europe/Zurich:20270122T170000
+SUMMARY:AI for Decision Makers — Executive Course at ETH Zurich
+LOCATION:Swiss AI Tower (Andreasturm)\, Andreasstrasse 5\, Oerlikon\, Zuric
+ h
+DESCRIPTION:A five-day English-language executive course for leaders who ne
+ ed to challenge assumptions on AI projects without becoming data scientist
+ s — data science foundations\, MLOps\, AI governance and ethics\, genera
+ tive AI and a first agent\, with an ETH Zurich certificate. Registration c
+ loses 15 January 2027.\n\nRuns until 5 Feb — see the event page for sess
+ ion dates.\n\nOrganiser: Swiss Data Science Center / ETH Zürich School fo
+ r Continuing Education\n\nDetails and registration: https://swissdataevent
+ s.ch/events/sdsc-ai-for-decision-makers-eth-2027/
+URL:https://swissdataevents.ch/events/sdsc-ai-for-decision-makers-eth-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:genai-zurich-hackathon-2027@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:GenAI Zürich Hackathon: From Prompt to Product
+LOCATION:Online\, with the on-site finals at Volkshaus Zürich\, Stauffache
+ rstrasse 60\, Zurich
+DESCRIPTION:Teams of two to five build prototypes for real partner challeng
+ es over about two weeks remotely\, then finish with two days on site and a
+  Main Stage pitch at the GenAI Zürich conference.\n\nRuns until 25 Feb 
+ — see the event page for session dates.\n\nOrganiser: GenAI Zürich GmbH
+ \n\nDetails and registration: https://swissdataevents.ch/events/genai-zuri
+ ch-hackathon-2027/
+URL:https://swissdataevents.ch/events/genai-zurich-hackathon-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ost-generative-ai-agentic-systems-rapperswil-2027@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270130
+SUMMARY:Generative AI & Agentische Systeme
+LOCATION:OST – Ostschweizer Fachhochschule\, Campus Rapperswil\, Rappersw
+ il-Jona
+DESCRIPTION:Two-day German-language course for developers\, architects\, da
+ ta scientists and ML engineers on building agentic LLM systems that surviv
+ e production: function calling\, hybrid-search RAG\, LangGraph topologies\
+ , security hardening and systematic evaluation. Places are limited.\n\nOrg
+ aniser: OST – Ostschweizer Fachhochschule (Institut für Computational E
+ ngineering)\n\nDetails and registration: https://swissdataevents.ch/events
+ /ost-generative-ai-agentic-systems-rapperswil-2027/
+URL:https://swissdataevents.ch/events/ost-generative-ai-agentic-systems-rap
+ perswil-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:staatslabor-ki-agenten-verwaltung-zurich-2027@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270202T091500
+DTEND;TZID=Europe/Zurich:20270202T170000
+SUMMARY:KI-Agenten in der öffentlichen Verwaltung — Potenziale\, Praxis 
+ und Grenzen von Agentic AI
+LOCATION:memox Europaallee\, Reitergasse 9\, Zurich
+DESCRIPTION:One-day course on how AI agents differ from chatbots and where 
+ they can realistically help public administrations\, with hands-on agent p
+ rototyping in Microsoft Azure tools and no programming experience needed.\
+ n\nOrganiser: staatslabor with AI Bridge\n\nDetails and registration: http
+ s://swissdataevents.ch/events/staatslabor-ki-agenten-verwaltung-zurich-202
+ 7/
+URL:https://swissdataevents.ch/events/staatslabor-ki-agenten-verwaltung-zur
+ ich-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:swiss-ai-summit-ai-quantum-course-zurich-2027@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270205T130000
+DTEND;TZID=Europe/Zurich:20270205T180000
+SUMMARY:AI & Quantum Course: From Foundations to Scalable Intelligence
+LOCATION:Headsquarter – The Artistic\, Stockerstrasse 33\, Zurich
+DESCRIPTION:An afternoon course run with Quantum Basel\, led by its CTO Jan
+  Mikolon\, bridging current AI practice and quantum technologies — from 
+ the foundations through to what it takes to scale.\n\nOrganiser: Swiss AI 
+ Summit / Quantum Basel\n\nDetails and registration: https://swissdataevent
+ s.ch/events/swiss-ai-summit-ai-quantum-course-zurich-2027/
+URL:https://swissdataevents.ch/events/swiss-ai-summit-ai-quantum-course-zur
+ ich-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eth-ai-club-pretrain-1-build-a-gpt-zurich-2027@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270224T170000
+DTEND;TZID=Europe/Zurich:20270224T203000
+SUMMARY:PRETRAIN #1: Build a GPT
+LOCATION:Address shared on registration\, Zurich
+DESCRIPTION:A hands-on PyTorch workshop where participants build a small au
+ toregressive transformer of the kind behind modern chatbots\, train it and
+  sample text from it.\n\nOrganiser: ETH AI Club\n\nDetails and registratio
+ n: https://swissdataevents.ch/events/eth-ai-club-pretrain-1-build-a-gpt-zu
+ rich-2027/
+URL:https://swissdataevents.ch/events/eth-ai-club-pretrain-1-build-a-gpt-zu
+ rich-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hack-apertus-davos-2027@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270304
+SUMMARY:Hack Apertus — Davos
+LOCATION:Davos Congress Centre
+DESCRIPTION:The Davos on-site stage of the Hack Apertus series: two days of
+  building with Apertus\, Switzerland’s open sovereign language model\, a
+ head of the Grand Finals in St. Gallen in May.\n\nOrganiser: aiLights Asso
+ ciation\, with Artifact and Swiss Engineering STV UTS ATS\n\nDetails and r
+ egistration: https://swissdataevents.ch/events/hack-apertus-davos-2027/
+URL:https://swissdataevents.ch/events/hack-apertus-davos-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dbta-ffhs-data-science-agentic-era-zurich-2027@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270305T133000
+DTEND;TZID=Europe/Zurich:20270305T170000
+SUMMARY:DBTA & FFHS Workshop: Data Science in the Agentic Era
+LOCATION:Fernfachhochschule Schweiz (FFHS)\, Campus Gleisarena\, Zollstrass
+ e 17\, Zurich
+DESCRIPTION:Afternoon workshop on what is left of the data scientist’s jo
+ b once agents write the queries\, clean the data and build the pipelines 
+ — who governs these systems\, who is accountable\, and what universities
+  should still teach.\n\nOrganiser: DBTA (Database Technology Association o
+ f the Swiss Informatics Society) with FFHS\n\nDetails and registration: ht
+ tps://swissdataevents.ch/events/dbta-ffhs-data-science-agentic-era-zurich-
+ 2027/
+URL:https://swissdataevents.ch/events/dbta-ffhs-data-science-agentic-era-zu
+ rich-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ost-software-engineering-vibe-code-aera-st-gallen-2027@swissdataevents.
+ ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270312T080000
+DTEND;TZID=Europe/Zurich:20270312T180000
+SUMMARY:Software Engineering in der Vibe-Code-Ära
+LOCATION:OST – Ostschweizer Fachhochschule\, Campus St. Gallen\, Raum FZ.
+ 0211
+DESCRIPTION:One-day German-language course for senior engineers\, tech lead
+ s and CTOs who already code with agentic tools: build your own eval suite\
+ , an MCP tool wired to your build and test commands\, a CI hook that block
+ s bad AI patches\, and a cost-per-feature model comparison — working on 
+ your own repository. Limited to 16 participants.\n\nOrganiser: OST – Ost
+ schweizer Fachhochschule (Institut für Computational Engineering)\n\nDeta
+ ils and registration: https://swissdataevents.ch/events/ost-software-engin
+ eering-vibe-code-aera-st-gallen-2027/
+URL:https://swissdataevents.ch/events/ost-software-engineering-vibe-code-ae
+ ra-st-gallen-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:staatslabor-ki-tools-prompting-st-gallen-2027@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270316T091500
+DTEND;TZID=Europe/Zurich:20270316T170000
+SUMMARY:Effizienter Arbeiten mit KI-Tools wie ChatGPT — Prompting für di
+ e öffentliche Verwaltung
+LOCATION:BVS St. Gallen\, Vadianstrasse 45
+DESCRIPTION:A full-day German-language basic course for public-sector staff
+  on how language models work and how to prompt them for real tasks — lon
+ g reports\, letters and research — within internal guidelines and data-p
+ rotection rules.\n\nOrganiser: staatslabor with AI Bridge\n\nDetails and r
+ egistration: https://swissdataevents.ch/events/staatslabor-ki-tools-prompt
+ ing-st-gallen-2027/
+URL:https://swissdataevents.ch/events/staatslabor-ki-tools-prompting-st-gal
+ len-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:staatslabor-ki-tools-prompting-zurich-2027@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270317T091500
+DTEND;TZID=Europe/Zurich:20270317T170000
+SUMMARY:Effizienter Arbeiten mit KI-Tools wie ChatGPT — Prompting für di
+ e öffentliche Verwaltung
+LOCATION:Venue announced closer to the date\, Zurich
+DESCRIPTION:The Zurich run of staatslabor’s full-day German-language prom
+ pting course for public administration: how language models work\, prompt 
+ techniques\, and practice on concrete day-to-day tasks.\n\nOrganiser: staa
+ tslabor with AI Bridge\n\nDetails and registration: https://swissdataevent
+ s.ch/events/staatslabor-ki-tools-prompting-zurich-2027/
+URL:https://swissdataevents.ch/events/staatslabor-ki-tools-prompting-zurich
+ -2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:staatslabor-advanced-prompting-verwaltung-zurich-2027-04@swissdataevent
+ s.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270406T091500
+DTEND;TZID=Europe/Zurich:20270406T170000
+SUMMARY:Bessere Ergebnisse mit generativer KI — Advanced Prompting für d
+ ie öffentliche Verwaltung
+LOCATION:Venue announced closer to the date\, Zurich
+DESCRIPTION:An advanced German-language day on getting dependable results o
+ ut of generative AI in public administration\, for people who already use 
+ chatbots and want to go beyond simple prompts.\n\nOrganiser: staatslabor w
+ ith AI Bridge\n\nDetails and registration: https://swissdataevents.ch/even
+ ts/staatslabor-advanced-prompting-verwaltung-zurich-2027-04/
+URL:https://swissdataevents.ch/events/staatslabor-advanced-prompting-verwal
+ tung-zurich-2027-04/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

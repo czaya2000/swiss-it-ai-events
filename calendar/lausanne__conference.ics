@@ -1,0 +1,136 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Swiss Data Events//Calendar feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Swiss Data Events – Lausanne – Conference
+X-WR-CALDESC:Upcoming AI and data events in Switzerland\, from swissdataeve
+ nts.ch
+X-WR-TIMEZONE:Europe/Zurich
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Zurich
+X-LIC-LOCATION:Europe/Zurich
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19810329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19961027T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ai-governance-forum-2026-lausanne@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20261217T090000
+DTEND;TZID=Europe/Zurich:20261217T164500
+SUMMARY:AI Governance Forum 2026
+LOCATION:Swiss Institute of Comparative Law\, University of Lausanne (and o
+ nline)
+DESCRIPTION:Eighth edition of the Swiss multi-stakeholder forum on safe\, t
+ rustworthy and sustainable AI\, with four panels — cognition and deskill
+ ing\, AI and the law\, AI safety and planetary boundaries — and a keynot
+ e from the OECD.\n\nOrganiser: AI Transparency Institute\n\nDetails and re
+ gistration: https://swissdataevents.ch/events/ai-governance-forum-2026-lau
+ sanne/
+URL:https://swissdataevents.ch/events/ai-governance-forum-2026-lausanne/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:symposium-generations-durables-5-bussigny-2027@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270119T173000
+DTEND;TZID=Europe/Zurich:20270119T193000
+SUMMARY:5ᵉ Symposium des Générations Durables — l’IA entre les gén
+ érations au travail
+LOCATION:QoQa\, Bussigny\, Bussigny (Lausanne)
+DESCRIPTION:An evening at QoQa in Bussigny on what AI changes between colle
+ agues aged 25\, 45 and 60\, and how to make it a bridge between generation
+ s rather than a divide — an official pre-event on the road to the Geneva
+  AI Summit 2027.\n\nOrganiser: Fondation AAA\n\nDetails and registration: 
+ https://swissdataevents.ch/events/symposium-generations-durables-5-bussign
+ y-2027/
+URL:https://swissdataevents.ch/events/symposium-generations-durables-5-buss
+ igny-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:insomnihack-2027-lausanne@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270206
+SUMMARY:Insomni'hack 2027
+LOCATION:SwissTech Convention Center\, Route Louis-Favre 2\, Ecublens (Laus
+ anne)
+DESCRIPTION:Switzerland’s largest security conference on the EPFL campus:
+  three days of hands-on workshops from 1 to 3 February\, then two conferen
+ ce days of talks on 4 and 5 February plus the overnight capture-the-flag c
+ ontest.\n\nOrganiser: Orange Cyberdefense Switzerland\n\nDetails and regis
+ tration: https://swissdataevents.ch/events/insomnihack-2027-lausanne/
+URL:https://swissdataevents.ch/events/insomnihack-2027-lausanne/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:swiss-digital-conference-2027-sierre@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;TZID=Europe/Zurich:20270204T074500
+DTEND;TZID=Europe/Zurich:20270204T153000
+SUMMARY:Swiss Digital Conference 2027
+LOCATION:Swiss Digital Center\, Rue du Technopôle 10\, Sierre
+DESCRIPTION:Twenty-first edition of the Valais digital conference\, on AI p
+ utting software building within reach of people who do not code: keynotes 
+ by Grégory Mermoud and Joël Dumoulin\, SME case studies built with Idiap
+  and local firms\, and a panel on security\, data governance and who maint
+ ains the code afterwards.\n\nOrganiser: Swiss Digital Center\n\nDetails an
+ d registration: https://swissdataevents.ch/events/swiss-digital-conference
+ -2027-sierre/
+URL:https://swissdataevents.ch/events/swiss-digital-conference-2027-sierre/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-days-2027-yverdon-les-bains@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:AI Days 2027 — Yverdon-les-Bains
+LOCATION:Yverdon-les-Bains
+DESCRIPTION:Yverdon-les-Bains leg of AI Days 2027\, the Swiss AI Center’s
+  applied-AI conference for SMEs\, with workshops\, talks and demos. Regist
+ ration not yet open.\n\nOrganiser: HES-SO / Swiss AI Center\n\nDetails and
+  registration: https://swissdataevents.ch/events/ai-days-2027-yverdon-les-
+ bains/
+URL:https://swissdataevents.ch/events/ai-days-2027-yverdon-les-bains/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amld-intelligence-summit-2027-lausanne@swissdataevents.ch
+DTSTAMP:20261211T215748Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270312
+SUMMARY:AMLD Intelligence Summit 2027
+LOCATION:SwissTech Convention Center\, EPFL\, Ecublens\, Lausanne
+DESCRIPTION:The Applied Machine Learning Days return under a new name: two 
+ days of keynotes\, tracks\, demos\, posters and an open stage for startup 
+ pitches on the move from generative AI to agentic systems in production\, 
+ followed by a day of hands-on workshops.\n\nOrganiser: EPFL AI Center (App
+ lied Machine Learning Days)\n\nDetails and registration: https://swissdata
+ events.ch/events/amld-intelligence-summit-2027-lausanne/
+URL:https://swissdataevents.ch/events/amld-intelligence-summit-2027-lausann
+ e/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
