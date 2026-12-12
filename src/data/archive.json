@@ -7751,5 +7751,170 @@
     "source": "usergroups.databricks.com",
     "blurb": "Festive team hackathon where the Zurich Databricks User Group turns a sabotage mystery into hands-on practice with Genie, Lakebase and Databricks Apps.",
     "firstSeen": "2026-10-26"
+  },
+  {
+    "id": "ai-stammtisch-buchs-december-2026",
+    "title": "AI-Stammtisch | Buchs",
+    "date": "2026-12-08",
+    "endDate": "2026-12-08",
+    "time": "17:30–19:00",
+    "city": "Buchs (St. Gallen)",
+    "venue": "OST Campus Buchs, Gebäude 1, Raum 1414 (CREALAB), Werdenbergstrasse 4",
+    "format": "Meetup",
+    "topics": [
+      "Applied AI",
+      "AI community",
+      "AI adoption"
+    ],
+    "organiser": "OST – Ostschweizer Fachhochschule (ICE Institut für Computational Engineering)",
+    "cost": "Free",
+    "url": "https://www.ost.ch/de/event/ai-stammtisch-buchs-26",
+    "source": "ost.ch",
+    "blurb": "The Rhine valley edition of OST’s monthly AI round table: an informal evening in the Buchs CREALAB where university experts talk through how the technology actually works and how to point it at a problem you already have.",
+    "firstSeen": "2026-11-10"
+  },
+  {
+    "id": "autoresearch-log-003-zurich-2026",
+    "title": "Autoresearch Log 003 — Train the Context, Not the Weights",
+    "date": "2026-12-08",
+    "endDate": "2026-12-08",
+    "time": "18:00–20:30",
+    "city": "Zurich",
+    "format": "Meetup",
+    "topics": [
+      "Autonomous research",
+      "AI agents",
+      "AI research"
+    ],
+    "organiser": "Inventionistas with the ETH AI Club",
+    "cost": "Free (registration subject to approval)",
+    "url": "https://luma.com/vmeewlu1",
+    "source": "luma.com",
+    "blurb": "Paper club and open discussion for people building AI systems that run research loops on their own, with a talk from Tellurio on training an agent’s harness rather than its weights, a round-up of recent autoresearch papers and participant breakout sessions.",
+    "firstSeen": "2026-11-29"
+  },
+  {
+    "id": "azure-zurich-user-group-xmas-special-2026",
+    "title": "Azure Zurich User Group X-Mas Special 2026",
+    "date": "2026-12-08",
+    "endDate": "2026-12-08",
+    "time": "18:00–22:00",
+    "city": "Zurich",
+    "venue": "Frau Gerolds Garten, Geroldstrasse 23",
+    "format": "Networking",
+    "topics": [
+      "Azure",
+      "Microsoft ecosystem",
+      "AI community"
+    ],
+    "organiser": "Microsoft Azure Zürich User Group",
+    "cost": "Free",
+    "url": "https://www.meetup.com/microsoft-azure-zurich-user-group/events/317023165/",
+    "source": "meetup.com",
+    "blurb": "The Azure Zürich User Group closes the year with its Christmas get-together at Frau Gerolds Wintergarten — no agenda, just food, glühwein and the Swiss Azure community. Places are limited.",
+    "firstSeen": "2026-10-28"
+  },
+  {
+    "id": "devops-zurich-kubevirt-ai-in-qa-2026",
+    "title": "KubeVirt in Practice & AI in QA: What Works, What Doesn't",
+    "date": "2026-12-08",
+    "endDate": "2026-12-08",
+    "time": "17:30–20:30",
+    "city": "Zurich",
+    "venue": "Digicomp Academy AG, Limmatstrasse 50",
+    "format": "Meetup",
+    "topics": [
+      "Applied AI",
+      "Platform engineering",
+      "Software engineering"
+    ],
+    "organiser": "DevOps Meetup Zürich",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/devops-meetup-zurich/events/314453976/",
+    "source": "Meetup",
+    "blurb": "Two talks in Zurich: Red Hat's Simon Krenger on running virtual machines next to containers with KubeVirt, including live demos and when it is the wrong tool, and Basia Karaagac on where AI genuinely helps in QA and where exploratory testing and human risk judgement still win.",
+    "firstSeen": "2026-10-16"
+  },
+  {
+    "id": "fabric-year-in-review-2026",
+    "title": "Fabric Year in Review 2026 — Highlights & Outlook",
+    "date": "2026-12-08",
+    "endDate": "2026-12-08",
+    "time": "18:30–20:00",
+    "city": "Online (CH)",
+    "format": "Webinar",
+    "topics": [
+      "Microsoft Fabric",
+      "Data platform",
+      "Microsoft ecosystem"
+    ],
+    "organiser": "Data and AI for Intelligent Cloud",
+    "cost": "Free",
+    "url": "https://www.meetup.com/ai-and-intelligent-cloud/events/312636001/",
+    "source": "Meetup",
+    "blurb": "Year-end session from the Zurich Microsoft data-platform group on what actually shipped in Fabric during 2026 and what is worth planning for next.",
+    "firstSeen": "2026-09-15"
+  },
+  {
+    "id": "invest-neuchatel-afterwork-leadership-ia-2026",
+    "title": "Afterwork Learn & Connect — Repenser le leadership à l'ère de l'intelligence artificielle",
+    "date": "2026-12-08",
+    "endDate": "2026-12-08",
+    "city": "Neuchâtel",
+    "venue": "La Petite Rochette",
+    "format": "Workshop",
+    "topics": [
+      "AI strategy",
+      "Data leadership",
+      "AI adoption"
+    ],
+    "organiser": "Invest Neuchâtel (ARI-SO / platinn)",
+    "cost": "Not listed (for Neuchâtel-based companies, registration by email)",
+    "url": "https://alpict.ch/evenements/afterwork-learn-connect-repenser-le-leadership-a-l-ere-de-l-intelligence-artificielle/",
+    "source": "alpict.ch",
+    "blurb": "A participatory French-language workshop for Neuchâtel business leaders, led by Vincent Nassar of IntoFlow, on how AI shifts management, decision-making and responsibility — each participant leaves with one concrete first step.",
+    "firstSeen": "2026-11-18"
+  },
+  {
+    "id": "saint-nicolas-2-0-ia-sage-lausanne-2026",
+    "title": "Saint-Nicolas 2.0 — L’IA a-t-elle été sage cette année ?",
+    "date": "2026-12-08",
+    "endDate": "2026-12-08",
+    "time": "18:00–22:00",
+    "city": "Lausanne",
+    "venue": "Les Brasseurs, Rue Centrale 4",
+    "format": "Meetup",
+    "topics": [
+      "Agentic AI",
+      "Applied AI",
+      "AI trends"
+    ],
+    "organiser": "AI Agents Switzerland",
+    "cost": "Free",
+    "url": "https://luma.com/vuorb0yg",
+    "source": "luma.com",
+    "blurb": "A relaxed French-language end-of-year evening for the agentic-AI community: a quiz on which 2026 predictions about AI agents actually came true, then open discussion of what is coming in 2027.",
+    "firstSeen": "2026-12-07"
+  },
+  {
+    "id": "votation-2032-young-ai-leaders-geneva-2026",
+    "title": "Votation 2032",
+    "date": "2026-12-08",
+    "endDate": "2026-12-08",
+    "time": "17:00–20:00",
+    "city": "Geneva",
+    "venue": "Maison de l'Avenir, Rue Fendt 1",
+    "format": "Workshop",
+    "topics": [
+      "AI governance",
+      "AI policy",
+      "Generative AI"
+    ],
+    "organiser": "Young AI Leaders — Geneva Hub, with the FNF Human Rights Hub",
+    "cost": "Free (registration subject to approval, 48 places)",
+    "url": "https://luma.com/ysjtj0fp",
+    "source": "gva-ai.ch",
+    "blurb": "Role-play workshop simulating a cantonal referendum campaign on autonomous weapons, with participants using generative AI tools to build their case before a joint debrief and apéro.",
+    "firstSeen": "2026-11-23"
   }
 ]
