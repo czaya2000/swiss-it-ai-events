@@ -1131,6 +1131,92 @@
     "firstSeen": "2026-12-04"
   },
   {
+    "id": "azure-zurich-agent-data-protection-eval-night-2027",
+    "title": "Azure Zurich Agent Data Protection & Eval Night",
+    "date": "2027-01-19",
+    "endDate": "2027-01-19",
+    "time": "18:00–21:00",
+    "city": "Zurich",
+    "venue": "Avanade, Sihlstrasse 34 (lobby area)",
+    "format": "Meetup",
+    "topics": [
+      "Azure",
+      "AI agents",
+      "Data protection",
+      "AI evaluation"
+    ],
+    "organiser": "Microsoft Azure Zürich User Group",
+    "cost": "Free",
+    "url": "https://www.meetup.com/microsoft-azure-zurich-user-group/events/317821054/",
+    "source": "meetup.com",
+    "blurb": "Two evening sessions at Avanade on running AI agents responsibly: detecting, de-identifying and re-identifying personal data inside an agent application, and how to evaluate whether an agent actually works — followed by food, drinks and networking.",
+    "firstSeen": "2026-12-14"
+  },
+  {
+    "id": "sovereign-tech-now-davos-2027",
+    "title": "Sovereign Tech Now · Davos 2027",
+    "date": "2027-01-19",
+    "endDate": "2027-01-19",
+    "time": "10:00–13:00",
+    "city": "Davos",
+    "venue": "Hub Davos, Obere Strasse 33",
+    "format": "Conference",
+    "topics": [
+      "Digital sovereignty",
+      "AI governance",
+      "Public sector",
+      "Cybersecurity"
+    ],
+    "organiser": "DFINITY Foundation, presented by The Hub Davos",
+    "cost": "Free (registration subject to approval)",
+    "url": "https://luma.com/sovereigntechnow",
+    "source": "luma.com",
+    "blurb": "A morning programme during Davos week on the risks AI brings to government, public-sector and enterprise systems — faster exploitation of software flaws, foreign-controlled infrastructure and data-centre dependencies — including the launch of a Government Working Group on Sovereign Tech co-chaired by UNDP and the Pakistan Digital Authority.",
+    "firstSeen": "2026-12-14"
+  },
+  {
+    "id": "summit-333-ai-safety-afternoon-tea-davos-2027",
+    "title": "AI Safety Afternoon Tea — Before It’s Irreversible",
+    "date": "2027-01-19",
+    "endDate": "2027-01-19",
+    "time": "14:30–19:00",
+    "city": "Davos",
+    "venue": "Grandhotel Belvédère, Promenade 89",
+    "format": "Conference",
+    "topics": [
+      "AI safety",
+      "AI governance",
+      "Critical infrastructure"
+    ],
+    "organiser": "SUMMIT 333 AI Safety, co-hosted with TRENDS Global",
+    "cost": "CHF 1,200 (CHF 1,533 incl. reception; free for WEF badge holders)",
+    "url": "https://luma.com/be3rm8zh",
+    "source": "luma.com",
+    "blurb": "An independent Davos-week afternoon on whether AI autonomy over life-sustaining systems can still be reversed, with a fireside chat, an Oxford-style leadership debate, eight Chatham House Rule roundtables, a universal AI safety white paper briefing and a networking reception.",
+    "firstSeen": "2026-12-14"
+  },
+  {
+    "id": "ai-davos-future-of-generative-ai-dinner-2027",
+    "title": "AI@Davos: Future of Generative AI Dinner",
+    "date": "2027-01-19",
+    "endDate": "2027-01-19",
+    "time": "18:00–22:00",
+    "city": "Davos",
+    "venue": "Montana Stube, Bahnhofstrasse 2",
+    "format": "Networking",
+    "topics": [
+      "Generative AI",
+      "Future of work",
+      "Applied AI"
+    ],
+    "organiser": "TUM Chair for Strategy & Organization",
+    "cost": "Free",
+    "url": "https://www.eventbrite.de/e/aidavos-future-of-generative-ai-dinner-tum-cso-davos-2027-tickets-2006450420219",
+    "source": "eventbrite.de",
+    "blurb": "A free networking dinner during Davos week where people from academia, business and civil society discuss how generative AI is reshaping work, creativity and collaboration.",
+    "firstSeen": "2026-12-14"
+  },
+  {
     "id": "davos-ai-summit-imagination-in-action-2027",
     "title": "Davos AI Summit 2027 — The Science of New Worlds",
     "date": "2027-01-20",
@@ -1298,6 +1384,27 @@
     "source": "swisscybersecurity.net",
     "blurb": "ITRIS One CTO Anatol Studler on why storage capacity and sovereign AI belong on the 2027 agenda for Swiss IT teams, in a short moderated webinar run by Netzmedien.",
     "firstSeen": "2026-12-10"
+  },
+  {
+    "id": "afterwork-intelligence-drink-geneva-7-2027",
+    "title": "A.fterwork I.ntelligence Drink Geneva #7",
+    "date": "2027-01-21",
+    "endDate": "2027-01-21",
+    "time": "18:00–19:30",
+    "city": "Geneva",
+    "venue": "Ruby Claire Hotel Geneva, Rue du Rhône 46",
+    "format": "Networking",
+    "topics": [
+      "Applied AI",
+      "AI ethics",
+      "Future of work"
+    ],
+    "organiser": "Homo Promptus, co-hosted with InnKick",
+    "cost": "Free (drinks at own cost)",
+    "url": "https://www.eventbrite.fr/e/afterwork-intelligence-drink-geneva-7-tickets-2006022326780",
+    "source": "eventbrite.fr",
+    "blurb": "An afterwork with no slides and no talks: three rounds of small-group conversation, capped at 25 people, on how AI is changing work, ethics and wellbeing.",
+    "firstSeen": "2026-12-14"
   },
   {
     "id": "davos-catalyst-ai-summit-2027",
@@ -2218,6 +2325,26 @@
     "venue": "Zurich (address on registration)"
   },
   {
+    "id": "agentic-ai-masterclass-zurich-2027",
+    "title": "Agentic AI Masterclass Zurich",
+    "date": "2027-02-11",
+    "endDate": "2027-02-11",
+    "time": "09:00–18:00",
+    "city": "Zurich",
+    "format": "Workshop",
+    "topics": [
+      "Agentic AI",
+      "AI agents",
+      "Applied AI"
+    ],
+    "organiser": "AI Realist",
+    "cost": "CHF 790 early bird (CHF 890 regular; group rates available)",
+    "url": "https://airealist.org/workshops/agentic-ai-masterclass-zurich",
+    "source": "airealist.org",
+    "blurb": "A one-day hands-on training, capped at 20 seats and needing no coding experience, in which small groups build and stress-test working AI agent tools for a real work problem; the venue is still to be confirmed.",
+    "firstSeen": "2026-12-14"
+  },
+  {
     "id": "cern-pgday-2027-geneva",
     "title": "CERN PGDay 2027",
     "date": "2027-02-12",
@@ -2479,6 +2606,48 @@
     "source": "swissdevjobs.ch",
     "blurb": "A one-day developer conference in Lugano with nine tracks, including agentic engineering and tooling and a cloud native, data and infrastructure track, with optional hands-on workshops the day before.",
     "firstSeen": "2026-11-16"
+  },
+  {
+    "id": "promptathon-ticino-locarno-2027",
+    "title": "Promptathon Ticino",
+    "date": "2027-02-19",
+    "endDate": "2027-02-19",
+    "time": "16:30–20:30",
+    "city": "Locarno (Lugano)",
+    "venue": "Spazio ELLE, Piazza G. Pedrazzini 12",
+    "format": "Workshop",
+    "topics": [
+      "Applied AI",
+      "Prompting",
+      "AI literacy"
+    ],
+    "organiser": "Sophie Hundertmark with Ticino Digitale",
+    "cost": "From CHF 10 (suggested price, adjustable at checkout)",
+    "url": "https://luma.com/5rusp944",
+    "source": "luma.com",
+    "blurb": "Ticino’s first promptathon: small mixed groups work through everyday and regional challenges with AI tools — no technical background needed — alongside a contemporary dance performance by Alice Zimmermann on the boundary between people and machines.",
+    "firstSeen": "2026-12-14"
+  },
+  {
+    "id": "vibe-coding-wie-robust-ist-dein-code-zurich-2027",
+    "title": "Vibe Coding: Wie robust ist dein Code?",
+    "date": "2027-02-20",
+    "endDate": "2027-02-20",
+    "time": "10:00–13:00",
+    "city": "Zurich",
+    "venue": "SAE Institute Zürich, Buckhauserstrasse 24",
+    "format": "Workshop",
+    "topics": [
+      "Vibe coding",
+      "AI-assisted development",
+      "Software security"
+    ],
+    "organiser": "SAE Institute Zürich",
+    "cost": "Not listed (registration required)",
+    "url": "https://www.eventbrite.co.uk/e/vibe-coding-wie-robust-ist-dein-code-creative-computing-ai-tickets-2005499775816",
+    "source": "eventbrite.co.uk",
+    "blurb": "A three-hour hands-on workshop on taking AI-assisted \"vibe coding\" from a small prototype to a real application: agent harnesses, spec-driven development, modular design, spotting security flaws and performance bottlenecks, and automated testing.",
+    "firstSeen": "2026-12-14"
   },
   {
     "id": "bfh-digital-snack-ai-first-headhunting-2027",
