@@ -3761,5 +3761,109 @@
     "source": "eventfrog.ch",
     "blurb": "Two-day, one-night symposium on the Uetliberg above Zurich for board members, CEOs, family offices and entrepreneurs, with keynotes from industry leaders, interactive sessions and business matchmaking on putting AI to work.",
     "firstSeen": "2026-12-16"
+  },
+  {
+    "id": "glue-ag-gplug-ki-app-workshop-bern-2027",
+    "title": "Workshop: Eine eigene gPlug App für die Vergütung 2027 bauen",
+    "date": "2027-01-14",
+    "endDate": "2027-01-14",
+    "time": "17:00–20:00",
+    "city": "Bern",
+    "venue": "Glue AG, Schwarztorstrasse 31",
+    "format": "Workshop",
+    "topics": [
+      "AI coding agents",
+      "Applied AI",
+      "Energy data"
+    ],
+    "organiser": "Glue AG",
+    "cost": "CHF 90",
+    "url": "https://eventfrog.ch/de/p/wissenschaft-technik/digitalisierung-ki/workshop-eine-eigene-gplug-app-fuer-die-verguetung-2027-bauen-bern-7530681238195075016.html",
+    "source": "eventfrog.ch",
+    "blurb": "Three-hour hands-on evening in Bern where participants use an AI coding agent to build a small app that pulls Swiss spot-market prices and smart-meter feed-in data and charts them.",
+    "firstSeen": "2026-12-16"
+  },
+  {
+    "id": "ai-outlook-2027-new-year-apero-zurich",
+    "title": "AI Outlook 2027 & New Year Apéro",
+    "date": "2027-01-21",
+    "endDate": "2027-01-21",
+    "city": "Zurich",
+    "venue": "Josefstrasse 206",
+    "format": "Networking",
+    "topics": [
+      "AI strategy",
+      "Applied AI",
+      "Community"
+    ],
+    "organiser": "Kuble — House of Intelligence",
+    "cost": "Not listed (registration required)",
+    "url": "https://luma.com/v5qjmhwm",
+    "source": "luma.com",
+    "blurb": "A New Year gathering at Zurich’s House of Intelligence to look ahead at what AI is likely to bring in 2027, with room for one-to-one conversations and an apéro.",
+    "firstSeen": "2026-12-16"
+  },
+  {
+    "id": "claude-code-kurs-zurich-2027-01",
+    "title": "Claude Code Kurs Zürich — Claude von Anthropic",
+    "date": "2027-01-22",
+    "endDate": "2027-01-22",
+    "time": "08:30–12:30",
+    "city": "Zurich",
+    "venue": "FFHS Campus Gleisarena, Zollstrasse 17",
+    "format": "Workshop",
+    "topics": [
+      "AI coding agents",
+      "Applied AI",
+      "Productivity"
+    ],
+    "organiser": "Andreas Rupf (SPEKTRUM)",
+    "cost": "CHF 450",
+    "url": "https://luma.com/36whg032",
+    "source": "luma.com",
+    "blurb": "A four-hour German-language workshop for non-programmers in management and specialist roles: where Claude Chat, Claude Code and Cowork differ, and building a small working tool by describing it.",
+    "firstSeen": "2026-12-16"
+  },
+  {
+    "id": "basel-ai-festival-2027",
+    "title": "Basel AI Festival 2027",
+    "date": "2027-02-01",
+    "endDate": "2027-02-05",
+    "city": "Basel",
+    "venue": "Markthalle Basel, Helvetia Campus and other venues",
+    "format": "Conference",
+    "topics": [
+      "Applied AI",
+      "AI governance",
+      "Agentic AI",
+      "AI in life sciences"
+    ],
+    "organiser": "Basel AI Festival, powered by the Techlounges association",
+    "cost": "Not announced (tickets not yet on sale)",
+    "url": "https://baselaifestival.ch/",
+    "source": "baselaifestival.ch",
+    "blurb": "First edition of a five-day Basel festival of talks, workshops and a closing conference day on AI in life sciences, agentic AI and governance, built around the question of how AI systems can be tested and audited before people depend on them.",
+    "firstSeen": "2026-12-16"
+  },
+  {
+    "id": "aicd-geneva-2027",
+    "title": "AICD Genève 2027 — AI, Data, Agents & Cybersecurity",
+    "date": "2027-03-02",
+    "endDate": "2027-03-02",
+    "time": "08:30–18:00",
+    "city": "Geneva",
+    "format": "Conference",
+    "topics": [
+      "Data platforms",
+      "Data governance",
+      "AI agents",
+      "AI security"
+    ],
+    "organiser": "AI Community Days",
+    "cost": "CHF 129 (one-day pass)",
+    "url": "https://www.aicommunitydays.ai/events/geneva-2027",
+    "source": "aicommunitydays.ai",
+    "blurb": "A one-day community conference in Geneva with talks and hands-on workshops in English and French across four tracks: data platforms and governance for AI, AI agents at work, securing AI, and AI for cybersecurity.",
+    "firstSeen": "2026-12-16"
   }
 ]
