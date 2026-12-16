@@ -22,90 +22,6 @@
     "firstSeen": "2026-12-10"
   },
   {
-    "id": "mit-claude-in-die-agentic-economy-zurich-2026",
-    "title": "Mit Claude in die Agentic Economy",
-    "date": "2026-12-11",
-    "endDate": "2026-12-11",
-    "time": "08:30–12:30",
-    "city": "Zurich",
-    "venue": "Fernfachhochschule Schweiz (FFHS) — Campus Gleisarena, Zollstrasse 17",
-    "format": "Workshop",
-    "topics": [
-      "Agentic AI",
-      "Applied AI",
-      "AI tools"
-    ],
-    "organiser": "SPEKTRUM Partner GmbH",
-    "cost": "CHF 450 (CHF 390 per person for a team of two) — sold out, waitlist open",
-    "url": "https://luma.com/n43mhdos",
-    "source": "luma.com",
-    "blurb": "A four-hour German-language hands-on workshop for non-programmers on using Claude and Claude Code to build their own office tools for quotes, reports and filing.",
-    "firstSeen": "2026-12-07"
-  },
-  {
-    "id": "ocei-atelier-ia-fondations-geneva-2026",
-    "title": "Atelier IA pour les fondations et associations philanthropiques",
-    "date": "2026-12-11",
-    "endDate": "2026-12-11",
-    "time": "08:15–13:30",
-    "city": "Geneva",
-    "venue": "Société suisse des entrepreneurs (SSE), Rue de Malatrex 14",
-    "format": "Workshop",
-    "topics": [
-      "Applied AI",
-      "Data protection",
-      "Non-profits"
-    ],
-    "organiser": "Office cantonal de l'économie et de l'innovation (OCEI) with SwissFoundations and proFonds",
-    "cost": "Free (registration required)",
-    "url": "https://www.ge.ch/evenement/atelier-ia-fondations-associations-philanthropiques",
-    "source": "alpict.ch",
-    "blurb": "A practical French-language morning for Geneva foundations and philanthropic associations: an introduction to the common AI tools, then guided exercises on admin work, reviewing grant applications and reporting impact, with attention to confidentiality and checking what the model produces.",
-    "firstSeen": "2026-11-18"
-  },
-  {
-    "id": "vent-and-rant-ai-workslop-zurich-2026",
-    "title": "Vent&Rant: AI Workslop",
-    "date": "2026-12-11",
-    "endDate": "2026-12-11",
-    "time": "18:00–19:15",
-    "city": "Zurich",
-    "venue": "Impact Hub Zürich — Colab, Sihlquai 131",
-    "format": "Networking",
-    "topics": [
-      "Applied AI",
-      "Future of work",
-      "AI ethics"
-    ],
-    "organiser": "Hello 50:50 World",
-    "cost": "Free",
-    "url": "https://luma.com/xuis2bod",
-    "source": "luma.com",
-    "blurb": "An informal evening on \"AI workslop\" — low-quality AI-generated work — covering its effects on teams, the etiquette now forming around it, and what constructive responses look like.",
-    "firstSeen": "2026-12-07"
-  },
-  {
-    "id": "coffee-and-prompt-015-geneva-2026",
-    "title": "Coffee & Prompt #015 — Xmas Edition",
-    "date": "2026-12-12",
-    "endDate": "2026-12-12",
-    "city": "Geneva",
-    "venue": "Exponent, Quai du Seujet 12",
-    "format": "Meetup",
-    "topics": [
-      "Applied AI",
-      "AI community",
-      "Coworking"
-    ],
-    "organiser": "Switzerland AI Community",
-    "cost": "Not listed (registration required)",
-    "url": "https://luma.com/asthbvgm",
-    "source": "switzerland-ai.com",
-    "blurb": "Relaxed weekend-morning coworking session where builders and AI-curious newcomers work on their own projects, with optional short talks and feedback rounds.",
-    "firstSeen": "2026-11-23",
-    "time": "09:30–12:00"
-  },
-  {
     "id": "eth-ai-club-impulse-hack-6-zurich-2026",
     "title": "Impulse Hack #6",
     "date": "2026-12-14",
@@ -3742,5 +3658,108 @@
     "source": "kilof.unibe.ch",
     "blurb": "Annual conference of the University of Bern’s KILOF initiative on AI in teaching, organisation and research, with the 2027 edition focused on research; the detailed programme is still to be announced.",
     "firstSeen": "2026-12-14"
+  },
+  {
+    "id": "edubase-future-night-2027-zurich",
+    "title": "Future Night 2027 — Lernen neu denken",
+    "date": "2027-01-27",
+    "endDate": "2027-01-27",
+    "time": "16:45–20:30",
+    "city": "Zurich",
+    "venue": "Careum Auditorium, Pestalozzistrasse 11",
+    "format": "Conference",
+    "topics": [
+      "AI in education",
+      "Applied AI",
+      "Digital assessment"
+    ],
+    "organiser": "Edubase AG",
+    "cost": "Free",
+    "url": "https://www.edubase.ch/future-night",
+    "source": "edubase.ch",
+    "blurb": "Free evening event on teaching and learning between analogue, digital and AI, with three keynotes on immersive learning environments, AI-supported learning and digital exams, plus a mini-expo of learning-media providers.",
+    "firstSeen": "2026-12-16"
+  },
+  {
+    "id": "hack-winterthur-2027",
+    "title": "Hack Winterthur 2027",
+    "date": "2027-02-12",
+    "endDate": "2027-02-14",
+    "city": "Winterthur",
+    "venue": "ZHAW Hochschulbibliothek, Turbinenstrasse 2",
+    "format": "Workshop",
+    "topics": [
+      "Hackathon",
+      "Prototyping",
+      "Applied AI"
+    ],
+    "organiser": "Entrepreneur Club Winterthur (ECW) with ZHAW entrepreneurship",
+    "cost": "Free",
+    "url": "https://hackwinterthur.ch/",
+    "source": "entrepreneurship.zhaw.ch",
+    "blurb": "48-hour hackathon in the ZHAW university library where interdisciplinary teams build prototypes for seven real challenges set by Swiss companies, with mentoring, workshops and CHF 10,000 in prizes.",
+    "firstSeen": "2026-12-16"
+  },
+  {
+    "id": "uzh-antrittsvorlesung-wissensarbeit-mit-ki-2027",
+    "title": "Antrittsvorlesung: Wissensarbeit mit KI — Augmentierung ist eine Gestaltungsentscheidung",
+    "date": "2027-03-08",
+    "endDate": "2027-03-08",
+    "time": "17:00",
+    "city": "Zurich",
+    "venue": "Universität Zürich Zentrum, KOL G 201 (Aula), Rämistrasse 71",
+    "format": "Meetup",
+    "topics": [
+      "Applied AI",
+      "Knowledge work",
+      "Human-AI collaboration"
+    ],
+    "organiser": "Universität Zürich (Institut für Informatik)",
+    "cost": "Free",
+    "url": "https://www.uzh.ch/de/events/av.html",
+    "source": "uzh.ch",
+    "blurb": "Public inaugural lecture by Prof. Dr. Eva Bittner on treating AI augmentation of knowledge work as a deliberate design decision rather than a side effect.",
+    "firstSeen": "2026-12-16"
+  },
+  {
+    "id": "uzh-antrittsvorlesung-ai-scientific-computing-2027",
+    "title": "Antrittsvorlesung: What Artificial Intelligence Can Learn from Scientific Computing – and Vice Versa",
+    "date": "2027-04-12",
+    "endDate": "2027-04-12",
+    "time": "17:00",
+    "city": "Zurich",
+    "venue": "Universität Zürich Zentrum, KOL G 201 (Aula), Rämistrasse 71",
+    "format": "Meetup",
+    "topics": [
+      "AI research",
+      "Scientific computing",
+      "Machine learning"
+    ],
+    "organiser": "Universität Zürich (Department of Mathematical Modeling and Machine Learning)",
+    "cost": "Free",
+    "url": "https://www.uzh.ch/de/events/av.html",
+    "source": "uzh.ch",
+    "blurb": "Public inaugural lecture by Prof. Dr. Ivo F. Sbalzarini on what artificial intelligence and scientific computing can each learn from the other.",
+    "firstSeen": "2026-12-16"
+  },
+  {
+    "id": "future-symposium-2027-uetliberg-zurich",
+    "title": "Future Symposium 2027 — Where AI Meets Human Impact",
+    "date": "2027-04-15",
+    "endDate": "2027-04-16",
+    "city": "Zurich",
+    "venue": "Uto Kulm, Uetliberg",
+    "format": "Conference",
+    "topics": [
+      "AI strategy",
+      "Data leadership",
+      "Applied AI"
+    ],
+    "organiser": "Swiss Future Institute AG",
+    "cost": "From CHF 149 (two-day ticket; hotel package extra)",
+    "url": "https://eventfrog.ch/futuresymposium",
+    "source": "eventfrog.ch",
+    "blurb": "Two-day, one-night symposium on the Uetliberg above Zurich for board members, CEOs, family offices and entrepreneurs, with keynotes from industry leaders, interactive sessions and business matchmaking on putting AI to work.",
+    "firstSeen": "2026-12-16"
   }
 ]
