@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Swiss Data Events//Calendar feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Swiss Data Events – Bern – Meetup
+X-WR-CALDESC:Upcoming AI and data events in Switzerland\, from swissdataeve
+ nts.ch
+X-WR-TIMEZONE:Europe/Zurich
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Zurich
+X-LIC-LOCATION:Europe/Zurich
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19810329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19961027T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ml-ai-meetup-bern-ipt-january-2027@swissdataevents.ch
+DTSTAMP:20261219T104316Z
+DTSTART;TZID=Europe/Zurich:20270114T174500
+DTEND;TZID=Europe/Zurich:20270114T194500
+SUMMARY:ML & AI Meetup Bern at ipt
+LOCATION:ipt – Innovation Process Technology AG\, Marktgasse 28\, Bern
+DESCRIPTION:Two German-language talks followed by an apéro: SWICA and ipt 
+ on why trust in AI starts with versioned data interfaces and lineage\, and
+  ipt on how it decides whether a coding agent is really finished.\n\nOrgan
+ iser: Machine Learning & Artificial Intelligence Meetup Bern\n\nDetails an
+ d registration: https://swissdataevents.ch/events/ml-ai-meetup-bern-ipt-ja
+ nuary-2027/
+URL:https://swissdataevents.ch/events/ml-ai-meetup-bern-ipt-january-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
