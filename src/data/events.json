@@ -20,195 +20,6 @@
     "firstSeen": "2026-11-23"
   },
   {
-    "id": "aws-reinvent-recap-lausanne-2026",
-    "title": "AWS re:Invent re:Cap 2026 — Lausanne",
-    "date": "2026-12-15",
-    "endDate": "2026-12-15",
-    "time": "17:30–21:30",
-    "city": "Lausanne",
-    "venue": "Digicomp Academy Suisse Romande, Av. de la Gare 50",
-    "format": "Meetup",
-    "topics": [
-      "Cloud",
-      "Data platform",
-      "Applied AI"
-    ],
-    "organiser": "AWS Swiss User Group – Lausanne",
-    "cost": "Free",
-    "url": "https://www.meetup.com/aws-swiss-user-group-lausanne/events/317605811/",
-    "source": "meetup.com",
-    "blurb": "The Geneva and Lausanne AWS communities walk through the announcements from re:Invent 2026 and what they mean in practice, closing with a quiz and an apéro.",
-    "firstSeen": "2026-12-01"
-  },
-  {
-    "id": "drupal-zurich-agentic-cms-december-2026",
-    "title": "Drupal Zurich Meetup — Agentic CMS Use Cases",
-    "date": "2026-12-15",
-    "endDate": "2026-12-15",
-    "time": "18:00–21:00",
-    "city": "Zurich",
-    "venue": "Liip AG, Limmatstrasse 183",
-    "format": "Meetup",
-    "topics": [
-      "AI agents",
-      "Applied AI",
-      "Web platforms"
-    ],
-    "organiser": "Drupal Switzerland",
-    "cost": "Free",
-    "url": "https://www.meetup.com/drupal-switzerland/events/317616233/",
-    "source": "meetup.com",
-    "blurb": "In-person evening on Drupal and AI, opening with Dan Lemon of amazee.io on how teams are wiring AI into their Drupal setups, followed by open talk slots and a walk to the Europaallee Christmas market.",
-    "firstSeen": "2026-12-01"
-  },
-  {
-    "id": "eth-ai-center-parallel-token-prediction-zurich-2026",
-    "title": "From Parallel Token Prediction to Scalable Language Models",
-    "date": "2026-12-15",
-    "endDate": "2026-12-15",
-    "time": "11:30–12:30",
-    "city": "Zurich",
-    "venue": "ETH AI Center Foyer, OAT X 11, Andreasstrasse 5, Oerlikon",
-    "format": "Meetup",
-    "topics": [
-      "AI research",
-      "LLM efficiency",
-      "Open-source LLMs"
-    ],
-    "organiser": "ETH AI Center",
-    "cost": "Free (registration required)",
-    "url": "https://ai.ethz.ch/news-and-events/eth-ai-center-events/details.from-parallel-token-prediction-to-scalable-language-models.79272.html",
-    "source": "ai.ethz.ch",
-    "blurb": "Prof. Stephan Mandt (UC Irvine) on generating several mutually consistent tokens in one forward pass — models pretrained to 3 billion parameters that approach autoregressive quality with inference up to 5.7× faster. Hosted by Prof. Julia Vogt.",
-    "firstSeen": "2026-11-03"
-  },
-  {
-    "id": "eth-ai-club-founderful-demo-night-3-zurich-2026",
-    "title": "DEMO NIGHT #3 — ETH AI Club × Founderful",
-    "date": "2026-12-15",
-    "endDate": "2026-12-15",
-    "time": "18:00–21:00",
-    "city": "Zurich",
-    "venue": "Zurich (address shared on registration)",
-    "format": "Meetup",
-    "topics": [
-      "Applied AI",
-      "AI community",
-      "Open source"
-    ],
-    "organiser": "ETH AI Club with Founderful",
-    "cost": "Free (registration subject to host approval)",
-    "url": "https://luma.com/aiclub-ff-demoday",
-    "source": "luma.com",
-    "blurb": "ETH AI Club members demo their own AI side projects live — five minutes each, no slides, questions after — covering open-source tools, early startups and non-profits, with an apéro for networking afterwards.",
-    "firstSeen": "2026-12-06"
-  },
-  {
-    "id": "safe-ai-lausanne-christmas-meetup-2026",
-    "title": "AI Safety Christmas Meetup",
-    "date": "2026-12-15",
-    "endDate": "2026-12-15",
-    "time": "18:00–21:00",
-    "city": "Lausanne",
-    "venue": "EPFL, CO building, 1st floor hall (next to auditorium CO1)",
-    "format": "Meetup",
-    "topics": [
-      "AI safety",
-      "Community"
-    ],
-    "organiser": "Safe AI Lausanne",
-    "cost": "Free",
-    "url": "https://luma.com/8xv7arkn",
-    "source": "lausanne.aisafety.ch",
-    "blurb": "An open end-of-year meetup and apéro at EPFL for anyone curious about AI safety, with no fixed agenda and a look ahead at the association’s plans for next semester.",
-    "firstSeen": "2026-12-07"
-  },
-  {
-    "id": "saic-043-feed-the-agent-geneva-2026",
-    "title": "SAIC #043: Feed the Agent — Workflows That Keep Every Salesperson in the Loop",
-    "date": "2026-12-15",
-    "endDate": "2026-12-15",
-    "time": "18:30–21:30",
-    "city": "Geneva",
-    "venue": "Maison Internationale des Associations (MIA), Rue des Savoises 15",
-    "format": "Meetup",
-    "topics": [
-      "AI agents",
-      "Applied AI",
-      "AI community"
-    ],
-    "organiser": "Switzerland AI Community",
-    "cost": "CHF 5 (in person and online)",
-    "url": "https://luma.com/u5s8hc4r",
-    "source": "switzerland-ai.com",
-    "blurb": "David Barrachina Aguerri of Ergaster gives a keynote and live demo of a sales team whose AI agents stay current with each salesperson’s CRM, meetings and billing, with a human approving every action before it goes out, followed by networking.",
-    "firstSeen": "2026-12-05"
-  },
-  {
-    "id": "swiss-insights-data-fairness-community-zurich-2026",
-    "title": "Data Fairness Community — December 2026",
-    "date": "2026-12-15",
-    "endDate": "2026-12-15",
-    "time": "16:30–18:30",
-    "city": "Zurich",
-    "venue": "UZH Digital Society Initiative (DSI), Rämistrasse 69",
-    "format": "Meetup",
-    "topics": [
-      "Data ethics",
-      "Data quality",
-      "Data governance",
-      "Human-AI teaming"
-    ],
-    "organiser": "Swiss Insights (Swiss Data Insights Association)",
-    "cost": "For Swiss Insights corporate members (registration required)",
-    "url": "https://swiss-insights.ch/event/data-fairness-community-7/",
-    "source": "swiss-insights.ch",
-    "blurb": "Data-ethics community meeting at the UZH Digital Society Initiative: data-quality lessons from the City of Zurich's MeLODy chatbot and the Federal Statistical Office, a study on human-AI teaming in marketing, and the “AI Encyclical” dialogue format, followed by an apéro.",
-    "firstSeen": "2026-11-13"
-  },
-  {
-    "id": "tufa-talks-6-ai-inventor-zurich-2026",
-    "title": "Tufa Talks #6 — Building an AI Inventor",
-    "date": "2026-12-15",
-    "endDate": "2026-12-15",
-    "time": "17:45–20:00",
-    "city": "Zurich",
-    "venue": "Tufa Labs (address shared after registration)",
-    "format": "Meetup",
-    "topics": [
-      "AI research",
-      "Automated science",
-      "Applied AI"
-    ],
-    "organiser": "Tufa Talks, in collaboration with Tufa Labs",
-    "cost": "Free (host approval required)",
-    "url": "https://luma.com/ny3i0kph",
-    "source": "luma.com",
-    "blurb": "Flavio Rump and Jan Wiegner on the research lab they are building and on pushing AI past incremental optimisation: creativity and research taste as the next frontier, and cross-domain retrieval as a route to automating breakthrough ideas.",
-    "firstSeen": "2026-12-03"
-  },
-  {
-    "id": "zurich-ai-safety-formal-science-2026",
-    "title": "AI Safety Weekly — AI Safety as a Formal Science",
-    "date": "2026-12-15",
-    "endDate": "2026-12-15",
-    "time": "18:30–20:30",
-    "city": "Zurich",
-    "venue": "ETH Zurich Main Building, Rämistrasse 101, Room HG D 3.3",
-    "format": "Meetup",
-    "topics": [
-      "AI safety",
-      "Formal verification",
-      "Game theory"
-    ],
-    "organiser": "Zurich AI Safety",
-    "cost": "Free (registration required)",
-    "url": "https://luma.com/muelkgus",
-    "source": "luma.com",
-    "blurb": "Evening aimed at mathematicians and theoretical computer scientists, arguing AI safety needs formal proofs rather than testing alone, with talks on open-source game theory and category-theory-based verification of AI systems.",
-    "firstSeen": "2026-12-03"
-  },
-  {
     "id": "smartfeld-webinar-quantencomputer-2026",
     "title": "Webinar: Wie funktioniert ein Quantencomputer?",
     "date": "2026-12-16",
@@ -732,6 +543,27 @@
     "firstSeen": "2026-11-25"
   },
   {
+    "id": "socialgpt-ki-soziale-arbeit-bern-2027",
+    "title": "Workshop: Künstliche Intelligenz in der Sozialen Arbeit",
+    "date": "2027-01-18",
+    "endDate": "2027-01-18",
+    "time": "09:00–16:00",
+    "city": "Bern",
+    "venue": "im Dazwischen",
+    "format": "Workshop",
+    "topics": [
+      "Applied AI",
+      "AI governance",
+      "AI literacy"
+    ],
+    "organiser": "AvenirSocial (SocialGPT project, with Verein Radarstation)",
+    "cost": "Free",
+    "url": "https://avenirsocial.ch/blog/socialgpt-workshops-zu-ki-in-der-sozialen-arbeit/",
+    "source": "avenirsocial.ch",
+    "blurb": "Full-day SocialGPT workshop for social-work professionals: open questions from the preparatory online course, a role-play through the stakeholders of an AI project, shared experience from practice, and the groundwork for professional standards on using AI in social work. Held in German.",
+    "firstSeen": "2026-12-19"
+  },
+  {
     "id": "ai-stammtisch-basel-january-2027",
     "title": "AI-Stammtisch Basel: Input und Diskussion am Abend",
     "date": "2027-01-19",
@@ -1049,6 +881,27 @@
     "firstSeen": "2026-12-14"
   },
   {
+    "id": "socialgpt-ki-soziale-arbeit-zurich-2027",
+    "title": "Workshop: Künstliche Intelligenz in der Sozialen Arbeit",
+    "date": "2027-01-19",
+    "endDate": "2027-01-19",
+    "time": "09:00–16:00",
+    "city": "Zurich",
+    "venue": "Quartierzentrum Bäckeranlage",
+    "format": "Workshop",
+    "topics": [
+      "Applied AI",
+      "AI governance",
+      "AI literacy"
+    ],
+    "organiser": "AvenirSocial (SocialGPT project, with Verein Radarstation)",
+    "cost": "Free",
+    "url": "https://avenirsocial.ch/blog/socialgpt-workshops-zu-ki-in-der-sozialen-arbeit/",
+    "source": "avenirsocial.ch",
+    "blurb": "Full-day SocialGPT workshop for social-work professionals: open questions from the preparatory online course, a role-play through the stakeholders of an AI project, shared experience from practice, and the groundwork for professional standards on using AI in social work. Held in German.",
+    "firstSeen": "2026-12-19"
+  },
+  {
     "id": "davos-ai-summit-imagination-in-action-2027",
     "title": "Davos AI Summit 2027 — The Science of New Worlds",
     "date": "2027-01-20",
@@ -1068,6 +921,26 @@
     "source": "imaginationinaction.co",
     "blurb": "Tenth edition of Imagination in Action’s Davos AI Summit, running alongside the World Economic Forum, with sessions on frontier intelligence, human and machine agency and the foundations of progress.",
     "firstSeen": "2026-11-27"
+  },
+  {
+    "id": "ub-bern-ki-werkzeugkasten-2027",
+    "title": "KI-Werkzeugkasten — Das Potenzial der KI gezielt nutzen",
+    "date": "2027-01-20",
+    "endDate": "2027-01-20",
+    "time": "17:30–19:00",
+    "city": "Online (CH)",
+    "format": "Webinar",
+    "topics": [
+      "Generative AI",
+      "Prompting",
+      "AI literacy"
+    ],
+    "organiser": "Universitätsbibliothek Bern",
+    "cost": "Not listed (registration required)",
+    "url": "https://agenda.ub.unibe.ch/de/event/929",
+    "source": "agenda.ub.unibe.ch",
+    "blurb": "Hands-on online workshop for people who already use generative AI and want to go further: safer ChatGPT use for writing, more advanced prompting techniques, and NotebookLM for summarising and querying your own uploaded sources.",
+    "firstSeen": "2026-12-19"
   },
   {
     "id": "bfh-weiterbildung-data-management-open-government-data-2027",
@@ -1365,6 +1238,27 @@
     "source": "swissict.ch",
     "blurb": "Half-day afternoon conference on what AI can, may and should do, with Swiss AI regulation, a session on data governance and running Microsoft Copilot securely, new cyber risks in companies, and a closing ethics keynote by Prof. Peter G. Kirchschläger.",
     "firstSeen": "2026-11-28"
+  },
+  {
+    "id": "socialgpt-ki-soziale-arbeit-basel-2027",
+    "title": "Workshop: Künstliche Intelligenz in der Sozialen Arbeit",
+    "date": "2027-01-25",
+    "endDate": "2027-01-25",
+    "time": "09:00–16:00",
+    "city": "Basel",
+    "venue": "QuBa Quartierzentrum",
+    "format": "Workshop",
+    "topics": [
+      "Applied AI",
+      "AI governance",
+      "AI literacy"
+    ],
+    "organiser": "AvenirSocial (SocialGPT project, with Verein Radarstation)",
+    "cost": "Free",
+    "url": "https://avenirsocial.ch/blog/socialgpt-workshops-zu-ki-in-der-sozialen-arbeit/",
+    "source": "avenirsocial.ch",
+    "blurb": "Full-day SocialGPT workshop for social-work professionals: open questions from the preparatory online course, a role-play through the stakeholders of an AI project, shared experience from practice, and the groundwork for professional standards on using AI in social work. Held in German.",
+    "firstSeen": "2026-12-19"
   },
   {
     "id": "alpict-techdemo-x-skilder-2027",
@@ -1759,6 +1653,27 @@
     "firstSeen": "2026-10-07"
   },
   {
+    "id": "socialgpt-ki-soziale-arbeit-lausanne-2027",
+    "title": "Workshop: Künstliche Intelligenz in der Sozialen Arbeit",
+    "date": "2027-02-01",
+    "endDate": "2027-02-01",
+    "time": "09:00–16:00",
+    "city": "Lausanne",
+    "venue": "Espace Dickens",
+    "format": "Workshop",
+    "topics": [
+      "Applied AI",
+      "AI governance",
+      "AI literacy"
+    ],
+    "organiser": "AvenirSocial (SocialGPT project, with Verein Radarstation)",
+    "cost": "Free",
+    "url": "https://avenirsocial.ch/blog/socialgpt-workshops-zu-ki-in-der-sozialen-arbeit/",
+    "source": "avenirsocial.ch",
+    "blurb": "Full-day SocialGPT workshop for social-work professionals: open questions from the preparatory online course, a role-play through the stakeholders of an AI project, shared experience from practice, and the groundwork for professional standards on using AI in social work. Held in French.",
+    "firstSeen": "2026-12-19"
+  },
+  {
     "id": "outcept-win-back-5-hours-ai-swiss-smes-zurich-2027",
     "title": "Win Back 5 Hours a Week: AI for Swiss SMEs",
     "date": "2027-02-02",
@@ -2031,6 +1946,27 @@
     "source": "alpict.ch",
     "blurb": "Twenty-first edition of the Valais digital conference, on AI putting software building within reach of people who do not code: keynotes by Grégory Mermoud and Joël Dumoulin, SME case studies built with Idiap and local firms, and a panel on security, data governance and who maintains the code afterwards.",
     "firstSeen": "2026-12-09"
+  },
+  {
+    "id": "swissict-benchmark-visit-ibm-research-2027",
+    "title": "Benchmark Visit bei IBM Research",
+    "date": "2027-02-04",
+    "endDate": "2027-02-04",
+    "time": "14:00–17:00",
+    "city": "Rüschlikon (Zurich)",
+    "venue": "IBM Research Think Lab, Säumerstrasse 4",
+    "format": "Meetup",
+    "topics": [
+      "Applied AI",
+      "Quantum computing",
+      "Enterprise AI"
+    ],
+    "organiser": "swissICT Fachgruppe Artificial Intelligence",
+    "cost": "Free",
+    "url": "https://www.swissict.ch/event/benchmark-visit-bei-ibm-research/",
+    "source": "swissict.ch",
+    "blurb": "The swissICT AI special interest group visits IBM Research Zurich: an introduction to the lab, a technical session on AI and quantum computing with Linda Rudin and Teo Laino including the new ETH Zurich collaboration, and a guided tour. Limited to 20 places.",
+    "firstSeen": "2026-12-19"
   },
   {
     "id": "swiss-ai-summit-ai-quantum-course-zurich-2027",
@@ -2769,6 +2705,26 @@
     "source": "swisslegal.tech",
     "blurb": "A day of sessions on legal technology and AI in practice: comprehensive data management and whether data lakes break down silos, risk and exit management for legal tech, courts in the age of AI, and what role AI agents play today.",
     "firstSeen": "2026-11-07"
+  },
+  {
+    "id": "ifj-autonome-workflows-2027-03",
+    "title": "So baust du autonome Workflows auf und gewinnst mehr Zeit fürs Wesentliche",
+    "date": "2027-03-02",
+    "endDate": "2027-03-02",
+    "time": "12:00–13:00",
+    "city": "Online (CH)",
+    "format": "Webinar",
+    "topics": [
+      "Agentic AI",
+      "Workflow automation",
+      "Applied AI"
+    ],
+    "organiser": "IFJ Institut für Jungunternehmen",
+    "cost": "Free",
+    "url": "https://www.ifj.ch/index.cfm?page=129080&event_id=13395",
+    "source": "startupticker.ch",
+    "blurb": "German-language lunchtime course with Evelyn Leu and Andreas Scherpel on AI-supported autonomous workflows: finding the recurring tasks worth automating, wiring trigger, data, tools and action into one sequence, and keeping control through reviews, approvals and exception rules.",
+    "firstSeen": "2026-12-19"
   },
   {
     "id": "sdsc-ai-m4health-digital-twin-zurich-2027",
