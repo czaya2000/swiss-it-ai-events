@@ -1,65 +1,5 @@
 [
   {
-    "id": "gluehwein-workshop-machine-learning-high-energy-physics-cern-2026",
-    "title": "Glühwein Workshop 2026 — Machine Learning in High-Energy Physics",
-    "date": "2026-12-14",
-    "endDate": "2026-12-16",
-    "city": "Meyrin (Geneva)",
-    "venue": "CERN, Salle Marie Skłodowska-Curie (40/S2-C01)",
-    "format": "Workshop",
-    "topics": [
-      "Machine learning",
-      "Research",
-      "High-energy physics"
-    ],
-    "organiser": "Université de Genève (Tobias Golling group), hosted at CERN",
-    "cost": "Not listed (application required)",
-    "url": "https://indico.cern.ch/event/1717867/",
-    "source": "gva-ai.ch",
-    "blurb": "Three-day workshop at CERN on recent machine-learning developments and how they are applied in high-energy physics, with an open call for abstracts and guided tours of the ATLAS cavern.",
-    "firstSeen": "2026-11-23"
-  },
-  {
-    "id": "smartfeld-webinar-quantencomputer-2026",
-    "title": "Webinar: Wie funktioniert ein Quantencomputer?",
-    "date": "2026-12-16",
-    "endDate": "2026-12-16",
-    "time": "17:30–18:30",
-    "city": "Online (CH)",
-    "format": "Webinar",
-    "topics": [
-      "Quantum computing",
-      "AI & education"
-    ],
-    "organiser": "Verein Smartfeld, St. Gallen",
-    "cost": "Free",
-    "url": "https://www.smartfeld.ch/events/webinar-quantencomputer/",
-    "source": "ai-weeks.ch",
-    "blurb": "Quantum optics researcher Wolfgang Geist gives a jargon-free introduction to quantum computing — superposition, entanglement and measurement, illustrated by quantum teleportation — and sorts out where it genuinely connects to AI and where that is still research.",
-    "firstSeen": "2026-11-18"
-  },
-  {
-    "id": "swiss-ai-weeks-build-your-business-with-ai-zurich-2026",
-    "title": "Build Your Business with AI in 60 Minutes!",
-    "date": "2026-12-16",
-    "endDate": "2026-12-16",
-    "time": "19:00–20:30",
-    "city": "Zurich",
-    "venue": "Kraftwerk, Selnaustrasse 25",
-    "format": "Workshop",
-    "topics": [
-      "Applied AI",
-      "Vibe coding",
-      "AI tools"
-    ],
-    "organiser": "Swiss {ai} Weeks with AIRIES",
-    "cost": "CHF 29",
-    "url": "https://ai-weeks.ch/events/build-your-business-with-ai-in-60-minutes",
-    "source": "ai-weeks.ch",
-    "blurb": "A hands-on evening at the Kraftwerk where you take one idea through AI tools end to end — brand, website or app prototype by vibe coding, and marketing copy — with no coding experience needed, followed by informal coffee and networking.",
-    "firstSeen": "2026-11-30"
-  },
-  {
     "id": "ai-agents-for-science-zurich-december-2026",
     "title": "AI Agents for Science Zurich",
     "date": "2026-12-17",
@@ -1324,7 +1264,7 @@
   },
   {
     "id": "digitaltag-zentralschweiz-the-day-after-2027",
-    "title": "Digitaltag Zentralschweiz 2027 — THE DAY AFTER",
+    "title": "Digitaltag Zentralschweiz 2027: Was bleibt nach dem KI-Hype?",
     "date": "2027-01-26",
     "endDate": "2027-01-26",
     "time": "13:00–20:00",
@@ -4048,5 +3988,195 @@
     "source": "luma.com",
     "blurb": "Five Swiss physical-AI teams from the Zurich Physical AI Incubator pitch their products after three days of coaching, followed by an apéro with the runner-up teams, investors and corporate robotics buyers.",
     "firstSeen": "2026-12-18"
+  },
+  {
+    "id": "gdg-cloud-zurich-tech-talks-41-2027",
+    "title": "GDG Cloud Zürich: Tech Talks #41",
+    "date": "2027-01-21",
+    "endDate": "2027-01-21",
+    "time": "17:25–21:00",
+    "city": "Zurich",
+    "venue": "Google Switzerland, Zürich (address shared after registration)",
+    "format": "Meetup",
+    "topics": [
+      "Google Cloud",
+      "Applied AI",
+      "Cloud platforms"
+    ],
+    "organiser": "GDG Cloud Zürich",
+    "cost": "Free (registration subject to host approval)",
+    "url": "https://luma.com/stizfq2x",
+    "source": "luma.com",
+    "blurb": "Evening of technical talks on Google Cloud and Google DeepMind technologies in Google’s largest Zurich auditorium, followed by networking, open to developers of any experience level.",
+    "firstSeen": "2026-12-20"
+  },
+  {
+    "id": "itu-t-fg-tida-second-meeting-geneva-2027",
+    "title": "ITU-T Focus Group on Trust and Identity for Humans and Agentic AI — 2nd meeting",
+    "date": "2027-01-26",
+    "endDate": "2027-01-27",
+    "city": "Geneva",
+    "venue": "ITU headquarters, Place des Nations",
+    "format": "Workshop",
+    "topics": [
+      "AI governance",
+      "Agentic AI",
+      "Standards",
+      "Digital identity"
+    ],
+    "organiser": "ITU-T (International Telecommunication Union)",
+    "cost": "Not listed (registration required)",
+    "url": "https://www.itu.int/en/ITU-T/focusgroups/tida/Pages/default.aspx",
+    "source": "gva-ai.ch",
+    "blurb": "Second working meeting of the ITU standards focus group on trust and identity for humans and agentic AI, held at ITU headquarters in Geneva with on-site and remote participation; registration is required and written contributions are due by 19 January.",
+    "firstSeen": "2026-12-20"
+  },
+  {
+    "id": "fer-geneve-construire-strategie-digitale-ia-2027",
+    "title": "Construire sa stratégie digitale avec l’IA",
+    "date": "2027-01-29",
+    "endDate": "2027-01-29",
+    "time": "09:00–17:00",
+    "city": "Plan-les-Ouates (Geneva)",
+    "venue": "Centre de formation FER Genève – SPARK, Chemin du Champ-des-Filles 4B",
+    "format": "Workshop",
+    "topics": [
+      "AI strategy",
+      "Applied AI",
+      "Digital communication"
+    ],
+    "organiser": "FER Genève",
+    "cost": "CHF 520 members / CHF 730 non-members",
+    "url": "https://www.formations.fer-ge.ch/construire-sa-strategie-digitale-avec-l-ia-2027",
+    "source": "formations.fer-ge.ch",
+    "blurb": "One-day French-language course on building a digital strategy around AI tools for content creation and automation, with case studies and hands-on work on participants’ own laptops.",
+    "firstSeen": "2026-12-20"
+  },
+  {
+    "id": "fer-geneve-deployer-strategie-digitale-ia-2027",
+    "title": "Déployer sa stratégie digitale avec l’IA",
+    "date": "2027-02-26",
+    "endDate": "2027-02-26",
+    "time": "09:00–17:00",
+    "city": "Plan-les-Ouates (Geneva)",
+    "venue": "Centre de formation FER Genève – SPARK, Chemin du Champ-des-Filles 4B",
+    "format": "Workshop",
+    "topics": [
+      "AI strategy",
+      "Applied AI",
+      "Digital communication"
+    ],
+    "organiser": "FER Genève",
+    "cost": "CHF 520 members / CHF 730 non-members",
+    "url": "https://www.formations.fer-ge.ch/deployer-sa-strategie-digitale-avec-l-ia-2027",
+    "source": "formations.fer-ge.ch",
+    "blurb": "One-day French-language course on putting a digital strategy into practice with AI — generating and refining content and measuring what the resulting campaigns actually achieve.",
+    "firstSeen": "2026-12-20"
+  },
+  {
+    "id": "fer-geneve-attirer-recruter-talents-digital-ia-session-1-2027",
+    "title": "Attirer et recruter les meilleurs talents grâce au digital et à l’IA — Session 1",
+    "date": "2027-03-03",
+    "endDate": "2027-03-10",
+    "time": "09:00–17:00",
+    "city": "Plan-les-Ouates (Geneva)",
+    "venue": "Centre de formation FER Genève – SPARK, Chemin du Champ-des-Filles 4B",
+    "format": "Workshop",
+    "topics": [
+      "Applied AI",
+      "Generative engine optimisation",
+      "HR"
+    ],
+    "organiser": "FER Genève",
+    "cost": "CHF 1,050 members / CHF 1,400 non-members",
+    "url": "https://www.formations.fer-ge.ch/attirer-et-recruter-les-meilleurs-talents-grace-au-digital-et-a-l-ia-session-1-2027",
+    "source": "formations.fer-ge.ch",
+    "blurb": "Two-day French-language seminar (3 and 10 March) on bringing AI into recruitment: AI-assisted sourcing, employer branding, visibility in generative AI search engines, job adverts and candidate communication.",
+    "firstSeen": "2026-12-20"
+  },
+  {
+    "id": "gdi-europaeischer-trendtag-2027",
+    "title": "23. Europäischer Trendtag — Who Holds the Switch?",
+    "date": "2027-03-10",
+    "endDate": "2027-03-10",
+    "time": "09:00–17:00",
+    "city": "Rüschlikon (Zurich)",
+    "venue": "GDI Gottlieb Duttweiler Institute, Langhaldenstrasse 21",
+    "format": "Conference",
+    "topics": [
+      "Technological sovereignty",
+      "AI strategy",
+      "Digital policy"
+    ],
+    "organiser": "GDI Gottlieb Duttweiler Institute",
+    "cost": "CHF 1,200 standard / CHF 960 early bird until 31 Dec 2026 / CHF 600 NPO / CHF 490 start-ups",
+    "url": "https://gdi.ch/events/konferenzen/23-europaeischer-trendtag",
+    "source": "netzwoche.ch",
+    "blurb": "GDI’s annual European Trend Day asks how much technological dependence Switzerland and Europe can live with, looking at AI, semiconductors and digital platforms from geopolitical, economic and democratic angles; German and English with simultaneous interpretation.",
+    "firstSeen": "2026-12-20"
+  },
+  {
+    "id": "schwyz-next-workshop-ki-power-user-april-2027",
+    "title": "Workshop: KI-Power-User — Von guten Prompts zur persönlichen Arbeitsweise",
+    "date": "2027-04-01",
+    "endDate": "2027-04-01",
+    "time": "09:00–16:00",
+    "city": "Pfäffikon SZ",
+    "venue": "Wunderraum AG, Churerstrasse 54",
+    "format": "Workshop",
+    "topics": [
+      "Prompting",
+      "Applied AI",
+      "Productivity"
+    ],
+    "organiser": "Schwyz Next",
+    "cost": "CHF 400 members / CHF 500 non-members",
+    "url": "https://schwyz-next.ch/events/workshop-ki-power-user-von-guten-prompts-zur-persoenlichen-arbeitsweise-2/",
+    "source": "ai-community.ch",
+    "blurb": "Hands-on German-language day for a group of five to ten on writing clear prompts, configuring ChatGPT or Claude, setting up structured projects and building simple skills; a paid subscription and a laptop are required.",
+    "firstSeen": "2026-12-20"
+  },
+  {
+    "id": "fer-geneve-masterclass-ia-2027-session-4",
+    "title": "AI Masterclass 2027 — Session 4",
+    "date": "2027-04-13",
+    "endDate": "2027-04-13",
+    "time": "12:30–13:30",
+    "city": "Plan-les-Ouates (Geneva)",
+    "venue": "Atrium, Campus SPARK, Chemin du Champ-des-Filles 4",
+    "format": "Workshop",
+    "topics": [
+      "AI governance",
+      "AI regulation",
+      "Data protection"
+    ],
+    "organiser": "FER Genève",
+    "cost": "Free",
+    "url": "https://www.formations.fer-ge.ch/masterclasses-IA-2027",
+    "source": "formations.fer-ge.ch",
+    "blurb": "Fourth of FER Genève’s free 2027 lunchtime masterclasses, on what Swiss data protection law, the AI Act and trade-secret rules mean for a company that uses AI.",
+    "firstSeen": "2026-12-20"
+  },
+  {
+    "id": "fer-geneve-ia-service-rh-maitriser-prompt-session-1-2027",
+    "title": "L’IA au service des RH : maîtriser le prompt — Session 1",
+    "date": "2027-04-19",
+    "endDate": "2027-04-19",
+    "time": "09:00–17:00",
+    "city": "Plan-les-Ouates (Geneva)",
+    "venue": "Centre de formation FER Genève – SPARK, Chemin du Champ-des-Filles 4B",
+    "format": "Workshop",
+    "topics": [
+      "Generative AI",
+      "Prompting",
+      "AI governance",
+      "HR"
+    ],
+    "organiser": "FER Genève",
+    "cost": "CHF 520 members / CHF 730 non-members",
+    "url": "https://www.formations.fer-ge.ch/l-ia-au-service-des-RH-maitriser-le-prompt-session-1-2027",
+    "source": "formations.fer-ge.ch",
+    "blurb": "One-day French-language course on using generative AI responsibly in HR — the nLPD and GDPR framework, drafting an AI charter, prompt technique and deciding which tasks should stay with people.",
+    "firstSeen": "2026-12-20"
   }
 ]
