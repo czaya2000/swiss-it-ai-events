@@ -1831,7 +1831,7 @@
     "endDate": "2027-02-03",
     "time": "09:00–16:30",
     "city": "Bern",
-    "venue": "Central Bern venue to be announced",
+    "venue": "Unitobler, Lerchenweg 36",
     "format": "Conference",
     "topics": [
       "Data governance",
@@ -2297,7 +2297,7 @@
   {
     "id": "voxxed-days-ticino-2027",
     "title": "Voxxed Days Ticino 2027",
-    "date": "2027-02-19",
+    "date": "2027-02-18",
     "endDate": "2027-02-19",
     "city": "Lugano",
     "venue": "Palazzo dei Congressi",
@@ -2308,7 +2308,7 @@
       "Data infrastructure",
       "Software architecture"
     ],
-    "organiser": "Exteso Sagl",
+    "organiser": "Exteso Sagl, with SUPSI (ISIN) and USI Faculty of Informatics",
     "cost": "CHF 215 early bird, CHF 250 standard, CHF 99 student",
     "url": "https://vdt27.voxxeddays.ch/",
     "source": "swissdevjobs.ch",
@@ -4177,6 +4177,111 @@
     "url": "https://www.formations.fer-ge.ch/l-ia-au-service-des-RH-maitriser-le-prompt-session-1-2027",
     "source": "formations.fer-ge.ch",
     "blurb": "One-day French-language course on using generative AI responsibly in HR — the nLPD and GDPR framework, drafting an AI charter, prompt technique and deciding which tasks should stay with people.",
+    "firstSeen": "2026-12-20"
+  },
+  {
+    "id": "all-signals-green-ai-on-call-basel-2027",
+    "title": "All Signals Green: When AI Is on Call",
+    "date": "2027-01-26",
+    "endDate": "2027-01-26",
+    "time": "17:30–20:30",
+    "city": "Basel",
+    "format": "Meetup",
+    "topics": [
+      "Observability",
+      "AI agents",
+      "Applied AI",
+      "SRE"
+    ],
+    "organiser": "Swiss Digital Network with Grafana Labs, hosted by Machine Learning Architects Basel",
+    "cost": "Free (registration required)",
+    "url": "https://www.meetup.com/machine-learning-architects-basel/events/317871989/",
+    "source": "meetup.com",
+    "blurb": "An evening on what happened when AI moved into observability in 2026: a live demo of an assistant working from alert to root cause, then slide-free discussion tables on agents, cost and reliability, followed by an apéro.",
+    "firstSeen": "2026-12-20"
+  },
+  {
+    "id": "unige-creativity-in-the-age-of-ai-geneva-2027",
+    "title": "Creativity in the Age of AI: What Role for Humans, What Value for Their Work?",
+    "date": "2027-02-23",
+    "endDate": "2027-02-23",
+    "time": "18:30–20:00",
+    "city": "Geneva",
+    "venue": "University of Geneva, Uni Dufour, room U600, Rue Général-Dufour 24",
+    "format": "Networking",
+    "topics": [
+      "AI and law",
+      "Intellectual property",
+      "AI governance",
+      "Generative AI"
+    ],
+    "organiser": "Université de Genève",
+    "cost": "Free",
+    "url": "https://gva-ai.ch/evenements/creativity-in-the-age-of-ai-0223/",
+    "source": "gva-ai.ch",
+    "blurb": "Inaugural lecture by Prof. Yaniv Benhamou on who owns and who benefits from creative work in the age of generative AI, opened by a live music and image performance.",
+    "firstSeen": "2026-12-20"
+  },
+  {
+    "id": "digitalswitzerland-general-assembly-digital-shapers-2027-zurich",
+    "title": "General Assembly & Digital Shapers 2027",
+    "date": "2027-03-18",
+    "endDate": "2027-03-18",
+    "city": "Zurich",
+    "venue": "To be announced",
+    "format": "Networking",
+    "topics": [
+      "Digital transformation",
+      "AI strategy",
+      "Data leadership"
+    ],
+    "organiser": "digitalswitzerland",
+    "cost": "Not listed (venue and registration to be announced)",
+    "url": "https://www.digitalswitzerland.com/events",
+    "source": "digitalswitzerland.com",
+    "blurb": "digitalswitzerland's annual general assembly combined with the Digital Shapers evening, which names the hundred people judged to have moved Switzerland's digital and AI agenda furthest over the year.",
+    "firstSeen": "2026-12-20"
+  },
+  {
+    "id": "start-summit-2027-st-gallen",
+    "title": "START Summit 2027",
+    "date": "2027-03-18",
+    "endDate": "2027-03-19",
+    "city": "St. Gallen",
+    "venue": "Olma Messen St. Gallen, Splügenstrasse 12",
+    "format": "Conference",
+    "topics": [
+      "Applied AI",
+      "Deep tech",
+      "Startups",
+      "Robotics"
+    ],
+    "organiser": "START Global",
+    "cost": "CHF 129 (student) to CHF 749 (investor); Early Access prices until 14 January 2027",
+    "url": "https://www.startglobal.org/start-summit",
+    "source": "startglobal.org",
+    "blurb": "Two-day student-run technology and entrepreneurship conference at the Olma halls, with stages, workshops and a startup fair in which applied AI and deep tech dominate the programme; START Hack runs alongside it from 17 March.",
+    "firstSeen": "2026-12-20"
+  },
+  {
+    "id": "devopsdays-zurich-2027-winterthur",
+    "title": "DevOpsDays Zurich 2027",
+    "date": "2027-04-14",
+    "endDate": "2027-04-15",
+    "city": "Winterthur",
+    "venue": "Alte Kaserne Winterthur, Technikumstrasse 8",
+    "format": "Conference",
+    "topics": [
+      "DevOps",
+      "Platform engineering",
+      "Cloud",
+      "Observability"
+    ],
+    "organiser": "DevOpsDays Zurich community",
+    "cost": "Not yet announced (registration opens later)",
+    "url": "https://devopsdays.org/events/2027-zurich/welcome/",
+    "source": "devopsdays.org",
+    "blurb": "Two days of talks and open spaces on DevOps, platform engineering and running software in production, held in Winterthur despite the Zurich name.",
     "firstSeen": "2026-12-20"
   }
 ]
