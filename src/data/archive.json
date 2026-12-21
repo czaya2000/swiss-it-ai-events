@@ -8896,5 +8896,133 @@
     "source": "ai-weeks.ch",
     "blurb": "A hands-on evening at the Kraftwerk where you take one idea through AI tools end to end — brand, website or app prototype by vibe coding, and marketing copy — with no coding experience needed, followed by informal coffee and networking.",
     "firstSeen": "2026-11-30"
+  },
+  {
+    "id": "ai-agents-for-science-zurich-december-2026",
+    "title": "AI Agents for Science Zurich",
+    "date": "2026-12-17",
+    "endDate": "2026-12-17",
+    "time": "18:00–20:00",
+    "city": "Zurich",
+    "venue": "ETH Zurich",
+    "format": "Meetup",
+    "topics": [
+      "AI agents",
+      "AI for science",
+      "AI research"
+    ],
+    "organiser": "AI Agents for Science Zurich",
+    "cost": "Free (registration subject to approval)",
+    "url": "https://luma.com/8fm74ml7",
+    "source": "luma.com",
+    "blurb": "Monthly demo night at ETH Zurich where researchers from across the sciences show, in five-minute live demos and no slides, how AI agents run simulations, analyse data, search literature and write code in their actual work.",
+    "firstSeen": "2026-11-29"
+  },
+  {
+    "id": "ai-governance-forum-2026-lausanne",
+    "title": "AI Governance Forum 2026",
+    "date": "2026-12-17",
+    "endDate": "2026-12-17",
+    "time": "09:00–16:45",
+    "city": "Lausanne",
+    "venue": "Swiss Institute of Comparative Law, University of Lausanne (and online)",
+    "format": "Conference",
+    "topics": [
+      "AI governance",
+      "AI safety",
+      "AI law",
+      "Trustworthy AI",
+      "Sustainability"
+    ],
+    "organiser": "AI Transparency Institute",
+    "cost": "Not listed (registration required)",
+    "url": "https://ai-gf.com/",
+    "source": "ai-gf.com",
+    "blurb": "Eighth edition of the Swiss multi-stakeholder forum on safe, trustworthy and sustainable AI, with four panels — cognition and deskilling, AI and the law, AI safety and planetary boundaries — and a keynote from the OECD.",
+    "firstSeen": "2026-11-29"
+  },
+  {
+    "id": "boss-info-ki-datenschutz-webinar-2026",
+    "title": "KI ja – aber sicher: Datenschutz im Arbeitsalltag mit ChatGPT, Copilot & Co.",
+    "date": "2026-12-17",
+    "endDate": "2026-12-17",
+    "time": "11:00–11:45",
+    "city": "Online (CH)",
+    "format": "Webinar",
+    "topics": [
+      "AI governance",
+      "Data protection",
+      "Microsoft Copilot",
+      "AI policy"
+    ],
+    "organiser": "Boss Info AG",
+    "cost": "Free",
+    "url": "https://www.bossinfo.com/event/ki-datenschutz/",
+    "source": "bossinfo.com",
+    "blurb": "A 45-minute German-language webinar on using ChatGPT and Microsoft Copilot without breaching the Swiss Data Protection Act, including what never belongs in a public AI tool and how to draft an internal AI policy.",
+    "firstSeen": "2026-12-10"
+  },
+  {
+    "id": "chalet-azure-romandie-ignite-2026-debrief",
+    "title": "Microsoft Ignite 2026 — Le grand débrief du Chalet Azure Romandie",
+    "date": "2026-12-17",
+    "endDate": "2026-12-17",
+    "time": "18:00–21:00",
+    "city": "Grand-Lancy (Geneva)",
+    "venue": "Wavestone, Place de Pont-Rouge 1",
+    "format": "Meetup",
+    "topics": [
+      "Azure",
+      "Microsoft Copilot",
+      "Agentic AI",
+      "Microsoft Cloud"
+    ],
+    "organiser": "Chalet Azure Romandie",
+    "cost": "Free",
+    "url": "https://www.meetup.com/chaletazure/events/317318645/",
+    "source": "meetup.com",
+    "blurb": "Round-table debrief of the Microsoft Ignite 2026 announcements for the Romandie Azure community, covering Azure and Microsoft Cloud news, Copilot and agentic AI, with open Q&A and pizza.",
+    "firstSeen": "2026-11-29"
+  },
+  {
+    "id": "dama-visium-everybody-wants-ai-webinar-2026",
+    "title": "Everybody Wants AI. Nobody Wants to Fix the Data.",
+    "date": "2026-12-17",
+    "endDate": "2026-12-17",
+    "time": "17:00–18:00",
+    "city": "Online (CH)",
+    "format": "Webinar",
+    "topics": [
+      "Data governance",
+      "Data quality",
+      "Enterprise AI"
+    ],
+    "organiser": "DAMA Switzerland – Zürich Chapter with Visium",
+    "cost": "Free (registration required)",
+    "url": "https://luma.com/visium-e5ik",
+    "source": "damaswiss.org",
+    "blurb": "Cristina Bote Ruiz of Visium and Aslam Cader, data governance officer at Swissquote, on why AI programmes stall on the state of the underlying data and what it takes to fix the foundations first.",
+    "firstSeen": "2026-12-05"
+  },
+  {
+    "id": "gdg-cloud-zurich-40-december-2026",
+    "title": "GDG Cloud Zürich Meetup #40",
+    "date": "2026-12-17",
+    "endDate": "2026-12-17",
+    "time": "17:25–21:00",
+    "city": "Zurich",
+    "venue": "Google Zurich, Europaallee 36",
+    "format": "Meetup",
+    "topics": [
+      "Google Cloud",
+      "Applied AI",
+      "Cloud platforms"
+    ],
+    "organiser": "GDG Cloud Zürich",
+    "cost": "Free (registration subject to approval)",
+    "url": "https://www.meetup.com/gdg-cloud-zuerich/events/317604685/",
+    "source": "meetup.com",
+    "blurb": "Year-closing edition of the Google Developer Group cloud meetup: two talks on Google Cloud and Google DeepMind technology from practitioners, followed by an apéro with the community.",
+    "firstSeen": "2026-12-03"
   }
 ]

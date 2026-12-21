@@ -1,133 +1,5 @@
 [
   {
-    "id": "ai-agents-for-science-zurich-december-2026",
-    "title": "AI Agents for Science Zurich",
-    "date": "2026-12-17",
-    "endDate": "2026-12-17",
-    "time": "18:00–20:00",
-    "city": "Zurich",
-    "venue": "ETH Zurich",
-    "format": "Meetup",
-    "topics": [
-      "AI agents",
-      "AI for science",
-      "AI research"
-    ],
-    "organiser": "AI Agents for Science Zurich",
-    "cost": "Free (registration subject to approval)",
-    "url": "https://luma.com/8fm74ml7",
-    "source": "luma.com",
-    "blurb": "Monthly demo night at ETH Zurich where researchers from across the sciences show, in five-minute live demos and no slides, how AI agents run simulations, analyse data, search literature and write code in their actual work.",
-    "firstSeen": "2026-11-29"
-  },
-  {
-    "id": "ai-governance-forum-2026-lausanne",
-    "title": "AI Governance Forum 2026",
-    "date": "2026-12-17",
-    "endDate": "2026-12-17",
-    "time": "09:00–16:45",
-    "city": "Lausanne",
-    "venue": "Swiss Institute of Comparative Law, University of Lausanne (and online)",
-    "format": "Conference",
-    "topics": [
-      "AI governance",
-      "AI safety",
-      "AI law",
-      "Trustworthy AI",
-      "Sustainability"
-    ],
-    "organiser": "AI Transparency Institute",
-    "cost": "Not listed (registration required)",
-    "url": "https://ai-gf.com/",
-    "source": "ai-gf.com",
-    "blurb": "Eighth edition of the Swiss multi-stakeholder forum on safe, trustworthy and sustainable AI, with four panels — cognition and deskilling, AI and the law, AI safety and planetary boundaries — and a keynote from the OECD.",
-    "firstSeen": "2026-11-29"
-  },
-  {
-    "id": "boss-info-ki-datenschutz-webinar-2026",
-    "title": "KI ja – aber sicher: Datenschutz im Arbeitsalltag mit ChatGPT, Copilot & Co.",
-    "date": "2026-12-17",
-    "endDate": "2026-12-17",
-    "time": "11:00–11:45",
-    "city": "Online (CH)",
-    "format": "Webinar",
-    "topics": [
-      "AI governance",
-      "Data protection",
-      "Microsoft Copilot",
-      "AI policy"
-    ],
-    "organiser": "Boss Info AG",
-    "cost": "Free",
-    "url": "https://www.bossinfo.com/event/ki-datenschutz/",
-    "source": "bossinfo.com",
-    "blurb": "A 45-minute German-language webinar on using ChatGPT and Microsoft Copilot without breaching the Swiss Data Protection Act, including what never belongs in a public AI tool and how to draft an internal AI policy.",
-    "firstSeen": "2026-12-10"
-  },
-  {
-    "id": "chalet-azure-romandie-ignite-2026-debrief",
-    "title": "Microsoft Ignite 2026 — Le grand débrief du Chalet Azure Romandie",
-    "date": "2026-12-17",
-    "endDate": "2026-12-17",
-    "time": "18:00–21:00",
-    "city": "Grand-Lancy (Geneva)",
-    "venue": "Wavestone, Place de Pont-Rouge 1",
-    "format": "Meetup",
-    "topics": [
-      "Azure",
-      "Microsoft Copilot",
-      "Agentic AI",
-      "Microsoft Cloud"
-    ],
-    "organiser": "Chalet Azure Romandie",
-    "cost": "Free",
-    "url": "https://www.meetup.com/chaletazure/events/317318645/",
-    "source": "meetup.com",
-    "blurb": "Round-table debrief of the Microsoft Ignite 2026 announcements for the Romandie Azure community, covering Azure and Microsoft Cloud news, Copilot and agentic AI, with open Q&A and pizza.",
-    "firstSeen": "2026-11-29"
-  },
-  {
-    "id": "dama-visium-everybody-wants-ai-webinar-2026",
-    "title": "Everybody Wants AI. Nobody Wants to Fix the Data.",
-    "date": "2026-12-17",
-    "endDate": "2026-12-17",
-    "time": "17:00–18:00",
-    "city": "Online (CH)",
-    "format": "Webinar",
-    "topics": [
-      "Data governance",
-      "Data quality",
-      "Enterprise AI"
-    ],
-    "organiser": "DAMA Switzerland – Zürich Chapter with Visium",
-    "cost": "Free (registration required)",
-    "url": "https://luma.com/visium-e5ik",
-    "source": "damaswiss.org",
-    "blurb": "Cristina Bote Ruiz of Visium and Aslam Cader, data governance officer at Swissquote, on why AI programmes stall on the state of the underlying data and what it takes to fix the foundations first.",
-    "firstSeen": "2026-12-05"
-  },
-  {
-    "id": "gdg-cloud-zurich-40-december-2026",
-    "title": "GDG Cloud Zürich Meetup #40",
-    "date": "2026-12-17",
-    "endDate": "2026-12-17",
-    "time": "17:25–21:00",
-    "city": "Zurich",
-    "venue": "Google Zurich, Europaallee 36",
-    "format": "Meetup",
-    "topics": [
-      "Google Cloud",
-      "Applied AI",
-      "Cloud platforms"
-    ],
-    "organiser": "GDG Cloud Zürich",
-    "cost": "Free (registration subject to approval)",
-    "url": "https://www.meetup.com/gdg-cloud-zuerich/events/317604685/",
-    "source": "meetup.com",
-    "blurb": "Year-closing edition of the Google Developer Group cloud meetup: two talks on Google Cloud and Google DeepMind technology from practitioners, followed by an apéro with the community.",
-    "firstSeen": "2026-12-03"
-  },
-  {
     "id": "agile-breakfast-luzern-shift-values-ai-native-safe-2026",
     "title": "Von Shift Left nach Shift Values: Qualität unter AI-Native SAFe",
     "date": "2026-12-18",
@@ -168,27 +40,6 @@
     "source": "luma.com",
     "blurb": "Closing showcase of the three-month European Robotics House residency in Zurich: live robot demos from the resident startup teams, an expo, a Robotics Sports League showcase and an afterparty.",
     "firstSeen": "2026-12-03"
-  },
-  {
-    "id": "ai-for-business-network-learn-grow-zurich-2026-12-28",
-    "title": "AI for Business: Network, Learn & Grow in Zurich",
-    "date": "2026-12-28",
-    "endDate": "2026-12-28",
-    "time": "19:00–22:00",
-    "city": "Zurich",
-    "venue": "ibis Styles Zurich City Center, Stampfenbachstrasse 60",
-    "format": "Networking",
-    "topics": [
-      "AI adoption",
-      "Applied AI",
-      "AI community"
-    ],
-    "organiser": "Financial Network Zurich",
-    "cost": "Ticket required via Eventfrog (some early-bird tickets free; drinks not included)",
-    "url": "https://www.meetup.com/financialnetworkzurich/events/316740112/",
-    "source": "Meetup",
-    "blurb": "December edition of the small-room series where founders and executives compare how they actually use AI: an invited talk, group conversations on what worked and what failed, then open networking.",
-    "firstSeen": "2026-11-07"
   },
   {
     "id": "fer-geneve-masterclass-ia-2027-session-1",
@@ -4283,5 +4134,173 @@
     "source": "devopsdays.org",
     "blurb": "Two days of talks and open spaces on DevOps, platform engineering and running software in production, held in Winterthur despite the Zurich name.",
     "firstSeen": "2026-12-20"
+  },
+  {
+    "id": "socraft-architecture-entreprise-ia-webinar-2027-01",
+    "title": "L'architecture d'entreprise : le socle pour moderniser le SI et déployer l'IA",
+    "date": "2027-01-12",
+    "endDate": "2027-01-12",
+    "time": "17:00–18:00",
+    "city": "Online (CH)",
+    "venue": "Online (link sent to registered attendees)",
+    "format": "Webinar",
+    "topics": [
+      "Enterprise architecture",
+      "AI strategy",
+      "Data platform"
+    ],
+    "organiser": "Les Renversés by socraft (Lausanne)",
+    "cost": "Free (registration required)",
+    "url": "https://www.meetup.com/les-renverses-by-socraft/events/317469653/",
+    "source": "meetup.com",
+    "blurb": "French-language webinar from the Lausanne consultancy socraft on using enterprise architecture as the foundation for modernising an information system and actually deploying AI on top of it, with Farhdine Boutzakhti and Tito Espinoza (socraft) and Sylvain Melchior (Boldo).",
+    "firstSeen": "2026-12-21"
+  },
+  {
+    "id": "ai-werkstatt-ai-design-system-zurich-2027-01",
+    "title": "Develop your AI Design System for faster content creation",
+    "date": "2027-01-13",
+    "endDate": "2027-01-13",
+    "time": "18:00–21:00",
+    "city": "Zurich",
+    "venue": "Zurich (address shared after registration)",
+    "format": "Workshop",
+    "topics": [
+      "Applied AI",
+      "Generative AI",
+      "Content workflows"
+    ],
+    "organiser": "AI Werkstatt",
+    "cost": "CHF 129",
+    "url": "https://luma.com/q1fu1wm8",
+    "source": "luma.com",
+    "blurb": "Hands-on evening workshop on building a reusable brand library — colours, fonts, visual style, tone of voice and messaging — that an AI tool can work from, and turning it into repeatable AI skills for newsletters, social posts and presentations. No coding or design background needed.",
+    "firstSeen": "2026-12-21"
+  },
+  {
+    "id": "ai-werkstatt-first-app-lovable-zurich-2027-01",
+    "title": "Build your first app with Lovable",
+    "date": "2027-01-27",
+    "endDate": "2027-01-27",
+    "time": "18:00–21:00",
+    "city": "Zurich",
+    "venue": "Zurich (address shared after registration)",
+    "format": "Workshop",
+    "topics": [
+      "Vibe coding",
+      "Applied AI",
+      "No-code"
+    ],
+    "organiser": "AI Werkstatt",
+    "cost": "CHF 29",
+    "url": "https://luma.com/pqlak5mp",
+    "source": "luma.com",
+    "blurb": "Not-for-profit community build night for people with little or no technical background: a short introduction to vibe coding, then building a first web app with Lovable step by step, with optional show-and-tell at the end. Supported by Lovable, which provides free build credits.",
+    "firstSeen": "2026-12-21"
+  },
+  {
+    "id": "artefact-post-davos-ai-debrief-zurich-2027",
+    "title": "Where AI takes Swiss Companies in 2027 — Post-Davos AI Debrief",
+    "date": "2027-01-27",
+    "endDate": "2027-01-27",
+    "time": "16:00–18:30",
+    "city": "Zurich",
+    "venue": "Zurich Altstadt (address shared with approved guests)",
+    "format": "Networking",
+    "topics": [
+      "AI strategy",
+      "Data strategy",
+      "AI governance"
+    ],
+    "organiser": "Artefact Switzerland",
+    "cost": "Free (request to join, host approval required)",
+    "url": "https://luma.com/kfbej7fp",
+    "source": "luma.com",
+    "blurb": "Closed round table for 16 executives from Swiss companies, held under the Chatham House rule five days after Davos closes: a debrief of the AI discussions there, then three working tracks on technology and data, business and ROI, and regulation and risk, followed by an apéro.",
+    "firstSeen": "2026-12-21"
+  },
+  {
+    "id": "zhaw-ki-im-produktmanagement-zurich-2027-01",
+    "title": "Weiterbildungskurs Künstliche Intelligenz im Produktmanagement",
+    "date": "2027-01-28",
+    "endDate": "2027-01-29",
+    "time": "08:30–17:00",
+    "city": "Zurich",
+    "venue": "Pädagogische Hochschule Zürich, Lagerstrasse 2",
+    "format": "Workshop",
+    "topics": [
+      "Applied AI",
+      "Generative AI",
+      "Product management"
+    ],
+    "organiser": "ZHAW School of Management and Law (Institute of Wealth & Asset Management)",
+    "cost": "CHF 1,300",
+    "url": "https://www.zhaw.ch/de/sml/institute-zentren/iwa/weiterbildung/weiterbildungskurs-zur-kuenstlichen-intelligenz-im-produktmanagement",
+    "source": "zhaw.ch",
+    "blurb": "Two-day German-language course, capped at 20 people, on how AI changes the product manager role: the groundwork from machine learning to generative AI and retrieval-augmented generation, the ethical questions, and hands-on generative AI workflows across the product lifecycle.",
+    "firstSeen": "2026-12-21"
+  },
+  {
+    "id": "ai-agents-for-science-zurich-january-2027",
+    "title": "AI Agents for Science Zurich",
+    "date": "2027-01-28",
+    "endDate": "2027-01-28",
+    "time": "18:00–20:00",
+    "city": "Zurich",
+    "venue": "ETH Zurich",
+    "format": "Meetup",
+    "topics": [
+      "AI agents",
+      "AI for science",
+      "AI research"
+    ],
+    "organiser": "AI Agents for Science Zurich",
+    "cost": "Free (registration subject to approval)",
+    "url": "https://luma.com/4jobc0ey",
+    "source": "luma.com",
+    "blurb": "January edition of the monthly, slide-free demo night at ETH Zurich: five-minute live demos of AI agents running simulations, analysing data, searching literature, writing and testing code or proving lemmas in real research, plus breakout demo tables.",
+    "firstSeen": "2026-12-21"
+  },
+  {
+    "id": "ai-werkstatt-ai-agent-news-briefs-thalwil-2027-02",
+    "title": "Build your own AI agent for news briefs and routine tasks",
+    "date": "2027-02-10",
+    "endDate": "2027-02-10",
+    "time": "18:00–21:00",
+    "city": "Thalwil (Zurich)",
+    "venue": "Thalwil (address shared after registration)",
+    "format": "Workshop",
+    "topics": [
+      "AI agents",
+      "Applied AI",
+      "Automation"
+    ],
+    "organiser": "AI Werkstatt",
+    "cost": "CHF 129",
+    "url": "https://luma.com/oq49sd2c",
+    "source": "luma.com",
+    "blurb": "Hands-on evening workshop building an AI agent that assembles a daily news brief from topics and sources you choose, then applying the same pattern to a recurring task from your own work — and looking at where agents still need checking. No coding needed.",
+    "firstSeen": "2026-12-21"
+  },
+  {
+    "id": "ai-werkstatt-first-web-application-thalwil-2027-03",
+    "title": "Develop your first web application with AI",
+    "date": "2027-03-17",
+    "endDate": "2027-03-17",
+    "time": "18:00–21:00",
+    "city": "Thalwil (Zurich)",
+    "venue": "Thalwil (address shared after registration)",
+    "format": "Workshop",
+    "topics": [
+      "Vibe coding",
+      "Applied AI",
+      "No-code"
+    ],
+    "organiser": "AI Werkstatt",
+    "cost": "CHF 129",
+    "url": "https://luma.com/okjgw4ff",
+    "source": "luma.com",
+    "blurb": "Hands-on evening workshop on turning an idea into a working web application without writing code: what vibe coding is, how to brief an AI tool in your own words, and building, testing and improving a first version with help on hand.",
+    "firstSeen": "2026-12-21"
   }
 ]
