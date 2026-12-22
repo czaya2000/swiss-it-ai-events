@@ -1,47 +1,5 @@
 [
   {
-    "id": "agile-breakfast-luzern-shift-values-ai-native-safe-2026",
-    "title": "Von Shift Left nach Shift Values: Qualität unter AI-Native SAFe",
-    "date": "2026-12-18",
-    "endDate": "2026-12-18",
-    "time": "08:15–10:15",
-    "city": "Lucerne",
-    "venue": "ICT Campus Zentralschweiz, Rösslimatt 52",
-    "format": "Meetup",
-    "topics": [
-      "AI-assisted development",
-      "Testing and quality",
-      "Applied AI"
-    ],
-    "organiser": "Agile Breakfast Luzern (swissICT)",
-    "cost": "Not listed",
-    "url": "https://www.meetup.com/agile-breakfast-luzern/events/317480657",
-    "source": "meetup.com",
-    "blurb": "A German-language breakfast session with SAFe trainer Thomas Verasani on quality assurance once AI writes code faster than teams can test it: what the ISTQB says about testing AI and AI-generated software, whether builders and testers should use different models, and why coverage numbers do not show value.",
-    "firstSeen": "2026-11-20"
-  },
-  {
-    "id": "erh-demo-day-duebendorf-2026",
-    "title": "ERH Demo Day — European Robotics House",
-    "date": "2026-12-18",
-    "endDate": "2026-12-18",
-    "time": "12:30–22:30",
-    "city": "Dübendorf",
-    "venue": "Innovationspark Zürich (IPZ), Wangenstrasse 68",
-    "format": "Conference",
-    "topics": [
-      "Robotics",
-      "Physical AI",
-      "Startups"
-    ],
-    "organiser": "EuroTech Federation with ESRA",
-    "cost": "Free for students / EUR 49 builders and founders / EUR 99 standard",
-    "url": "https://luma.com/84smupwa",
-    "source": "luma.com",
-    "blurb": "Closing showcase of the three-month European Robotics House residency in Zurich: live robot demos from the resident startup teams, an expo, a Robotics Sports League showcase and an afterparty.",
-    "firstSeen": "2026-12-03"
-  },
-  {
     "id": "fer-geneve-masterclass-ia-2027-session-1",
     "title": "AI Masterclass 2027 — Session 1",
     "date": "2027-01-12",
@@ -3530,26 +3488,6 @@
     "firstSeen": "2026-12-16"
   },
   {
-    "id": "data-tgif-managed-instance-link-azure-sql-mi-2026",
-    "title": "Managed Instance Link and some PowerShell – migrate SQL Server to Azure SQL MI",
-    "date": "2026-12-18",
-    "endDate": "2026-12-18",
-    "time": "17:00",
-    "city": "Online (CH)",
-    "format": "Webinar",
-    "topics": [
-      "Azure data platform",
-      "SQL Server",
-      "Data migration"
-    ],
-    "organiser": "Data TGIF",
-    "cost": "Free",
-    "url": "https://www.meetup.com/data-tgif/events/317853005/",
-    "source": "Meetup",
-    "blurb": "Monthly Friday webinar from the Zurich-based Microsoft Data Platform group: a demo-driven look at what a Managed Instance Link is, how to set one up and how to automate it for large migrations to Azure SQL Managed Instance.",
-    "firstSeen": "2026-12-18"
-  },
-  {
     "id": "dream-machines-robot-learning-paper-club-agentic-robotics-2027",
     "title": "Robot Learning Paper Club — The Agentic Robotics Edition",
     "date": "2027-01-07",
@@ -4302,5 +4240,211 @@
     "source": "luma.com",
     "blurb": "Hands-on evening workshop on turning an idea into a working web application without writing code: what vibe coding is, how to brief an AI tool in your own words, and building, testing and improving a first version with help on hand.",
     "firstSeen": "2026-12-21"
+  },
+  {
+    "id": "trustworthy-ai-circle-swiss-ai-dialogue-zurich-2027",
+    "title": "From survey to conversation: the Swiss AI Dialogue in the room",
+    "date": "2027-01-12",
+    "endDate": "2027-01-12",
+    "time": "18:00–20:30",
+    "city": "Zurich",
+    "venue": "Lagerstrasse 45, room ZL E0.05",
+    "format": "Meetup",
+    "topics": [
+      "AI governance",
+      "Sovereign AI",
+      "AI policy"
+    ],
+    "organiser": "Trustworthy AI Circle (Responsible AI Innovation Group, ZHAW), with Public AI Switzerland",
+    "cost": "Free (registration required)",
+    "url": "https://luma.com/3rh6a6ug",
+    "source": "luma.com",
+    "blurb": "Evening session where participants take the Swiss National AI Dialogue survey themselves with the Public AI Switzerland team, then discuss what human control over AI agents means, what sovereign AI looks like in practice and how public preferences can be turned into model behaviour.",
+    "firstSeen": "2026-12-22"
+  },
+  {
+    "id": "meet-and-learn-context-engineering-databricks-eraneos-zurich-2027",
+    "title": "Meet & Learn: Context Engineering with Databricks & Eraneos",
+    "date": "2027-01-13",
+    "endDate": "2027-01-13",
+    "time": "17:00–19:00",
+    "city": "Zurich",
+    "venue": "Headsquarter – The Historic, Uraniastrasse 31",
+    "format": "Meetup",
+    "topics": [
+      "Databricks",
+      "Context engineering",
+      "AI agents"
+    ],
+    "organiser": "Databricks and Eraneos",
+    "cost": "Free (registration subject to approval)",
+    "url": "https://luma.com/94th9t4p",
+    "source": "luma.com",
+    "blurb": "Interactive session on giving AI agents the business knowledge, enterprise data and technical context they need to work well, with a Q&A with Databricks specialists and preparation support for the Databricks Certified Context Engineer Associate exam.",
+    "firstSeen": "2026-12-22"
+  },
+  {
+    "id": "barcamp-zurich-1-2027",
+    "title": "Barcamp Zürich #1",
+    "date": "2027-01-14",
+    "endDate": "2027-01-14",
+    "time": "18:00–22:00",
+    "city": "Zurich",
+    "venue": "Livingdocs AG, Tellstrasse 31",
+    "format": "Meetup",
+    "topics": [
+      "Applied AI",
+      "Software engineering",
+      "Unconference"
+    ],
+    "organiser": "Barcamp Zürich",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/barcamp-zurich/events/317907643/",
+    "source": "meetup.com",
+    "blurb": "First gathering of a new Zürich unconference on AI, software development and new technology: bring a topic you are curious about or a project to share, and help shape how future Barcamp Zürich evenings run.",
+    "firstSeen": "2026-12-22"
+  },
+  {
+    "id": "digital-ai-community-ai-breakfast-58-lucerne-2027",
+    "title": "AI Breakfast #58 — KI-Agenten in der Fertigung",
+    "date": "2027-02-26",
+    "endDate": "2027-02-26",
+    "time": "07:30–09:00",
+    "city": "Lucerne",
+    "venue": "University of Lucerne, Frohburgstrasse 3",
+    "format": "Meetup",
+    "topics": [
+      "Applied AI",
+      "AI agents",
+      "Manufacturing"
+    ],
+    "organiser": "Digital & AI Community",
+    "cost": "Free (registration required)",
+    "url": "https://luma.com/him8ttv9",
+    "source": "ai-community.ch",
+    "blurb": "German-language breakfast session in which Chris Ryan, founder and CEO of iosys, uses SME examples to show what AI agents can already do in manufacturing, where their limits are and which tasks can be delegated, closing with advice on getting started.",
+    "firstSeen": "2026-12-22"
+  },
+  {
+    "id": "digital-ai-community-ai-breakfast-59-lucerne-2027",
+    "title": "AI Breakfast #59 — KI, Urheberrecht und Markenrecht",
+    "date": "2027-03-19",
+    "endDate": "2027-03-19",
+    "time": "07:30–09:00",
+    "city": "Lucerne",
+    "venue": "University of Lucerne, Frohburgstrasse 3",
+    "format": "Meetup",
+    "topics": [
+      "Applied AI",
+      "AI governance",
+      "Copyright"
+    ],
+    "organiser": "Digital & AI Community",
+    "cost": "Free (registration required)",
+    "url": "https://luma.com/7djx5hlo",
+    "source": "ai-community.ch",
+    "blurb": "German-language breakfast session where Joëlle Rossé of About Digital recounts how AI in a creative campaign nearly caused a copyright breach, and patent attorney Ellen Zander explains what to watch for in copyright and trademark law when using AI-generated images.",
+    "firstSeen": "2026-12-22"
+  },
+  {
+    "id": "open-farming-hackdays-2027-graenichen",
+    "title": "Open Farming Hackdays 2027",
+    "date": "2027-03-05",
+    "endDate": "2027-03-06",
+    "city": "Gränichen (Aargau)",
+    "venue": "Landwirtschaftliches Zentrum Liebegg, Liebegg 1",
+    "format": "Workshop",
+    "topics": [
+      "Hackathon",
+      "Open data",
+      "Agriculture data"
+    ],
+    "organiser": "Landwirtschaftliches Zentrum Liebegg and Hightech Zentrum Aargau",
+    "cost": "Free (meals and accommodation included)",
+    "url": "https://www.farming-hackdays.ch/",
+    "source": "farming-hackdays.ch",
+    "blurb": "Two-day German-language hackathon for agriculture and food in which interdisciplinary teams of farmers, developers, designers and researchers work on real data challenges, with datasets, tools and mentoring provided; no project idea of your own is needed.",
+    "firstSeen": "2026-12-22"
+  },
+  {
+    "id": "swiss-testing-day-2027-zurich",
+    "title": "Swiss Testing Day 2027 — Proof, not Promises",
+    "date": "2027-04-08",
+    "endDate": "2027-04-08",
+    "city": "Zurich",
+    "venue": "StageOne Event & Convention Hall, Elias-Canetti-Strasse 146",
+    "format": "Conference",
+    "topics": [
+      "Software testing",
+      "Test automation",
+      "AI in QA"
+    ],
+    "organiser": "Swiss Testing Day conference board",
+    "cost": "Not listed",
+    "url": "https://www.swisstestingday.ch/",
+    "source": "sessionize.com",
+    "blurb": "Twentieth-anniversary edition of Switzerland's one-day conference for testers, test managers and automation engineers, with talks on testing AI systems, testing with AI, test strategy and measurable impact.",
+    "firstSeen": "2026-12-22"
+  },
+  {
+    "id": "heds-geneve-midi-recherche-cancer-sein-ia-2027",
+    "title": "Midi recherche & innovation santé — Détection du cancer du sein avec IRM ultra-rapide et IA",
+    "date": "2027-04-13",
+    "endDate": "2027-04-13",
+    "time": "12:10–13:15",
+    "city": "Geneva",
+    "venue": "HEdS-Genève, site de Champel, Avenue de Champel 47, salle 04",
+    "format": "Meetup",
+    "topics": [
+      "Applied AI",
+      "Medical imaging",
+      "Research"
+    ],
+    "organiser": "Haute école de santé Genève (HES-SO)",
+    "cost": "Free (open to all; bring your own lunch)",
+    "url": "https://www.hesge.ch/evenements/midi-recherche-innovation-sante-detection-du-cancer-du-sein-irm-ultra-rapide-ia",
+    "source": "gva-ai.ch",
+    "blurb": "Public French-language lunchtime talk by Belinda Lokaj on detecting breast cancer with ultra-fast MRI combined with artificial intelligence; bring your own lunch.",
+    "firstSeen": "2026-12-22"
+  },
+  {
+    "id": "sport-meets-diplomacy-ai-cybersecurity-geneva-2027",
+    "title": "Sport Meets Diplomacy: AI, Cybersecurity & the Future of Global Sport",
+    "date": "2027-04-20",
+    "endDate": "2027-04-20",
+    "city": "Geneva",
+    "format": "Conference",
+    "topics": [
+      "AI governance",
+      "Cybersecurity",
+      "Data protection"
+    ],
+    "organiser": "SwissDO and LTT Sports, with the Geneva School of Diplomacy",
+    "cost": "Not listed (register your interest)",
+    "url": "https://sportsdiplomacy.ch/",
+    "source": "sportsdiplomacy.ch",
+    "blurb": "Public Geneva discussion on responsible AI, cybersecurity, athlete data protection and the future of international sport governance, part of the Road to Geneva AI Summit 2027 programme.",
+    "firstSeen": "2026-12-22"
+  },
+  {
+    "id": "ai-in-marketing-konferenz-2027-zurich",
+    "title": "AI in Marketing Konferenz 2027",
+    "date": "2027-04-21",
+    "endDate": "2027-04-21",
+    "time": "09:00–18:00",
+    "city": "Zurich-Flughafen",
+    "venue": "The Circle Convention Centre, Zurich Airport",
+    "format": "Conference",
+    "topics": [
+      "Applied AI",
+      "Marketing",
+      "AI agents"
+    ],
+    "organiser": "AI in Marketing, by House of Influence",
+    "cost": "CHF 545 (Regular Bird until 24 March 2027)",
+    "url": "https://www.ai-in-marketing.ch/",
+    "source": "ai-in-marketing.ch",
+    "blurb": "One-day conference on using AI in marketing, with 14 keynotes and 12 masterclasses across four stages covering AI agents, visibility in large language models, generative AI for video, image and text, and data-protection and legal compliance.",
+    "firstSeen": "2026-12-22"
   }
 ]

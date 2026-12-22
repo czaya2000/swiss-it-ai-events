@@ -9024,5 +9024,67 @@
     "source": "meetup.com",
     "blurb": "Year-closing edition of the Google Developer Group cloud meetup: two talks on Google Cloud and Google DeepMind technology from practitioners, followed by an apéro with the community.",
     "firstSeen": "2026-12-03"
+  },
+  {
+    "id": "agile-breakfast-luzern-shift-values-ai-native-safe-2026",
+    "title": "Von Shift Left nach Shift Values: Qualität unter AI-Native SAFe",
+    "date": "2026-12-18",
+    "endDate": "2026-12-18",
+    "time": "08:15–10:15",
+    "city": "Lucerne",
+    "venue": "ICT Campus Zentralschweiz, Rösslimatt 52",
+    "format": "Meetup",
+    "topics": [
+      "AI-assisted development",
+      "Testing and quality",
+      "Applied AI"
+    ],
+    "organiser": "Agile Breakfast Luzern (swissICT)",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/agile-breakfast-luzern/events/317480657",
+    "source": "meetup.com",
+    "blurb": "A German-language breakfast session with SAFe trainer Thomas Verasani on quality assurance once AI writes code faster than teams can test it: what the ISTQB says about testing AI and AI-generated software, whether builders and testers should use different models, and why coverage numbers do not show value.",
+    "firstSeen": "2026-11-20"
+  },
+  {
+    "id": "data-tgif-managed-instance-link-azure-sql-mi-2026",
+    "title": "Managed Instance Link and some PowerShell – migrate SQL Server to Azure SQL MI",
+    "date": "2026-12-18",
+    "endDate": "2026-12-18",
+    "time": "17:00",
+    "city": "Online (CH)",
+    "format": "Webinar",
+    "topics": [
+      "Azure data platform",
+      "SQL Server",
+      "Data migration"
+    ],
+    "organiser": "Data TGIF",
+    "cost": "Free",
+    "url": "https://www.meetup.com/data-tgif/events/317853005/",
+    "source": "Meetup",
+    "blurb": "Monthly Friday webinar from the Zurich-based Microsoft Data Platform group: a demo-driven look at what a Managed Instance Link is, how to set one up and how to automate it for large migrations to Azure SQL Managed Instance.",
+    "firstSeen": "2026-12-18"
+  },
+  {
+    "id": "erh-demo-day-duebendorf-2026",
+    "title": "ERH Demo Day — European Robotics House",
+    "date": "2026-12-18",
+    "endDate": "2026-12-18",
+    "time": "12:30–22:30",
+    "city": "Dübendorf",
+    "venue": "Innovationspark Zürich (IPZ), Wangenstrasse 68",
+    "format": "Conference",
+    "topics": [
+      "Robotics",
+      "Physical AI",
+      "Startups"
+    ],
+    "organiser": "EuroTech Federation with ESRA",
+    "cost": "Free for students / EUR 49 builders and founders / EUR 99 standard",
+    "url": "https://luma.com/84smupwa",
+    "source": "luma.com",
+    "blurb": "Closing showcase of the three-month European Robotics House residency in Zurich: live robot demos from the resident startup teams, an expo, a Robotics Sports League showcase and an afterparty.",
+    "firstSeen": "2026-12-03"
   }
 ]
