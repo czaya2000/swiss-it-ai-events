@@ -4446,5 +4446,112 @@
     "source": "ai-in-marketing.ch",
     "blurb": "One-day conference on using AI in marketing, with 14 keynotes and 12 masterclasses across four stages covering AI agents, visibility in large language models, generative AI for video, image and text, and data-protection and legal compliance.",
     "firstSeen": "2026-12-22"
+  },
+  {
+    "id": "svit-zurich-ki-unternehmen-cybersecurity-2027",
+    "title": "Seminar: Künstliche Intelligenz im Unternehmen und Cybersecurity ist Führungsangelegenheit",
+    "date": "2027-01-26",
+    "endDate": "2027-01-26",
+    "time": "11:00–13:30",
+    "city": "Zurich",
+    "venue": "BDO AG, Schiffbaustrasse 2",
+    "format": "Workshop",
+    "topics": [
+      "AI governance",
+      "Cybersecurity",
+      "Data leadership"
+    ],
+    "organiser": "SVIT Zürich",
+    "cost": "Free for SVIT Zürich members / CHF 150 plus VAT for others",
+    "url": "https://www.svit.ch/de/svit-zuerich/event/seminar-kuenstliche-intelligenz-ki-im-unternehmen-und-cybersecurity-ist",
+    "source": "svit.ch",
+    "blurb": "Lunchtime seminar with Nicolas Germiquet of BDO in two parts: setting up AI governance in a company, with a checklist of what to review, and cybersecurity as a leadership responsibility, covering personal liability, cyber maturity assessments and ten questions every executive should ask.",
+    "firstSeen": "2026-12-23"
+  },
+  {
+    "id": "aws-swiss-user-group-geneva-reinvent-recap-romandie-part-2-2027",
+    "title": "Romandie Part II — AWS re:Invent re:Cap 2026",
+    "date": "2027-01-28",
+    "endDate": "2027-01-28",
+    "time": "17:30–20:30",
+    "city": "Petit-Lancy (Geneva)",
+    "venue": "Qim info Genève, Route de Chancy 59, Bâtiment B, 3rd floor",
+    "format": "Meetup",
+    "topics": [
+      "Cloud",
+      "AWS",
+      "Applied AI",
+      "Data platforms"
+    ],
+    "organiser": "AWS Swiss User Group – Geneva",
+    "cost": "Free",
+    "url": "https://www.meetup.com/aws-swiss-user-group-geneva/events/317920665/",
+    "source": "meetup.com",
+    "blurb": "Second Romandie recap of AWS re:Invent, going deeper than the December Lausanne session into the announcements that matter most for building data and AI workloads on AWS.",
+    "firstSeen": "2026-12-23"
+  },
+  {
+    "id": "orange-business-agentic-ai-cut-through-the-noise-geneva-2027",
+    "title": "Agentic AI: Cut through the Noise — Geneva",
+    "date": "2027-02-12",
+    "endDate": "2027-02-12",
+    "city": "Geneva",
+    "venue": "Impact Hub Geneva, Rue Fendt 1",
+    "format": "Meetup",
+    "topics": [
+      "Agentic AI",
+      "AI governance",
+      "Enterprise AI",
+      "Data platforms"
+    ],
+    "organiser": "Orange Business",
+    "cost": "Free (registration reviewed by the organiser)",
+    "url": "https://www.orange-business.com/ch-fr/actualites-evenements/evenements/agentic-ai-event-geneva",
+    "source": "orange-business.com",
+    "blurb": "Session on five field lessons from real agentic AI roll-outs — when to pick agents over workflows, how to get out of proof-of-concept purgatory and why governance cannot wait — with Orange Business data and AI leads and a Swiss insurer explaining how it builds and runs its own AI agents.",
+    "firstSeen": "2026-12-23"
+  },
+  {
+    "id": "orange-business-agentic-ai-cut-through-the-noise-zurich-2027",
+    "title": "Agentic AI: Cut through the Noise — Zurich",
+    "date": "2027-03-25",
+    "endDate": "2027-03-25",
+    "city": "Zurich",
+    "venue": "The Artistic (ground floor), Stockerstrasse 33",
+    "format": "Meetup",
+    "topics": [
+      "Agentic AI",
+      "AI governance",
+      "Microsoft Fabric",
+      "Enterprise AI"
+    ],
+    "organiser": "Orange Business, with Microsoft and Snowflake",
+    "cost": "Free (registration reviewed by the organiser)",
+    "url": "https://www.orange-business.com/ch-de/einblicke/veranstaltungen/agentic-ai-event-zurich",
+    "source": "orange-business.com",
+    "blurb": "Zurich edition of the five field lessons on scaling agentic AI and staying in control, with speakers from Orange Business, Microsoft (Azure AI Foundry and Copilot Studio) and Snowflake, including how to modernise architecture and where Microsoft Fabric fits.",
+    "firstSeen": "2026-12-23"
+  },
+  {
+    "id": "fer-geneve-ia-performance-commerciale-session-1-2027",
+    "title": "L'IA au service de la performance commerciale — Session 1",
+    "date": "2027-04-22",
+    "endDate": "2027-04-22",
+    "time": "09:00–12:30",
+    "city": "Plan-les-Ouates (Geneva)",
+    "venue": "Centre de formation FER Genève – SPARK, Chemin du Champ-des-Filles 4B",
+    "format": "Workshop",
+    "topics": [
+      "Applied AI",
+      "AI assistants",
+      "Prompting",
+      "Sales"
+    ],
+    "organiser": "FER Genève",
+    "cost": "CHF 300 members / CHF 420 non-members",
+    "url": "https://www.formations.fer-ge.ch/l-ia-au-service-de-la-performance-commerciale-session-1-2027",
+    "source": "formations.fer-ge.ch",
+    "blurb": "Half-day French-language workshop on building your own AI sales copilot: qualifying prospects, preparing meetings, drafting proposals and follow-up emails, and configuring a reusable assistant around your own sales process.",
+    "firstSeen": "2026-12-23"
   }
 ]
