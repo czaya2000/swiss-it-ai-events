@@ -1,5 +1,25 @@
 [
   {
+    "id": "dream-machines-robot-learning-paper-club-agentic-robotics-2027",
+    "title": "Robot Learning Paper Club — The Agentic Robotics Edition",
+    "date": "2027-01-07",
+    "endDate": "2027-01-07",
+    "time": "19:00–21:30",
+    "city": "Zurich",
+    "format": "Meetup",
+    "topics": [
+      "Robotics",
+      "AI agents",
+      "AI research"
+    ],
+    "organiser": "Dream Machines",
+    "cost": "Free (registration subject to approval)",
+    "url": "https://luma.com/dream-im50",
+    "source": "luma.com",
+    "blurb": "Zurich robot-learning paper club on agentic robotics, with short talks from local researchers and five-minute slots for attendees to present recent papers on LLM and VLM agents that plan and call robot skills.",
+    "firstSeen": "2026-12-18"
+  },
+  {
     "id": "fer-geneve-masterclass-ia-2027-session-1",
     "title": "AI Masterclass 2027 — Session 1",
     "date": "2027-01-12",
@@ -62,6 +82,69 @@
     "firstSeen": "2026-11-24"
   },
   {
+    "id": "socraft-architecture-entreprise-ia-webinar-2027-01",
+    "title": "L'architecture d'entreprise : le socle pour moderniser le SI et déployer l'IA",
+    "date": "2027-01-12",
+    "endDate": "2027-01-12",
+    "time": "17:00–18:00",
+    "city": "Online (CH)",
+    "venue": "Online (link sent to registered attendees)",
+    "format": "Webinar",
+    "topics": [
+      "Enterprise architecture",
+      "AI strategy",
+      "Data platform"
+    ],
+    "organiser": "Les Renversés by socraft (Lausanne)",
+    "cost": "Free (registration required)",
+    "url": "https://www.meetup.com/les-renverses-by-socraft/events/317469653/",
+    "source": "meetup.com",
+    "blurb": "French-language webinar from the Lausanne consultancy socraft on using enterprise architecture as the foundation for modernising an information system and actually deploying AI on top of it, with Farhdine Boutzakhti and Tito Espinoza (socraft) and Sylvain Melchior (Boldo).",
+    "firstSeen": "2026-12-21"
+  },
+  {
+    "id": "trustworthy-ai-circle-swiss-ai-dialogue-zurich-2027",
+    "title": "From survey to conversation: the Swiss AI Dialogue in the room",
+    "date": "2027-01-12",
+    "endDate": "2027-01-12",
+    "time": "18:00–20:30",
+    "city": "Zurich",
+    "venue": "Lagerstrasse 45, room ZL E0.05",
+    "format": "Meetup",
+    "topics": [
+      "AI governance",
+      "Sovereign AI",
+      "AI policy"
+    ],
+    "organiser": "Trustworthy AI Circle (Responsible AI Innovation Group, ZHAW), with Public AI Switzerland",
+    "cost": "Free (registration required)",
+    "url": "https://luma.com/3rh6a6ug",
+    "source": "luma.com",
+    "blurb": "Evening session where participants take the Swiss National AI Dialogue survey themselves with the Public AI Switzerland team, then discuss what human control over AI agents means, what sovereign AI looks like in practice and how public preferences can be turned into model behaviour.",
+    "firstSeen": "2026-12-22"
+  },
+  {
+    "id": "ibt-uri-brown-bag-wer-kontrolliert-deine-ki-altdorf-2027",
+    "title": "Brown Bag: Wer kontrolliert eigentlich deine KI?",
+    "date": "2027-01-12",
+    "endDate": "2027-01-12",
+    "time": "12:00–13:00",
+    "city": "Altdorf (Lucerne)",
+    "venue": "Innovations-Biotop Uri, 3. OG, Bahnhofplatz 1",
+    "format": "Meetup",
+    "topics": [
+      "AI governance",
+      "Data protection",
+      "SMEs"
+    ],
+    "organiser": "Innovations-Biotop Uri",
+    "cost": "Free",
+    "url": "https://ibt-uri.ch/2026/12/22/brown-bag-am-12-01-2027/",
+    "source": "ai-community.ch",
+    "blurb": "Lunchtime session with Guido Lüttgens (EVEDY) on keeping company AI use under control — spotting data that should not leave the business, and stopping an AI action that breaks the rules before it runs.",
+    "firstSeen": "2026-12-24"
+  },
+  {
     "id": "fer-geneve-comprendre-utiliser-ia-generatives-session-1-2027",
     "title": "Comprendre et utiliser les intelligences artificielles génératives — Session 1",
     "date": "2027-01-13",
@@ -102,6 +185,48 @@
     "source": "satw.ch",
     "blurb": "Afternoon conference on autonomous AI agents moving from demo to production across biotechnology, healthcare, agriculture, food and environmental science, with company keynotes, ICLS research spotlights, a podium discussion and a networking apéro; registration closes 21 December 2026.",
     "firstSeen": "2026-11-24"
+  },
+  {
+    "id": "ai-werkstatt-ai-design-system-zurich-2027-01",
+    "title": "Develop your AI Design System for faster content creation",
+    "date": "2027-01-13",
+    "endDate": "2027-01-13",
+    "time": "18:00–21:00",
+    "city": "Zurich",
+    "venue": "Zurich (address shared after registration)",
+    "format": "Workshop",
+    "topics": [
+      "Applied AI",
+      "Generative AI",
+      "Content workflows"
+    ],
+    "organiser": "AI Werkstatt",
+    "cost": "CHF 129",
+    "url": "https://luma.com/q1fu1wm8",
+    "source": "luma.com",
+    "blurb": "Hands-on evening workshop on building a reusable brand library — colours, fonts, visual style, tone of voice and messaging — that an AI tool can work from, and turning it into repeatable AI skills for newsletters, social posts and presentations. No coding or design background needed.",
+    "firstSeen": "2026-12-21"
+  },
+  {
+    "id": "meet-and-learn-context-engineering-databricks-eraneos-zurich-2027",
+    "title": "Meet & Learn: Context Engineering with Databricks & Eraneos",
+    "date": "2027-01-13",
+    "endDate": "2027-01-13",
+    "time": "17:00–19:00",
+    "city": "Zurich",
+    "venue": "Headsquarter – The Historic, Uraniastrasse 31",
+    "format": "Meetup",
+    "topics": [
+      "Databricks",
+      "Context engineering",
+      "AI agents"
+    ],
+    "organiser": "Databricks and Eraneos",
+    "cost": "Free (registration subject to approval)",
+    "url": "https://luma.com/94th9t4p",
+    "source": "luma.com",
+    "blurb": "Interactive session on giving AI agents the business knowledge, enterprise data and technical context they need to work well, with a Q&A with Databricks specialists and preparation support for the Databricks Certified Context Engineer Associate exam.",
+    "firstSeen": "2026-12-22"
   },
   {
     "id": "ccif-mieux-decider-anticiper-ia-fribourg-2027",
@@ -146,6 +271,111 @@
     "source": "ge.ch",
     "blurb": "Morning conference for Geneva businesses on making data the foundation of AI projects, with talks on data sovereignty and AI readiness, company case studies, and practical sessions on querying internal documents and governing an AI agent.",
     "firstSeen": "2026-11-29"
+  },
+  {
+    "id": "glue-ag-gplug-ki-app-workshop-bern-2027",
+    "title": "Workshop: Eine eigene gPlug App für die Vergütung 2027 bauen",
+    "date": "2027-01-14",
+    "endDate": "2027-01-14",
+    "time": "17:00–20:00",
+    "city": "Bern",
+    "venue": "Glue AG, Schwarztorstrasse 31",
+    "format": "Workshop",
+    "topics": [
+      "AI coding agents",
+      "Applied AI",
+      "Energy data"
+    ],
+    "organiser": "Glue AG",
+    "cost": "CHF 90",
+    "url": "https://eventfrog.ch/de/p/wissenschaft-technik/digitalisierung-ki/workshop-eine-eigene-gplug-app-fuer-die-verguetung-2027-bauen-bern-7530681238195075016.html",
+    "source": "eventfrog.ch",
+    "blurb": "Three-hour hands-on evening in Bern where participants use an AI coding agent to build a small app that pulls Swiss spot-market prices and smart-meter feed-in data and charts them.",
+    "firstSeen": "2026-12-16"
+  },
+  {
+    "id": "zurich-applied-ai-club-january-meetup-2027",
+    "title": "Zürich Applied AI Club — January Meetup",
+    "date": "2027-01-14",
+    "endDate": "2027-01-14",
+    "time": "17:30–20:00",
+    "city": "Zurich",
+    "format": "Meetup",
+    "topics": [
+      "Applied AI",
+      "Machine learning",
+      "AI community"
+    ],
+    "organiser": "Zürich Applied AI Club",
+    "cost": "Free (registration required)",
+    "url": "https://www.meetup.com/zurich-ai-meetup/events/317858374/",
+    "source": "Meetup",
+    "blurb": "First meetup of the year for the Zürich Applied AI Club, opening with Philippe Bich of Huawei on fitting large models onto modest hardware; the rest of the agenda and the venue are still to be announced.",
+    "firstSeen": "2026-12-18"
+  },
+  {
+    "id": "ml-ai-meetup-bern-ipt-january-2027",
+    "title": "ML & AI Meetup Bern at ipt",
+    "date": "2027-01-14",
+    "endDate": "2027-01-14",
+    "time": "17:45–19:45",
+    "city": "Bern",
+    "venue": "ipt – Innovation Process Technology AG, Marktgasse 28",
+    "format": "Meetup",
+    "topics": [
+      "Data platforms",
+      "Data lineage",
+      "AI agents",
+      "Applied AI"
+    ],
+    "organiser": "Machine Learning & Artificial Intelligence Meetup Bern",
+    "cost": "Free (registration required)",
+    "url": "https://www.meetup.com/machine-learning-artificial-intelligence-meetup-bern/events/317828283/",
+    "source": "Meetup",
+    "blurb": "Two German-language talks followed by an apéro: SWICA and ipt on why trust in AI starts with versioned data interfaces and lineage, and ipt on how it decides whether a coding agent is really finished.",
+    "firstSeen": "2026-12-18"
+  },
+  {
+    "id": "producttank-geneva-ai-native-product-work-2027",
+    "title": "AI-native product work, with Curtis Barker",
+    "date": "2027-01-14",
+    "endDate": "2027-01-14",
+    "time": "18:30–20:00",
+    "city": "Carouge (Geneva)",
+    "venue": "Labster.io, Place de l’Octroi 5",
+    "format": "Meetup",
+    "topics": [
+      "Applied AI",
+      "Product management",
+      "AI adoption"
+    ],
+    "organiser": "ProductTank Geneva (Mind the Product)",
+    "cost": "Free (registration required)",
+    "url": "https://www.meetup.com/producttank-geneva/events/317834092/",
+    "source": "Meetup",
+    "blurb": "Product leader Curtis Barker walks through a case study of building with AI: what got faster, the quality and review problems that followed, and how the team changed the way it works. No AI background needed.",
+    "firstSeen": "2026-12-18"
+  },
+  {
+    "id": "barcamp-zurich-1-2027",
+    "title": "Barcamp Zürich #1",
+    "date": "2027-01-14",
+    "endDate": "2027-01-14",
+    "time": "18:00–22:00",
+    "city": "Zurich",
+    "venue": "Livingdocs AG, Tellstrasse 31",
+    "format": "Meetup",
+    "topics": [
+      "Applied AI",
+      "Software engineering",
+      "Unconference"
+    ],
+    "organiser": "Barcamp Zürich",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/barcamp-zurich/events/317907643/",
+    "source": "meetup.com",
+    "blurb": "First gathering of a new Zürich unconference on AI, software development and new technology: bring a topic you are curious about or a project to share, and help shape how future Barcamp Zürich evenings run.",
+    "firstSeen": "2026-12-22"
   },
   {
     "id": "agile-breakfast-luzern-agentische-organisation-2027",
@@ -230,6 +460,26 @@
     "firstSeen": "2026-12-03"
   },
   {
+    "id": "dream-machines-robotics-garage-night-2-2027",
+    "title": "Robotics Garage Night Vol. 2",
+    "date": "2027-01-15",
+    "endDate": "2027-01-15",
+    "time": "19:00–21:30",
+    "city": "Zurich",
+    "format": "Meetup",
+    "topics": [
+      "Robotics",
+      "Physical AI",
+      "AI community"
+    ],
+    "organiser": "Dream Machines",
+    "cost": "Free (registration subject to approval)",
+    "url": "https://luma.com/dream-qwcl",
+    "source": "luma.com",
+    "blurb": "Informal Zurich show-and-tell for robotics projects — finished, half-finished or broken — with short demos, honest post-mortems on what did not work, and pasta and beer afterwards.",
+    "firstSeen": "2026-12-18"
+  },
+  {
     "id": "ai-house-davos-2027",
     "title": "AI House Davos 2027",
     "date": "2027-01-18",
@@ -311,6 +561,27 @@
     "source": "avenirsocial.ch",
     "blurb": "Full-day SocialGPT workshop for social-work professionals: open questions from the preparatory online course, a role-play through the stakeholders of an AI project, shared experience from practice, and the groundwork for professional standards on using AI in social work. Held in German.",
     "firstSeen": "2026-12-19"
+  },
+  {
+    "id": "innkick-human-first-agent-next-geneva-2027",
+    "title": "Human First. Agent Next.",
+    "date": "2027-01-18",
+    "endDate": "2027-01-18",
+    "time": "18:30–20:00",
+    "city": "Petit-Lancy (Geneva)",
+    "venue": "Swiss School of Business and Management Geneva, 12 Avenue des Morgines",
+    "format": "Workshop",
+    "topics": [
+      "AI agents",
+      "Future of work",
+      "Applied AI"
+    ],
+    "organiser": "InnKick",
+    "cost": "CHF 257.24",
+    "url": "https://www.eventbrite.com/e/human-first-agent-next-tickets-2007378420894",
+    "source": "eventbrite.com",
+    "blurb": "Hands-on evening workshop on working alongside AI agents: where they realistically fit into daily work, how to move from experimenting to applying, and how to keep judgement and decision-making with people.",
+    "firstSeen": "2026-12-24"
   },
   {
     "id": "ai-stammtisch-basel-january-2027",
@@ -651,6 +922,90 @@
     "firstSeen": "2026-12-19"
   },
   {
+    "id": "davos-women-in-ai-finance-2027",
+    "title": "Davos Women in AI & Finance 2027",
+    "date": "2027-01-19",
+    "endDate": "2027-01-19",
+    "time": "11:30–14:30",
+    "city": "Davos",
+    "venue": "Sessions Restaurant, Hard Rock Hotel Davos, Tobelmühlestrasse 2",
+    "format": "Networking",
+    "topics": [
+      "Applied AI",
+      "Finance",
+      "AI community"
+    ],
+    "organiser": "Fea Money",
+    "cost": "CHF 180",
+    "url": "https://www.eventbrite.com/e/davos-women-in-ai-finance-2027-fine-dining-meaningful-conversations-tickets-2004764579825",
+    "source": "eventbrite.com",
+    "blurb": "A curated networking lunch during World Economic Forum week bringing together 30 women founders, investors and executives working in AI and finance.",
+    "firstSeen": "2026-12-18"
+  },
+  {
+    "id": "rust-zurisee-rust-and-robotics-2027",
+    "title": "Rust and Robotics",
+    "date": "2027-01-19",
+    "endDate": "2027-01-19",
+    "time": "18:30–21:30",
+    "city": "Zurich",
+    "venue": "ETH Zürich, HG E1.2, Rämistrasse 101",
+    "format": "Meetup",
+    "topics": [
+      "Robotics",
+      "Rust",
+      "Software engineering"
+    ],
+    "organiser": "Rust Zürisee",
+    "cost": "Free (registration required)",
+    "url": "https://www.meetup.com/rust-zurich/events/317759155/",
+    "source": "Meetup",
+    "blurb": "Four talks on Rust in robotics at ETH Zürich, with engineers from Gravis Robotics, Loki Robotics and Black Forest Labs Robotics plus a session on the inverse kinematics of robotic arms.",
+    "firstSeen": "2026-12-18"
+  },
+  {
+    "id": "aws-swiss-user-group-bern-reinvent-recap-2027",
+    "title": "AWS Swiss User Meetup Bern — re:Invent 2026 Recap",
+    "date": "2027-01-19",
+    "endDate": "2027-01-19",
+    "time": "17:30–19:30",
+    "city": "Bern",
+    "venue": "Axians Amanox AG, Dammweg 9",
+    "format": "Meetup",
+    "topics": [
+      "AWS",
+      "Cloud",
+      "Applied AI"
+    ],
+    "organiser": "AWS Swiss User Group – Bern",
+    "cost": "Free (registration via Meetup)",
+    "url": "https://www.meetup.com/aws-swiss-user-group-bern/events/317908066/",
+    "source": "Meetup",
+    "blurb": "First Bern AWS meetup of the year: a walk through the announcements and highlights of AWS re:Invent 2026 and what they mean in practice, followed by discussion and networking.",
+    "firstSeen": "2026-12-24"
+  },
+  {
+    "id": "aws-swiss-user-group-zurich-reinvent-recap-2027",
+    "title": "AWS User Group Zürich — re:Invent re:Cap",
+    "date": "2027-01-19",
+    "endDate": "2027-01-19",
+    "time": "18:00–21:00",
+    "city": "Zurich",
+    "venue": "Red Hat Switzerland, Europaallee 41",
+    "format": "Meetup",
+    "topics": [
+      "AWS",
+      "Cloud",
+      "Applied AI"
+    ],
+    "organiser": "AWS Swiss User Group – Zürich",
+    "cost": "Free (registration via Meetup)",
+    "url": "https://www.meetup.com/aws-swiss-user-group-zurich/events/317944687/",
+    "source": "Meetup",
+    "blurb": "Informal recap of AWS re:Invent 2026 for anyone who could not attend: the new services and features that matter, first-hand experience with them, and what changes for day-to-day AWS work.",
+    "firstSeen": "2026-12-24"
+  },
+  {
     "id": "davos-ai-summit-imagination-in-action-2027",
     "title": "Davos AI Summit 2027 — The Science of New Worlds",
     "date": "2027-01-20",
@@ -690,6 +1045,27 @@
     "source": "agenda.ub.unibe.ch",
     "blurb": "Hands-on online workshop for people who already use generative AI and want to go further: safer ChatGPT use for writing, more advanced prompting techniques, and NotebookLM for summarising and querying your own uploaded sources.",
     "firstSeen": "2026-12-19"
+  },
+  {
+    "id": "mindstone-zurich-ai-meetup-january-2027",
+    "title": "Mindstone Zurich January AI Meetup",
+    "date": "2027-01-20",
+    "endDate": "2027-01-20",
+    "time": "18:00–21:00",
+    "city": "Zurich",
+    "venue": "Unit8, Beethovenstrasse 49 (entrance on Gartenstrasse)",
+    "format": "Meetup",
+    "topics": [
+      "Applied AI",
+      "Generative AI",
+      "AI community"
+    ],
+    "organiser": "Mindstone",
+    "cost": "Not listed (registration required)",
+    "url": "https://www.meetup.com/mindstone-zurich-ai-meetup/events/317848640/",
+    "source": "Meetup",
+    "blurb": "Monthly Zurich AI meetup with three talks — a technical demo of building a product with LLMs, a practical guide to AI for productivity, and a wider look at what AI is doing to work and society — then pizza and networking.",
+    "firstSeen": "2026-12-18"
   },
   {
     "id": "bfh-weiterbildung-data-management-open-government-data-2027",
@@ -861,6 +1237,47 @@
     "firstSeen": "2026-12-14"
   },
   {
+    "id": "ai-outlook-2027-new-year-apero-zurich",
+    "title": "AI Outlook 2027 & New Year Apéro",
+    "date": "2027-01-21",
+    "endDate": "2027-01-21",
+    "city": "Zurich",
+    "venue": "Josefstrasse 206",
+    "format": "Networking",
+    "topics": [
+      "AI strategy",
+      "Applied AI",
+      "Community"
+    ],
+    "organiser": "Kuble — House of Intelligence",
+    "cost": "Not listed (registration required)",
+    "url": "https://luma.com/v5qjmhwm",
+    "source": "luma.com",
+    "blurb": "A New Year gathering at Zurich’s House of Intelligence to look ahead at what AI is likely to bring in 2027, with room for one-to-one conversations and an apéro.",
+    "firstSeen": "2026-12-16"
+  },
+  {
+    "id": "gdg-cloud-zurich-tech-talks-41-2027",
+    "title": "GDG Cloud Zürich: Tech Talks #41",
+    "date": "2027-01-21",
+    "endDate": "2027-01-21",
+    "time": "17:25–21:00",
+    "city": "Zurich",
+    "venue": "Google Switzerland, Zürich (address shared after registration)",
+    "format": "Meetup",
+    "topics": [
+      "Google Cloud",
+      "Applied AI",
+      "Cloud platforms"
+    ],
+    "organiser": "GDG Cloud Zürich",
+    "cost": "Free (registration subject to host approval)",
+    "url": "https://luma.com/stizfq2x",
+    "source": "luma.com",
+    "blurb": "Evening of technical talks on Google Cloud and Google DeepMind technologies in Google’s largest Zurich auditorium, followed by networking, open to developers of any experience level.",
+    "firstSeen": "2026-12-20"
+  },
+  {
     "id": "davos-catalyst-ai-summit-2027",
     "title": "Davos Catalyst: AI Summit 2027",
     "date": "2027-01-22",
@@ -944,6 +1361,27 @@
     "source": "eventbrite.ch",
     "blurb": "Half-day symposium of the Zug Institute for Blockchain Research bringing academia, industry and government together on AI and society — where the technology is headed, the regulatory and security questions it raises, and how it is reshaping work and daily life; opened by Zug cantonal government member Heinz Tännler.",
     "firstSeen": "2026-11-30"
+  },
+  {
+    "id": "claude-code-kurs-zurich-2027-01",
+    "title": "Claude Code Kurs Zürich — Claude von Anthropic",
+    "date": "2027-01-22",
+    "endDate": "2027-01-22",
+    "time": "08:30–12:30",
+    "city": "Zurich",
+    "venue": "FFHS Campus Gleisarena, Zollstrasse 17",
+    "format": "Workshop",
+    "topics": [
+      "AI coding agents",
+      "Applied AI",
+      "Productivity"
+    ],
+    "organiser": "Andreas Rupf (SPEKTRUM)",
+    "cost": "CHF 450",
+    "url": "https://luma.com/36whg032",
+    "source": "luma.com",
+    "blurb": "A four-hour German-language workshop for non-programmers in management and specialist roles: where Claude Chat, Claude Code and Cowork differ, and building a small working tool by describing it.",
+    "firstSeen": "2026-12-16"
   },
   {
     "id": "genai-zurich-hackathon-2027",
@@ -1133,6 +1571,110 @@
     "firstSeen": "2026-12-13"
   },
   {
+    "id": "claude-for-marketing-zurich-2027",
+    "title": "Claude for Marketing Zurich — From Founder to Team Level",
+    "date": "2027-01-26",
+    "endDate": "2027-01-26",
+    "time": "18:00–21:00",
+    "city": "Zurich",
+    "format": "Meetup",
+    "topics": [
+      "Applied AI",
+      "Generative AI",
+      "Marketing"
+    ],
+    "organiser": "Claude Community Events (Claude Community Ambassadors, supported by Anthropic)",
+    "cost": "Free (registration subject to approval)",
+    "url": "https://luma.com/claude4marketing",
+    "source": "luma.com",
+    "blurb": "The first Claude for Marketing meetup in Zurich, with practitioner talks from Geistzeit/NativeAI on a founder’s go-to-market system, addvanto on an organisation-wide team setup, and Breitling on how a luxury brand’s commercial department uses Claude.",
+    "firstSeen": "2026-12-18"
+  },
+  {
+    "id": "itu-t-fg-tida-second-meeting-geneva-2027",
+    "title": "ITU-T Focus Group on Trust and Identity for Humans and Agentic AI — 2nd meeting",
+    "date": "2027-01-26",
+    "endDate": "2027-01-27",
+    "city": "Geneva",
+    "venue": "ITU headquarters, Place des Nations",
+    "format": "Workshop",
+    "topics": [
+      "AI governance",
+      "Agentic AI",
+      "Standards",
+      "Digital identity"
+    ],
+    "organiser": "ITU-T (International Telecommunication Union)",
+    "cost": "Not listed (registration required)",
+    "url": "https://www.itu.int/en/ITU-T/focusgroups/tida/Pages/default.aspx",
+    "source": "gva-ai.ch",
+    "blurb": "Second working meeting of the ITU standards focus group on trust and identity for humans and agentic AI, held at ITU headquarters in Geneva with on-site and remote participation; registration is required and written contributions are due by 19 January.",
+    "firstSeen": "2026-12-20"
+  },
+  {
+    "id": "all-signals-green-ai-on-call-basel-2027",
+    "title": "All Signals Green: When AI Is on Call",
+    "date": "2027-01-26",
+    "endDate": "2027-01-26",
+    "time": "17:30–20:30",
+    "city": "Basel",
+    "format": "Meetup",
+    "topics": [
+      "Observability",
+      "AI agents",
+      "Applied AI",
+      "SRE"
+    ],
+    "organiser": "Swiss Digital Network with Grafana Labs, hosted by Machine Learning Architects Basel",
+    "cost": "Free (registration required)",
+    "url": "https://www.meetup.com/machine-learning-architects-basel/events/317871989/",
+    "source": "meetup.com",
+    "blurb": "An evening on what happened when AI moved into observability in 2026: a live demo of an assistant working from alert to root cause, then slide-free discussion tables on agents, cost and reliability, followed by an apéro.",
+    "firstSeen": "2026-12-20"
+  },
+  {
+    "id": "svit-zurich-ki-unternehmen-cybersecurity-2027",
+    "title": "Seminar: Künstliche Intelligenz im Unternehmen und Cybersecurity ist Führungsangelegenheit",
+    "date": "2027-01-26",
+    "endDate": "2027-01-26",
+    "time": "11:00–13:30",
+    "city": "Zurich",
+    "venue": "BDO AG, Schiffbaustrasse 2",
+    "format": "Workshop",
+    "topics": [
+      "AI governance",
+      "Cybersecurity",
+      "Data leadership"
+    ],
+    "organiser": "SVIT Zürich",
+    "cost": "Free for SVIT Zürich members / CHF 150 plus VAT for others",
+    "url": "https://www.svit.ch/de/svit-zuerich/event/seminar-kuenstliche-intelligenz-ki-im-unternehmen-und-cybersecurity-ist",
+    "source": "svit.ch",
+    "blurb": "Lunchtime seminar with Nicolas Germiquet of BDO in two parts: setting up AI governance in a company, with a checklist of what to review, and cybersecurity as a leadership responsibility, covering personal liability, cyber maturity assessments and ten questions every executive should ask.",
+    "firstSeen": "2026-12-23"
+  },
+  {
+    "id": "concrete-unternehmen-im-wandel-buttisholz-2027",
+    "title": "Unternehmen im Wandel: drei Fälle aus der Praxis",
+    "date": "2027-01-26",
+    "endDate": "2027-01-26",
+    "time": "18:30–21:00",
+    "city": "Buttisholz (Lucerne)",
+    "venue": "Solid, Gewerbezone 82",
+    "format": "Meetup",
+    "topics": [
+      "Applied AI",
+      "SMEs",
+      "Automation"
+    ],
+    "organiser": "Concrete App GmbH",
+    "cost": "Free (invitation on request)",
+    "url": "https://concrete.ch/anlass/",
+    "source": "ai-community.ch",
+    "blurb": "Three business owners show what they actually built: a website maintained with Codex, technical drawings generated with ChatGPT, and a move from Excel to a custom scheduling app — then apéro and hands-on stations to try it.",
+    "firstSeen": "2026-12-24"
+  },
+  {
     "id": "ai-village-2027-fribourg",
     "title": "AI Village 2027",
     "date": "2027-01-27",
@@ -1260,6 +1802,69 @@
     "firstSeen": "2026-11-24"
   },
   {
+    "id": "edubase-future-night-2027-zurich",
+    "title": "Future Night 2027 — Lernen neu denken",
+    "date": "2027-01-27",
+    "endDate": "2027-01-27",
+    "time": "16:45–20:30",
+    "city": "Zurich",
+    "venue": "Careum Auditorium, Pestalozzistrasse 11",
+    "format": "Conference",
+    "topics": [
+      "AI in education",
+      "Applied AI",
+      "Digital assessment"
+    ],
+    "organiser": "Edubase AG",
+    "cost": "Free",
+    "url": "https://www.edubase.ch/future-night",
+    "source": "edubase.ch",
+    "blurb": "Free evening event on teaching and learning between analogue, digital and AI, with three keynotes on immersive learning environments, AI-supported learning and digital exams, plus a mini-expo of learning-media providers.",
+    "firstSeen": "2026-12-16"
+  },
+  {
+    "id": "ai-werkstatt-first-app-lovable-zurich-2027-01",
+    "title": "Build your first app with Lovable",
+    "date": "2027-01-27",
+    "endDate": "2027-01-27",
+    "time": "18:00–21:00",
+    "city": "Zurich",
+    "venue": "Zurich (address shared after registration)",
+    "format": "Workshop",
+    "topics": [
+      "Vibe coding",
+      "Applied AI",
+      "No-code"
+    ],
+    "organiser": "AI Werkstatt",
+    "cost": "CHF 29",
+    "url": "https://luma.com/pqlak5mp",
+    "source": "luma.com",
+    "blurb": "Not-for-profit community build night for people with little or no technical background: a short introduction to vibe coding, then building a first web app with Lovable step by step, with optional show-and-tell at the end. Supported by Lovable, which provides free build credits.",
+    "firstSeen": "2026-12-21"
+  },
+  {
+    "id": "artefact-post-davos-ai-debrief-zurich-2027",
+    "title": "Where AI takes Swiss Companies in 2027 — Post-Davos AI Debrief",
+    "date": "2027-01-27",
+    "endDate": "2027-01-27",
+    "time": "16:00–18:30",
+    "city": "Zurich",
+    "venue": "Zurich Altstadt (address shared with approved guests)",
+    "format": "Networking",
+    "topics": [
+      "AI strategy",
+      "Data strategy",
+      "AI governance"
+    ],
+    "organiser": "Artefact Switzerland",
+    "cost": "Free (request to join, host approval required)",
+    "url": "https://luma.com/kfbej7fp",
+    "source": "luma.com",
+    "blurb": "Closed round table for 16 executives from Swiss companies, held under the Chatham House rule five days after Davos closes: a debrief of the AI discussions there, then three working tracks on technology and data, business and ROI, and regulation and risk, followed by an apéro.",
+    "firstSeen": "2026-12-21"
+  },
+  {
     "id": "gaigi-afterwork-signals-early-2027-geneva",
     "title": "Reading the Signals of Early 2027 — AI Governance at the Start of the Summit Year",
     "date": "2027-01-28",
@@ -1341,6 +1946,91 @@
     "firstSeen": "2026-11-24"
   },
   {
+    "id": "m365-community-switzerland-january-2027",
+    "title": "M365 Community Switzerland 01/2027",
+    "date": "2027-01-28",
+    "endDate": "2027-01-28",
+    "time": "17:00–20:00",
+    "city": "Zurich",
+    "venue": "isolutions AG, The Circle 38 (hybrid, also on Teams)",
+    "format": "Meetup",
+    "topics": [
+      "Microsoft Copilot",
+      "Microsoft ecosystem",
+      "AI adoption"
+    ],
+    "organiser": "Microsoft 365 Community Schweiz",
+    "cost": "Not listed (registration required)",
+    "url": "https://www.meetup.com/m365switzerland/events/317861521/",
+    "source": "Meetup",
+    "blurb": "German-language hybrid community evening at The Circle: one session on moving from simply using Copilot to sustained adoption and real value, and one on Entra Conditional Access in banking, insurance and public administration.",
+    "firstSeen": "2026-12-18"
+  },
+  {
+    "id": "zhaw-ki-im-produktmanagement-zurich-2027-01",
+    "title": "Weiterbildungskurs Künstliche Intelligenz im Produktmanagement",
+    "date": "2027-01-28",
+    "endDate": "2027-01-29",
+    "time": "08:30–17:00",
+    "city": "Zurich",
+    "venue": "Pädagogische Hochschule Zürich, Lagerstrasse 2",
+    "format": "Workshop",
+    "topics": [
+      "Applied AI",
+      "Generative AI",
+      "Product management"
+    ],
+    "organiser": "ZHAW School of Management and Law (Institute of Wealth & Asset Management)",
+    "cost": "CHF 1,300",
+    "url": "https://www.zhaw.ch/de/sml/institute-zentren/iwa/weiterbildung/weiterbildungskurs-zur-kuenstlichen-intelligenz-im-produktmanagement",
+    "source": "zhaw.ch",
+    "blurb": "Two-day German-language course, capped at 20 people, on how AI changes the product manager role: the groundwork from machine learning to generative AI and retrieval-augmented generation, the ethical questions, and hands-on generative AI workflows across the product lifecycle.",
+    "firstSeen": "2026-12-21"
+  },
+  {
+    "id": "ai-agents-for-science-zurich-january-2027",
+    "title": "AI Agents for Science Zurich",
+    "date": "2027-01-28",
+    "endDate": "2027-01-28",
+    "time": "18:00–20:00",
+    "city": "Zurich",
+    "venue": "ETH Zurich",
+    "format": "Meetup",
+    "topics": [
+      "AI agents",
+      "AI for science",
+      "AI research"
+    ],
+    "organiser": "AI Agents for Science Zurich",
+    "cost": "Free (registration subject to approval)",
+    "url": "https://luma.com/4jobc0ey",
+    "source": "luma.com",
+    "blurb": "January edition of the monthly, slide-free demo night at ETH Zurich: five-minute live demos of AI agents running simulations, analysing data, searching literature, writing and testing code or proving lemmas in real research, plus breakout demo tables.",
+    "firstSeen": "2026-12-21"
+  },
+  {
+    "id": "aws-swiss-user-group-geneva-reinvent-recap-romandie-part-2-2027",
+    "title": "Romandie Part II — AWS re:Invent re:Cap 2026",
+    "date": "2027-01-28",
+    "endDate": "2027-01-28",
+    "time": "17:30–20:30",
+    "city": "Petit-Lancy (Geneva)",
+    "venue": "Qim info Genève, Route de Chancy 59, Bâtiment B, 3rd floor",
+    "format": "Meetup",
+    "topics": [
+      "Cloud",
+      "AWS",
+      "Applied AI",
+      "Data platforms"
+    ],
+    "organiser": "AWS Swiss User Group – Geneva",
+    "cost": "Free",
+    "url": "https://www.meetup.com/aws-swiss-user-group-geneva/events/317920665/",
+    "source": "meetup.com",
+    "blurb": "Second Romandie recap of AWS re:Invent, going deeper than the December Lausanne session into the announcements that matter most for building data and AI workloads on AWS.",
+    "firstSeen": "2026-12-23"
+  },
+  {
     "id": "ai-society-ai-coffee-chats-zurich-2027-01-29",
     "title": "AI Society — AI Coffee Chats Zurich",
     "date": "2027-01-29",
@@ -1359,6 +2049,48 @@
     "source": "luma.com",
     "blurb": "A drop-in morning coffee hour in Zurich with no presentations, for anyone working with or curious about AI: recent tools and models, adoption at work, and AI security and safety.",
     "firstSeen": "2026-12-13"
+  },
+  {
+    "id": "digital-ai-community-ai-breakfast-57-lucerne-2027",
+    "title": "AI Breakfast #57 — Wo lohnt sich KI im eigenen Betrieb?",
+    "date": "2027-01-29",
+    "endDate": "2027-01-29",
+    "time": "07:30–09:00",
+    "city": "Lucerne",
+    "venue": "University of Lucerne, Frohburgstrasse 3",
+    "format": "Meetup",
+    "topics": [
+      "Applied AI",
+      "SMEs",
+      "AI adoption"
+    ],
+    "organiser": "Digital & AI Community",
+    "cost": "Free (registration required)",
+    "url": "https://luma.com/k7mkq38o",
+    "source": "ai-community.ch",
+    "blurb": "German-language breakfast session in which Yves Zumbühl of botts.ai shows a simple way to work out where AI pays off in a business, using a case study from a Baar SME and a questionnaire attendees can take back to their team.",
+    "firstSeen": "2026-12-18"
+  },
+  {
+    "id": "fer-geneve-construire-strategie-digitale-ia-2027",
+    "title": "Construire sa stratégie digitale avec l’IA",
+    "date": "2027-01-29",
+    "endDate": "2027-01-29",
+    "time": "09:00–17:00",
+    "city": "Plan-les-Ouates (Geneva)",
+    "venue": "Centre de formation FER Genève – SPARK, Chemin du Champ-des-Filles 4B",
+    "format": "Workshop",
+    "topics": [
+      "AI strategy",
+      "Applied AI",
+      "Digital communication"
+    ],
+    "organiser": "FER Genève",
+    "cost": "CHF 520 members / CHF 730 non-members",
+    "url": "https://www.formations.fer-ge.ch/construire-sa-strategie-digitale-avec-l-ia-2027",
+    "source": "formations.fer-ge.ch",
+    "blurb": "One-day French-language course on building a digital strategy around AI tools for content creation and automation, with case studies and hands-on work on participants’ own laptops.",
+    "firstSeen": "2026-12-20"
   },
   {
     "id": "insomnihack-2027-lausanne",
@@ -1423,6 +2155,27 @@
     "firstSeen": "2026-12-19"
   },
   {
+    "id": "basel-ai-festival-2027",
+    "title": "Basel AI Festival 2027",
+    "date": "2027-02-01",
+    "endDate": "2027-02-05",
+    "city": "Basel",
+    "venue": "Markthalle Basel, Helvetia Campus and other venues",
+    "format": "Conference",
+    "topics": [
+      "Applied AI",
+      "AI governance",
+      "Agentic AI",
+      "AI in life sciences"
+    ],
+    "organiser": "Basel AI Festival, powered by the Techlounges association",
+    "cost": "Not announced (tickets not yet on sale)",
+    "url": "https://baselaifestival.ch/",
+    "source": "baselaifestival.ch",
+    "blurb": "First edition of a five-day Basel festival of talks, workshops and a closing conference day on AI in life sciences, agentic AI and governance, built around the question of how AI systems can be tested and audited before people depend on them.",
+    "firstSeen": "2026-12-16"
+  },
+  {
     "id": "outcept-win-back-5-hours-ai-swiss-smes-zurich-2027",
     "title": "Win Back 5 Hours a Week: AI for Swiss SMEs",
     "date": "2027-02-02",
@@ -1463,6 +2216,27 @@
     "source": "luma.com",
     "blurb": "One-day course on how AI agents differ from chatbots and where they can realistically help public administrations, with hands-on agent prototyping in Microsoft Azure tools and no programming experience needed.",
     "firstSeen": "2026-12-03"
+  },
+  {
+    "id": "netapp-insight-zurich-2027",
+    "title": "NetApp INSIGHT Zürich 2027",
+    "date": "2027-02-02",
+    "endDate": "2027-02-02",
+    "time": "From 08:00",
+    "city": "Zurich",
+    "venue": "SIX Convention Point, Pfingstweidstrasse 110",
+    "format": "Conference",
+    "topics": [
+      "Data infrastructure",
+      "Enterprise AI",
+      "Cloud"
+    ],
+    "organiser": "NetApp Switzerland GmbH",
+    "cost": "Not listed (registration required)",
+    "url": "https://www.netapp.com/insight/zurich/",
+    "source": "netapp.com",
+    "blurb": "Swiss edition of NetApp’s INSIGHT conference, a day on intelligent data infrastructure for AI with sessions and hands-on demos covering data management, cloud integration and AI-driven analytics.",
+    "firstSeen": "2026-12-18"
   },
   {
     "id": "ai-builders-zurich-6-2027",
@@ -1842,6 +2616,27 @@
     "venue": "Zurich (address on registration)"
   },
   {
+    "id": "ai-werkstatt-ai-agent-news-briefs-thalwil-2027-02",
+    "title": "Build your own AI agent for news briefs and routine tasks",
+    "date": "2027-02-10",
+    "endDate": "2027-02-10",
+    "time": "18:00–21:00",
+    "city": "Thalwil (Zurich)",
+    "venue": "Thalwil (address shared after registration)",
+    "format": "Workshop",
+    "topics": [
+      "AI agents",
+      "Applied AI",
+      "Automation"
+    ],
+    "organiser": "AI Werkstatt",
+    "cost": "CHF 129",
+    "url": "https://luma.com/oq49sd2c",
+    "source": "luma.com",
+    "blurb": "Hands-on evening workshop building an AI agent that assembles a daily news brief from topics and sources you choose, then applying the same pattern to a recurring task from your own work — and looking at where agents still need checking. No coding needed.",
+    "firstSeen": "2026-12-21"
+  },
+  {
     "id": "agentic-ai-masterclass-zurich-2027",
     "title": "Agentic AI Masterclass Zurich",
     "date": "2027-02-11",
@@ -1880,6 +2675,47 @@
     "source": "swisspug.org",
     "blurb": "A single-track, English-language PostgreSQL conference at CERN with seven sessions on high-performance and big-data workloads, AI and vector search with pgvector, enterprise security and compliance, and core database development, followed by a social evening.",
     "firstSeen": "2026-11-16"
+  },
+  {
+    "id": "hack-winterthur-2027",
+    "title": "Hack Winterthur 2027",
+    "date": "2027-02-12",
+    "endDate": "2027-02-14",
+    "city": "Winterthur",
+    "venue": "ZHAW Hochschulbibliothek, Turbinenstrasse 2",
+    "format": "Workshop",
+    "topics": [
+      "Hackathon",
+      "Prototyping",
+      "Applied AI"
+    ],
+    "organiser": "Entrepreneur Club Winterthur (ECW) with ZHAW entrepreneurship",
+    "cost": "Free",
+    "url": "https://hackwinterthur.ch/",
+    "source": "entrepreneurship.zhaw.ch",
+    "blurb": "48-hour hackathon in the ZHAW university library where interdisciplinary teams build prototypes for seven real challenges set by Swiss companies, with mentoring, workshops and CHF 10,000 in prizes.",
+    "firstSeen": "2026-12-16"
+  },
+  {
+    "id": "orange-business-agentic-ai-cut-through-the-noise-geneva-2027",
+    "title": "Agentic AI: Cut through the Noise — Geneva",
+    "date": "2027-02-12",
+    "endDate": "2027-02-12",
+    "city": "Geneva",
+    "venue": "Impact Hub Geneva, Rue Fendt 1",
+    "format": "Meetup",
+    "topics": [
+      "Agentic AI",
+      "AI governance",
+      "Enterprise AI",
+      "Data platforms"
+    ],
+    "organiser": "Orange Business",
+    "cost": "Free (registration reviewed by the organiser)",
+    "url": "https://www.orange-business.com/ch-fr/actualites-evenements/evenements/agentic-ai-event-geneva",
+    "source": "orange-business.com",
+    "blurb": "Session on five field lessons from real agentic AI roll-outs — when to pick agents over workflows, how to get out of proof-of-concept purgatory and why governance cannot wait — with Orange Business data and AI leads and a Swiss insurer explaining how it builds and runs its own AI agents.",
+    "firstSeen": "2026-12-23"
   },
   {
     "id": "ki-stammtisch-rheintal-generative-ki-widnau-2027",
@@ -2044,6 +2880,27 @@
     "firstSeen": "2026-12-10"
   },
   {
+    "id": "voxxed-days-ticino-2027",
+    "title": "Voxxed Days Ticino 2027",
+    "date": "2027-02-18",
+    "endDate": "2027-02-19",
+    "city": "Lugano",
+    "venue": "Palazzo dei Congressi",
+    "format": "Conference",
+    "topics": [
+      "Agentic engineering",
+      "Cloud native",
+      "Data infrastructure",
+      "Software architecture"
+    ],
+    "organiser": "Exteso Sagl, with SUPSI (ISIN) and USI Faculty of Informatics",
+    "cost": "CHF 215 early bird, CHF 250 standard, CHF 99 student",
+    "url": "https://vdt27.voxxeddays.ch/",
+    "source": "swissdevjobs.ch",
+    "blurb": "A one-day developer conference in Lugano with nine tracks, including agentic engineering and tooling and a cloud native, data and infrastructure track, with optional hands-on workshops the day before.",
+    "firstSeen": "2026-11-16"
+  },
+  {
     "id": "ai-days-2027-fribourg",
     "title": "AI Days 2027 — Fribourg",
     "date": "2027-02-19",
@@ -2102,27 +2959,6 @@
     "source": "meetup.com",
     "blurb": "The Swiss Azure and Microsoft community’s annual get-together, moved to a new cellar venue in Bern: fondue or raclette, drinks and no sessions at all.",
     "firstSeen": "2026-12-04"
-  },
-  {
-    "id": "voxxed-days-ticino-2027",
-    "title": "Voxxed Days Ticino 2027",
-    "date": "2027-02-18",
-    "endDate": "2027-02-19",
-    "city": "Lugano",
-    "venue": "Palazzo dei Congressi",
-    "format": "Conference",
-    "topics": [
-      "Agentic engineering",
-      "Cloud native",
-      "Data infrastructure",
-      "Software architecture"
-    ],
-    "organiser": "Exteso Sagl, with SUPSI (ISIN) and USI Faculty of Informatics",
-    "cost": "CHF 215 early bird, CHF 250 standard, CHF 99 student",
-    "url": "https://vdt27.voxxeddays.ch/",
-    "source": "swissdevjobs.ch",
-    "blurb": "A one-day developer conference in Lugano with nine tracks, including agentic engineering and tooling and a cloud native, data and infrastructure track, with optional hands-on workshops the day before.",
-    "firstSeen": "2026-11-16"
   },
   {
     "id": "promptathon-ticino-locarno-2027",
@@ -2229,6 +3065,28 @@
     "firstSeen": "2026-11-26"
   },
   {
+    "id": "unige-creativity-in-the-age-of-ai-geneva-2027",
+    "title": "Creativity in the Age of AI: What Role for Humans, What Value for Their Work?",
+    "date": "2027-02-23",
+    "endDate": "2027-02-23",
+    "time": "18:30–20:00",
+    "city": "Geneva",
+    "venue": "University of Geneva, Uni Dufour, room U600, Rue Général-Dufour 24",
+    "format": "Networking",
+    "topics": [
+      "AI and law",
+      "Intellectual property",
+      "AI governance",
+      "Generative AI"
+    ],
+    "organiser": "Université de Genève",
+    "cost": "Free",
+    "url": "https://gva-ai.ch/evenements/creativity-in-the-age-of-ai-0223/",
+    "source": "gva-ai.ch",
+    "blurb": "Inaugural lecture by Prof. Yaniv Benhamou on who owns and who benefits from creative work in the age of generative AI, opened by a live music and image performance.",
+    "firstSeen": "2026-12-20"
+  },
+  {
     "id": "eth-ai-club-pretrain-1-build-a-gpt-zurich-2027",
     "title": "PRETRAIN #1: Build a GPT",
     "date": "2027-02-24",
@@ -2310,6 +3168,48 @@
     "source": "humanoid-forum.com",
     "blurb": "Two days on humanoid robots in industry — keynotes, panels, live demonstrations, hands-on sessions and matchmaking, with speakers from ETH Zurich, Idiap, Siemens, NEURA Robotics and AGIBOT.",
     "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "fer-geneve-deployer-strategie-digitale-ia-2027",
+    "title": "Déployer sa stratégie digitale avec l’IA",
+    "date": "2027-02-26",
+    "endDate": "2027-02-26",
+    "time": "09:00–17:00",
+    "city": "Plan-les-Ouates (Geneva)",
+    "venue": "Centre de formation FER Genève – SPARK, Chemin du Champ-des-Filles 4B",
+    "format": "Workshop",
+    "topics": [
+      "AI strategy",
+      "Applied AI",
+      "Digital communication"
+    ],
+    "organiser": "FER Genève",
+    "cost": "CHF 520 members / CHF 730 non-members",
+    "url": "https://www.formations.fer-ge.ch/deployer-sa-strategie-digitale-avec-l-ia-2027",
+    "source": "formations.fer-ge.ch",
+    "blurb": "One-day French-language course on putting a digital strategy into practice with AI — generating and refining content and measuring what the resulting campaigns actually achieve.",
+    "firstSeen": "2026-12-20"
+  },
+  {
+    "id": "digital-ai-community-ai-breakfast-58-lucerne-2027",
+    "title": "AI Breakfast #58 — KI-Agenten in der Fertigung",
+    "date": "2027-02-26",
+    "endDate": "2027-02-26",
+    "time": "07:30–09:00",
+    "city": "Lucerne",
+    "venue": "University of Lucerne, Frohburgstrasse 3",
+    "format": "Meetup",
+    "topics": [
+      "Applied AI",
+      "AI agents",
+      "Manufacturing"
+    ],
+    "organiser": "Digital & AI Community",
+    "cost": "Free (registration required)",
+    "url": "https://luma.com/him8ttv9",
+    "source": "ai-community.ch",
+    "blurb": "German-language breakfast session in which Chris Ryan, founder and CEO of iosys, uses SME examples to show what AI agents can already do in manufacturing, where their limits are and which tasks can be delegated, closing with advice on getting started.",
+    "firstSeen": "2026-12-22"
   },
   {
     "id": "ki-stammtisch-rheintal-agentische-ki-widnau-2027",
@@ -2476,6 +3376,48 @@
     "firstSeen": "2026-12-19"
   },
   {
+    "id": "aicd-geneva-2027",
+    "title": "AICD Genève 2027 — AI, Data, Agents & Cybersecurity",
+    "date": "2027-03-02",
+    "endDate": "2027-03-02",
+    "time": "08:30–18:00",
+    "city": "Geneva",
+    "format": "Conference",
+    "topics": [
+      "Data platforms",
+      "Data governance",
+      "AI agents",
+      "AI security"
+    ],
+    "organiser": "AI Community Days",
+    "cost": "CHF 129 (one-day pass)",
+    "url": "https://www.aicommunitydays.ai/events/geneva-2027",
+    "source": "aicommunitydays.ai",
+    "blurb": "A one-day community conference in Geneva with talks and hands-on workshops in English and French across four tracks: data platforms and governance for AI, AI agents at work, securing AI, and AI for cybersecurity.",
+    "firstSeen": "2026-12-16"
+  },
+  {
+    "id": "sfta-ai-teammates-for-finance-zurich-2027",
+    "title": "AI Teammates for Finance",
+    "date": "2027-03-02",
+    "endDate": "2027-03-02",
+    "time": "18:00–20:30",
+    "city": "Zurich",
+    "venue": "Spaces Bleicherweg, Bleicherweg 10",
+    "format": "Meetup",
+    "topics": [
+      "AI agents",
+      "Applied AI",
+      "Finance"
+    ],
+    "organiser": "Swiss Finance+Technology Association, with Unique AI",
+    "cost": "Free (registration required)",
+    "url": "https://luma.com/51ho7j4x",
+    "source": "luma.com",
+    "blurb": "An SFTA evening on AI “teammates” that work with a bank’s own data and take on tasks alongside staff in client advisory and compliance, with a client case study, a moderated panel and networking drinks.",
+    "firstSeen": "2026-12-18"
+  },
+  {
     "id": "sdsc-ai-m4health-digital-twin-zurich-2027",
     "title": "AI+M4Health: From Biomanufacturing to Digital Twin",
     "date": "2027-03-03",
@@ -2516,6 +3458,27 @@
     "source": "smartfeld.ch",
     "blurb": "A one-hour German-language webinar with researcher Patric Raemy on AI-generated images, video and voice in the classroom, covering media literacy, disinformation and where the ethical limits sit.",
     "firstSeen": "2026-12-07"
+  },
+  {
+    "id": "fer-geneve-attirer-recruter-talents-digital-ia-session-1-2027",
+    "title": "Attirer et recruter les meilleurs talents grâce au digital et à l’IA — Session 1",
+    "date": "2027-03-03",
+    "endDate": "2027-03-10",
+    "time": "09:00–17:00",
+    "city": "Plan-les-Ouates (Geneva)",
+    "venue": "Centre de formation FER Genève – SPARK, Chemin du Champ-des-Filles 4B",
+    "format": "Workshop",
+    "topics": [
+      "Applied AI",
+      "Generative engine optimisation",
+      "HR"
+    ],
+    "organiser": "FER Genève",
+    "cost": "CHF 1,050 members / CHF 1,400 non-members",
+    "url": "https://www.formations.fer-ge.ch/attirer-et-recruter-les-meilleurs-talents-grace-au-digital-et-a-l-ia-session-1-2027",
+    "source": "formations.fer-ge.ch",
+    "blurb": "Two-day French-language seminar (3 and 10 March) on bringing AI into recruitment: AI-assisted sourcing, employer branding, visibility in generative AI search engines, job adverts and candidate communication.",
+    "firstSeen": "2026-12-20"
   },
   {
     "id": "ai-powered-sdlc-tech-leaders-evening-zurich-2026",
@@ -2644,6 +3607,47 @@
     "firstSeen": "2026-11-24"
   },
   {
+    "id": "physical-ai-pitch-networking-day-zurich-2027",
+    "title": "Physical AI Pitch & Networking Day",
+    "date": "2027-03-05",
+    "endDate": "2027-03-05",
+    "time": "16:00–19:00",
+    "city": "Zurich",
+    "venue": "Amazon Web Services ZRH15, Mythenquai 10",
+    "format": "Networking",
+    "topics": [
+      "Physical AI",
+      "Robotics",
+      "Startups"
+    ],
+    "organiser": "AWS Startups with Emerald Technology Ventures",
+    "cost": "Free (registration subject to approval)",
+    "url": "https://luma.com/bdpsm2z5",
+    "source": "luma.com",
+    "blurb": "Five Swiss physical-AI teams from the Zurich Physical AI Incubator pitch their products after three days of coaching, followed by an apéro with the runner-up teams, investors and corporate robotics buyers.",
+    "firstSeen": "2026-12-18"
+  },
+  {
+    "id": "open-farming-hackdays-2027-graenichen",
+    "title": "Open Farming Hackdays 2027",
+    "date": "2027-03-05",
+    "endDate": "2027-03-06",
+    "city": "Gränichen (Aargau)",
+    "venue": "Landwirtschaftliches Zentrum Liebegg, Liebegg 1",
+    "format": "Workshop",
+    "topics": [
+      "Hackathon",
+      "Open data",
+      "Agriculture data"
+    ],
+    "organiser": "Landwirtschaftliches Zentrum Liebegg and Hightech Zentrum Aargau",
+    "cost": "Free (meals and accommodation included)",
+    "url": "https://www.farming-hackdays.ch/",
+    "source": "farming-hackdays.ch",
+    "blurb": "Two-day German-language hackathon for agriculture and food in which interdisciplinary teams of farmers, developers, designers and researchers work on real data challenges, with datasets, tools and mentoring provided; no project idea of your own is needed.",
+    "firstSeen": "2026-12-22"
+  },
+  {
     "id": "snakemake-workshop-hackathon-psi-2027",
     "title": "Snakemake Workshop and Hackathon March 2027",
     "date": "2027-03-08",
@@ -2664,6 +3668,27 @@
     "source": "indico.cern.ch",
     "blurb": "Five-day workshop and development sprint at PSI on the Snakemake workflow management system: documentation, core code, plugins and reusable workflow steps, with participants fixing issues and opening pull requests. Python experience expected.",
     "firstSeen": "2026-12-13"
+  },
+  {
+    "id": "uzh-antrittsvorlesung-wissensarbeit-mit-ki-2027",
+    "title": "Antrittsvorlesung: Wissensarbeit mit KI — Augmentierung ist eine Gestaltungsentscheidung",
+    "date": "2027-03-08",
+    "endDate": "2027-03-08",
+    "time": "17:00",
+    "city": "Zurich",
+    "venue": "Universität Zürich Zentrum, KOL G 201 (Aula), Rämistrasse 71",
+    "format": "Meetup",
+    "topics": [
+      "Applied AI",
+      "Knowledge work",
+      "Human-AI collaboration"
+    ],
+    "organiser": "Universität Zürich (Institut für Informatik)",
+    "cost": "Free",
+    "url": "https://www.uzh.ch/de/events/av.html",
+    "source": "uzh.ch",
+    "blurb": "Public inaugural lecture by Prof. Dr. Eva Bittner on treating AI augmentation of knowledge work as a deliberate design decision rather than a side effect.",
+    "firstSeen": "2026-12-16"
   },
   {
     "id": "amld-intelligence-summit-2027-lausanne",
@@ -2805,6 +3830,27 @@
     "source": "staatslabor.ch",
     "blurb": "A German-language lunchtime session with Dominika Blonski, Data Protection Commissioner of the Canton of Zurich, on getting more out of existing education data while handling especially sensitive school records properly.",
     "firstSeen": "2026-12-07"
+  },
+  {
+    "id": "gdi-europaeischer-trendtag-2027",
+    "title": "23. Europäischer Trendtag — Who Holds the Switch?",
+    "date": "2027-03-10",
+    "endDate": "2027-03-10",
+    "time": "09:00–17:00",
+    "city": "Rüschlikon (Zurich)",
+    "venue": "GDI Gottlieb Duttweiler Institute, Langhaldenstrasse 21",
+    "format": "Conference",
+    "topics": [
+      "Technological sovereignty",
+      "AI strategy",
+      "Digital policy"
+    ],
+    "organiser": "GDI Gottlieb Duttweiler Institute",
+    "cost": "CHF 1,200 standard / CHF 960 early bird until 31 Dec 2026 / CHF 600 NPO / CHF 490 start-ups",
+    "url": "https://gdi.ch/events/konferenzen/23-europaeischer-trendtag",
+    "source": "netzwoche.ch",
+    "blurb": "GDI’s annual European Trend Day asks how much technological dependence Switzerland and Europe can live with, looking at AI, semiconductors and digital platforms from geopolitical, economic and democratic angles; German and English with simultaneous interpretation.",
+    "firstSeen": "2026-12-20"
   },
   {
     "id": "implement-scaling-ai-use-case-factory-zurich-2027",
@@ -3057,6 +4103,27 @@
     "firstSeen": "2026-12-14"
   },
   {
+    "id": "ai-werkstatt-first-web-application-thalwil-2027-03",
+    "title": "Develop your first web application with AI",
+    "date": "2027-03-17",
+    "endDate": "2027-03-17",
+    "time": "18:00–21:00",
+    "city": "Thalwil (Zurich)",
+    "venue": "Thalwil (address shared after registration)",
+    "format": "Workshop",
+    "topics": [
+      "Vibe coding",
+      "Applied AI",
+      "No-code"
+    ],
+    "organiser": "AI Werkstatt",
+    "cost": "CHF 129",
+    "url": "https://luma.com/okjgw4ff",
+    "source": "luma.com",
+    "blurb": "Hands-on evening workshop on turning an idea into a working web application without writing code: what vibe coding is, how to brief an AI tool in your own words, and building, testing and improving a first version with help on hand.",
+    "firstSeen": "2026-12-21"
+  },
+  {
     "id": "gaigi-afterwork-public-ai-register-geneva-2027",
     "title": "What Is a Public AI Register, and What Is It For?",
     "date": "2027-03-18",
@@ -3074,6 +4141,68 @@
     "source": "gaigi.org",
     "blurb": "The fifth Road to Geneva afterwork, presenting the Geneva Register to permanent missions and asking what a public register of AI systems is actually for.",
     "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "digitalswitzerland-general-assembly-digital-shapers-2027-zurich",
+    "title": "General Assembly & Digital Shapers 2027",
+    "date": "2027-03-18",
+    "endDate": "2027-03-18",
+    "city": "Zurich",
+    "venue": "To be announced",
+    "format": "Networking",
+    "topics": [
+      "Digital transformation",
+      "AI strategy",
+      "Data leadership"
+    ],
+    "organiser": "digitalswitzerland",
+    "cost": "Not listed (venue and registration to be announced)",
+    "url": "https://www.digitalswitzerland.com/events",
+    "source": "digitalswitzerland.com",
+    "blurb": "digitalswitzerland's annual general assembly combined with the Digital Shapers evening, which names the hundred people judged to have moved Switzerland's digital and AI agenda furthest over the year.",
+    "firstSeen": "2026-12-20"
+  },
+  {
+    "id": "start-summit-2027-st-gallen",
+    "title": "START Summit 2027",
+    "date": "2027-03-18",
+    "endDate": "2027-03-19",
+    "city": "St. Gallen",
+    "venue": "Olma Messen St. Gallen, Splügenstrasse 12",
+    "format": "Conference",
+    "topics": [
+      "Applied AI",
+      "Deep tech",
+      "Startups",
+      "Robotics"
+    ],
+    "organiser": "START Global",
+    "cost": "CHF 129 (student) to CHF 749 (investor); Early Access prices until 14 January 2027",
+    "url": "https://www.startglobal.org/start-summit",
+    "source": "startglobal.org",
+    "blurb": "Two-day student-run technology and entrepreneurship conference at the Olma halls, with stages, workshops and a startup fair in which applied AI and deep tech dominate the programme; START Hack runs alongside it from 17 March.",
+    "firstSeen": "2026-12-20"
+  },
+  {
+    "id": "digital-ai-community-ai-breakfast-59-lucerne-2027",
+    "title": "AI Breakfast #59 — KI, Urheberrecht und Markenrecht",
+    "date": "2027-03-19",
+    "endDate": "2027-03-19",
+    "time": "07:30–09:00",
+    "city": "Lucerne",
+    "venue": "University of Lucerne, Frohburgstrasse 3",
+    "format": "Meetup",
+    "topics": [
+      "Applied AI",
+      "AI governance",
+      "Copyright"
+    ],
+    "organiser": "Digital & AI Community",
+    "cost": "Free (registration required)",
+    "url": "https://luma.com/7djx5hlo",
+    "source": "ai-community.ch",
+    "blurb": "German-language breakfast session where Joëlle Rossé of About Digital recounts how AI in a creative campaign nearly caused a copyright breach, and patent attorney Ellen Zander explains what to watch for in copyright and trademark law when using AI-generated images.",
+    "firstSeen": "2026-12-22"
   },
   {
     "id": "ey-national-ai-conference-2027-zurich",
@@ -3137,6 +4266,27 @@
     "firstSeen": "2026-12-03"
   },
   {
+    "id": "orange-business-agentic-ai-cut-through-the-noise-zurich-2027",
+    "title": "Agentic AI: Cut through the Noise — Zurich",
+    "date": "2027-03-25",
+    "endDate": "2027-03-25",
+    "city": "Zurich",
+    "venue": "The Artistic (ground floor), Stockerstrasse 33",
+    "format": "Meetup",
+    "topics": [
+      "Agentic AI",
+      "AI governance",
+      "Microsoft Fabric",
+      "Enterprise AI"
+    ],
+    "organiser": "Orange Business, with Microsoft and Snowflake",
+    "cost": "Free (registration reviewed by the organiser)",
+    "url": "https://www.orange-business.com/ch-de/einblicke/veranstaltungen/agentic-ai-event-zurich",
+    "source": "orange-business.com",
+    "blurb": "Zurich edition of the five field lessons on scaling agentic AI and staying in control, with speakers from Orange Business, Microsoft (Azure AI Foundry and Copilot Studio) and Snowflake, including how to modernise architecture and where Microsoft Fabric fits.",
+    "firstSeen": "2026-12-23"
+  },
+  {
     "id": "ki-hochschullehre-eth-zurich-2027",
     "title": "Nationale Veranstaltung «KI in der Hochschullehre»",
     "date": "2027-04-01",
@@ -3155,6 +4305,27 @@
     "source": "ki-hochschullehre.ethz.ch",
     "blurb": "A national, mainly English-language day for Swiss higher education on how AI is reshaping teaching and learning, with an impulse talk, a poster session, two rounds of workshops and a panel discussion.",
     "firstSeen": "2026-12-14"
+  },
+  {
+    "id": "schwyz-next-workshop-ki-power-user-april-2027",
+    "title": "Workshop: KI-Power-User — Von guten Prompts zur persönlichen Arbeitsweise",
+    "date": "2027-04-01",
+    "endDate": "2027-04-01",
+    "time": "09:00–16:00",
+    "city": "Pfäffikon SZ",
+    "venue": "Wunderraum AG, Churerstrasse 54",
+    "format": "Workshop",
+    "topics": [
+      "Prompting",
+      "Applied AI",
+      "Productivity"
+    ],
+    "organiser": "Schwyz Next",
+    "cost": "CHF 400 members / CHF 500 non-members",
+    "url": "https://schwyz-next.ch/events/workshop-ki-power-user-von-guten-prompts-zur-persoenlichen-arbeitsweise-2/",
+    "source": "ai-community.ch",
+    "blurb": "Hands-on German-language day for a group of five to ten on writing clear prompts, configuring ChatGPT or Claude, setting up structured projects and building simple skills; a paid subscription and a laptop are required.",
+    "firstSeen": "2026-12-20"
   },
   {
     "id": "ki-dialog-bundeshaus-bern-2027",
@@ -3261,6 +4432,26 @@
     "firstSeen": "2026-12-13"
   },
   {
+    "id": "swiss-testing-day-2027-zurich",
+    "title": "Swiss Testing Day 2027 — Proof, not Promises",
+    "date": "2027-04-08",
+    "endDate": "2027-04-08",
+    "city": "Zurich",
+    "venue": "StageOne Event & Convention Hall, Elias-Canetti-Strasse 146",
+    "format": "Conference",
+    "topics": [
+      "Software testing",
+      "Test automation",
+      "AI in QA"
+    ],
+    "organiser": "Swiss Testing Day conference board",
+    "cost": "Not listed",
+    "url": "https://www.swisstestingday.ch/",
+    "source": "sessionize.com",
+    "blurb": "Twentieth-anniversary edition of Switzerland's one-day conference for testers, test managers and automation engineers, with talks on testing AI systems, testing with AI, test strategy and measurable impact.",
+    "firstSeen": "2026-12-22"
+  },
+  {
     "id": "kilof-tagung-unibe-bern-2027",
     "title": "KILOF-Tagung 2027",
     "date": "2027-04-09",
@@ -3279,68 +4470,6 @@
     "source": "kilof.unibe.ch",
     "blurb": "Annual conference of the University of Bern’s KILOF initiative on AI in teaching, organisation and research, with the 2027 edition focused on research; the detailed programme is still to be announced.",
     "firstSeen": "2026-12-14"
-  },
-  {
-    "id": "edubase-future-night-2027-zurich",
-    "title": "Future Night 2027 — Lernen neu denken",
-    "date": "2027-01-27",
-    "endDate": "2027-01-27",
-    "time": "16:45–20:30",
-    "city": "Zurich",
-    "venue": "Careum Auditorium, Pestalozzistrasse 11",
-    "format": "Conference",
-    "topics": [
-      "AI in education",
-      "Applied AI",
-      "Digital assessment"
-    ],
-    "organiser": "Edubase AG",
-    "cost": "Free",
-    "url": "https://www.edubase.ch/future-night",
-    "source": "edubase.ch",
-    "blurb": "Free evening event on teaching and learning between analogue, digital and AI, with three keynotes on immersive learning environments, AI-supported learning and digital exams, plus a mini-expo of learning-media providers.",
-    "firstSeen": "2026-12-16"
-  },
-  {
-    "id": "hack-winterthur-2027",
-    "title": "Hack Winterthur 2027",
-    "date": "2027-02-12",
-    "endDate": "2027-02-14",
-    "city": "Winterthur",
-    "venue": "ZHAW Hochschulbibliothek, Turbinenstrasse 2",
-    "format": "Workshop",
-    "topics": [
-      "Hackathon",
-      "Prototyping",
-      "Applied AI"
-    ],
-    "organiser": "Entrepreneur Club Winterthur (ECW) with ZHAW entrepreneurship",
-    "cost": "Free",
-    "url": "https://hackwinterthur.ch/",
-    "source": "entrepreneurship.zhaw.ch",
-    "blurb": "48-hour hackathon in the ZHAW university library where interdisciplinary teams build prototypes for seven real challenges set by Swiss companies, with mentoring, workshops and CHF 10,000 in prizes.",
-    "firstSeen": "2026-12-16"
-  },
-  {
-    "id": "uzh-antrittsvorlesung-wissensarbeit-mit-ki-2027",
-    "title": "Antrittsvorlesung: Wissensarbeit mit KI — Augmentierung ist eine Gestaltungsentscheidung",
-    "date": "2027-03-08",
-    "endDate": "2027-03-08",
-    "time": "17:00",
-    "city": "Zurich",
-    "venue": "Universität Zürich Zentrum, KOL G 201 (Aula), Rämistrasse 71",
-    "format": "Meetup",
-    "topics": [
-      "Applied AI",
-      "Knowledge work",
-      "Human-AI collaboration"
-    ],
-    "organiser": "Universität Zürich (Institut für Informatik)",
-    "cost": "Free",
-    "url": "https://www.uzh.ch/de/events/av.html",
-    "source": "uzh.ch",
-    "blurb": "Public inaugural lecture by Prof. Dr. Eva Bittner on treating AI augmentation of knowledge work as a deliberate design decision rather than a side effect.",
-    "firstSeen": "2026-12-16"
   },
   {
     "id": "uzh-antrittsvorlesung-ai-scientific-computing-2027",
@@ -3364,568 +4493,6 @@
     "firstSeen": "2026-12-16"
   },
   {
-    "id": "future-symposium-2027-uetliberg-zurich",
-    "title": "Future Symposium 2027 — Where AI Meets Human Impact",
-    "date": "2027-04-15",
-    "endDate": "2027-04-16",
-    "city": "Zurich",
-    "venue": "Uto Kulm, Uetliberg",
-    "format": "Conference",
-    "topics": [
-      "AI strategy",
-      "Data leadership",
-      "Applied AI"
-    ],
-    "organiser": "Swiss Future Institute AG",
-    "cost": "From CHF 149 (two-day ticket; hotel package extra)",
-    "url": "https://eventfrog.ch/futuresymposium",
-    "source": "eventfrog.ch",
-    "blurb": "Two-day, one-night symposium on the Uetliberg above Zurich for board members, CEOs, family offices and entrepreneurs, with keynotes from industry leaders, interactive sessions and business matchmaking on putting AI to work.",
-    "firstSeen": "2026-12-16"
-  },
-  {
-    "id": "glue-ag-gplug-ki-app-workshop-bern-2027",
-    "title": "Workshop: Eine eigene gPlug App für die Vergütung 2027 bauen",
-    "date": "2027-01-14",
-    "endDate": "2027-01-14",
-    "time": "17:00–20:00",
-    "city": "Bern",
-    "venue": "Glue AG, Schwarztorstrasse 31",
-    "format": "Workshop",
-    "topics": [
-      "AI coding agents",
-      "Applied AI",
-      "Energy data"
-    ],
-    "organiser": "Glue AG",
-    "cost": "CHF 90",
-    "url": "https://eventfrog.ch/de/p/wissenschaft-technik/digitalisierung-ki/workshop-eine-eigene-gplug-app-fuer-die-verguetung-2027-bauen-bern-7530681238195075016.html",
-    "source": "eventfrog.ch",
-    "blurb": "Three-hour hands-on evening in Bern where participants use an AI coding agent to build a small app that pulls Swiss spot-market prices and smart-meter feed-in data and charts them.",
-    "firstSeen": "2026-12-16"
-  },
-  {
-    "id": "ai-outlook-2027-new-year-apero-zurich",
-    "title": "AI Outlook 2027 & New Year Apéro",
-    "date": "2027-01-21",
-    "endDate": "2027-01-21",
-    "city": "Zurich",
-    "venue": "Josefstrasse 206",
-    "format": "Networking",
-    "topics": [
-      "AI strategy",
-      "Applied AI",
-      "Community"
-    ],
-    "organiser": "Kuble — House of Intelligence",
-    "cost": "Not listed (registration required)",
-    "url": "https://luma.com/v5qjmhwm",
-    "source": "luma.com",
-    "blurb": "A New Year gathering at Zurich’s House of Intelligence to look ahead at what AI is likely to bring in 2027, with room for one-to-one conversations and an apéro.",
-    "firstSeen": "2026-12-16"
-  },
-  {
-    "id": "claude-code-kurs-zurich-2027-01",
-    "title": "Claude Code Kurs Zürich — Claude von Anthropic",
-    "date": "2027-01-22",
-    "endDate": "2027-01-22",
-    "time": "08:30–12:30",
-    "city": "Zurich",
-    "venue": "FFHS Campus Gleisarena, Zollstrasse 17",
-    "format": "Workshop",
-    "topics": [
-      "AI coding agents",
-      "Applied AI",
-      "Productivity"
-    ],
-    "organiser": "Andreas Rupf (SPEKTRUM)",
-    "cost": "CHF 450",
-    "url": "https://luma.com/36whg032",
-    "source": "luma.com",
-    "blurb": "A four-hour German-language workshop for non-programmers in management and specialist roles: where Claude Chat, Claude Code and Cowork differ, and building a small working tool by describing it.",
-    "firstSeen": "2026-12-16"
-  },
-  {
-    "id": "basel-ai-festival-2027",
-    "title": "Basel AI Festival 2027",
-    "date": "2027-02-01",
-    "endDate": "2027-02-05",
-    "city": "Basel",
-    "venue": "Markthalle Basel, Helvetia Campus and other venues",
-    "format": "Conference",
-    "topics": [
-      "Applied AI",
-      "AI governance",
-      "Agentic AI",
-      "AI in life sciences"
-    ],
-    "organiser": "Basel AI Festival, powered by the Techlounges association",
-    "cost": "Not announced (tickets not yet on sale)",
-    "url": "https://baselaifestival.ch/",
-    "source": "baselaifestival.ch",
-    "blurb": "First edition of a five-day Basel festival of talks, workshops and a closing conference day on AI in life sciences, agentic AI and governance, built around the question of how AI systems can be tested and audited before people depend on them.",
-    "firstSeen": "2026-12-16"
-  },
-  {
-    "id": "aicd-geneva-2027",
-    "title": "AICD Genève 2027 — AI, Data, Agents & Cybersecurity",
-    "date": "2027-03-02",
-    "endDate": "2027-03-02",
-    "time": "08:30–18:00",
-    "city": "Geneva",
-    "format": "Conference",
-    "topics": [
-      "Data platforms",
-      "Data governance",
-      "AI agents",
-      "AI security"
-    ],
-    "organiser": "AI Community Days",
-    "cost": "CHF 129 (one-day pass)",
-    "url": "https://www.aicommunitydays.ai/events/geneva-2027",
-    "source": "aicommunitydays.ai",
-    "blurb": "A one-day community conference in Geneva with talks and hands-on workshops in English and French across four tracks: data platforms and governance for AI, AI agents at work, securing AI, and AI for cybersecurity.",
-    "firstSeen": "2026-12-16"
-  },
-  {
-    "id": "dream-machines-robot-learning-paper-club-agentic-robotics-2027",
-    "title": "Robot Learning Paper Club — The Agentic Robotics Edition",
-    "date": "2027-01-07",
-    "endDate": "2027-01-07",
-    "time": "19:00–21:30",
-    "city": "Zurich",
-    "format": "Meetup",
-    "topics": [
-      "Robotics",
-      "AI agents",
-      "AI research"
-    ],
-    "organiser": "Dream Machines",
-    "cost": "Free (registration subject to approval)",
-    "url": "https://luma.com/dream-im50",
-    "source": "luma.com",
-    "blurb": "Zurich robot-learning paper club on agentic robotics, with short talks from local researchers and five-minute slots for attendees to present recent papers on LLM and VLM agents that plan and call robot skills.",
-    "firstSeen": "2026-12-18"
-  },
-  {
-    "id": "zurich-applied-ai-club-january-meetup-2027",
-    "title": "Zürich Applied AI Club — January Meetup",
-    "date": "2027-01-14",
-    "endDate": "2027-01-14",
-    "time": "17:30–20:00",
-    "city": "Zurich",
-    "format": "Meetup",
-    "topics": [
-      "Applied AI",
-      "Machine learning",
-      "AI community"
-    ],
-    "organiser": "Zürich Applied AI Club",
-    "cost": "Free (registration required)",
-    "url": "https://www.meetup.com/zurich-ai-meetup/events/317858374/",
-    "source": "Meetup",
-    "blurb": "First meetup of the year for the Zürich Applied AI Club, opening with Philippe Bich of Huawei on fitting large models onto modest hardware; the rest of the agenda and the venue are still to be announced.",
-    "firstSeen": "2026-12-18"
-  },
-  {
-    "id": "ml-ai-meetup-bern-ipt-january-2027",
-    "title": "ML & AI Meetup Bern at ipt",
-    "date": "2027-01-14",
-    "endDate": "2027-01-14",
-    "time": "17:45–19:45",
-    "city": "Bern",
-    "venue": "ipt – Innovation Process Technology AG, Marktgasse 28",
-    "format": "Meetup",
-    "topics": [
-      "Data platforms",
-      "Data lineage",
-      "AI agents",
-      "Applied AI"
-    ],
-    "organiser": "Machine Learning & Artificial Intelligence Meetup Bern",
-    "cost": "Free (registration required)",
-    "url": "https://www.meetup.com/machine-learning-artificial-intelligence-meetup-bern/events/317828283/",
-    "source": "Meetup",
-    "blurb": "Two German-language talks followed by an apéro: SWICA and ipt on why trust in AI starts with versioned data interfaces and lineage, and ipt on how it decides whether a coding agent is really finished.",
-    "firstSeen": "2026-12-18"
-  },
-  {
-    "id": "producttank-geneva-ai-native-product-work-2027",
-    "title": "AI-native product work, with Curtis Barker",
-    "date": "2027-01-14",
-    "endDate": "2027-01-14",
-    "time": "18:30–20:00",
-    "city": "Carouge (Geneva)",
-    "venue": "Labster.io, Place de l’Octroi 5",
-    "format": "Meetup",
-    "topics": [
-      "Applied AI",
-      "Product management",
-      "AI adoption"
-    ],
-    "organiser": "ProductTank Geneva (Mind the Product)",
-    "cost": "Free (registration required)",
-    "url": "https://www.meetup.com/producttank-geneva/events/317834092/",
-    "source": "Meetup",
-    "blurb": "Product leader Curtis Barker walks through a case study of building with AI: what got faster, the quality and review problems that followed, and how the team changed the way it works. No AI background needed.",
-    "firstSeen": "2026-12-18"
-  },
-  {
-    "id": "dream-machines-robotics-garage-night-2-2027",
-    "title": "Robotics Garage Night Vol. 2",
-    "date": "2027-01-15",
-    "endDate": "2027-01-15",
-    "time": "19:00–21:30",
-    "city": "Zurich",
-    "format": "Meetup",
-    "topics": [
-      "Robotics",
-      "Physical AI",
-      "AI community"
-    ],
-    "organiser": "Dream Machines",
-    "cost": "Free (registration subject to approval)",
-    "url": "https://luma.com/dream-qwcl",
-    "source": "luma.com",
-    "blurb": "Informal Zurich show-and-tell for robotics projects — finished, half-finished or broken — with short demos, honest post-mortems on what did not work, and pasta and beer afterwards.",
-    "firstSeen": "2026-12-18"
-  },
-  {
-    "id": "davos-women-in-ai-finance-2027",
-    "title": "Davos Women in AI & Finance 2027",
-    "date": "2027-01-19",
-    "endDate": "2027-01-19",
-    "time": "11:30–14:30",
-    "city": "Davos",
-    "venue": "Sessions Restaurant, Hard Rock Hotel Davos, Tobelmühlestrasse 2",
-    "format": "Networking",
-    "topics": [
-      "Applied AI",
-      "Finance",
-      "AI community"
-    ],
-    "organiser": "Fea Money",
-    "cost": "CHF 180",
-    "url": "https://www.eventbrite.com/e/davos-women-in-ai-finance-2027-fine-dining-meaningful-conversations-tickets-2004764579825",
-    "source": "eventbrite.com",
-    "blurb": "A curated networking lunch during World Economic Forum week bringing together 30 women founders, investors and executives working in AI and finance.",
-    "firstSeen": "2026-12-18"
-  },
-  {
-    "id": "rust-zurisee-rust-and-robotics-2027",
-    "title": "Rust and Robotics",
-    "date": "2027-01-19",
-    "endDate": "2027-01-19",
-    "time": "18:30–21:30",
-    "city": "Zurich",
-    "venue": "ETH Zürich, HG E1.2, Rämistrasse 101",
-    "format": "Meetup",
-    "topics": [
-      "Robotics",
-      "Rust",
-      "Software engineering"
-    ],
-    "organiser": "Rust Zürisee",
-    "cost": "Free (registration required)",
-    "url": "https://www.meetup.com/rust-zurich/events/317759155/",
-    "source": "Meetup",
-    "blurb": "Four talks on Rust in robotics at ETH Zürich, with engineers from Gravis Robotics, Loki Robotics and Black Forest Labs Robotics plus a session on the inverse kinematics of robotic arms.",
-    "firstSeen": "2026-12-18"
-  },
-  {
-    "id": "mindstone-zurich-ai-meetup-january-2027",
-    "title": "Mindstone Zurich January AI Meetup",
-    "date": "2027-01-20",
-    "endDate": "2027-01-20",
-    "time": "18:00–21:00",
-    "city": "Zurich",
-    "venue": "Unit8, Beethovenstrasse 49 (entrance on Gartenstrasse)",
-    "format": "Meetup",
-    "topics": [
-      "Applied AI",
-      "Generative AI",
-      "AI community"
-    ],
-    "organiser": "Mindstone",
-    "cost": "Not listed (registration required)",
-    "url": "https://www.meetup.com/mindstone-zurich-ai-meetup/events/317848640/",
-    "source": "Meetup",
-    "blurb": "Monthly Zurich AI meetup with three talks — a technical demo of building a product with LLMs, a practical guide to AI for productivity, and a wider look at what AI is doing to work and society — then pizza and networking.",
-    "firstSeen": "2026-12-18"
-  },
-  {
-    "id": "claude-for-marketing-zurich-2027",
-    "title": "Claude for Marketing Zurich — From Founder to Team Level",
-    "date": "2027-01-26",
-    "endDate": "2027-01-26",
-    "time": "18:00–21:00",
-    "city": "Zurich",
-    "format": "Meetup",
-    "topics": [
-      "Applied AI",
-      "Generative AI",
-      "Marketing"
-    ],
-    "organiser": "Claude Community Events (Claude Community Ambassadors, supported by Anthropic)",
-    "cost": "Free (registration subject to approval)",
-    "url": "https://luma.com/claude4marketing",
-    "source": "luma.com",
-    "blurb": "The first Claude for Marketing meetup in Zurich, with practitioner talks from Geistzeit/NativeAI on a founder’s go-to-market system, addvanto on an organisation-wide team setup, and Breitling on how a luxury brand’s commercial department uses Claude.",
-    "firstSeen": "2026-12-18"
-  },
-  {
-    "id": "m365-community-switzerland-january-2027",
-    "title": "M365 Community Switzerland 01/2027",
-    "date": "2027-01-28",
-    "endDate": "2027-01-28",
-    "time": "17:00–20:00",
-    "city": "Zurich",
-    "venue": "isolutions AG, The Circle 38 (hybrid, also on Teams)",
-    "format": "Meetup",
-    "topics": [
-      "Microsoft Copilot",
-      "Microsoft ecosystem",
-      "AI adoption"
-    ],
-    "organiser": "Microsoft 365 Community Schweiz",
-    "cost": "Not listed (registration required)",
-    "url": "https://www.meetup.com/m365switzerland/events/317861521/",
-    "source": "Meetup",
-    "blurb": "German-language hybrid community evening at The Circle: one session on moving from simply using Copilot to sustained adoption and real value, and one on Entra Conditional Access in banking, insurance and public administration.",
-    "firstSeen": "2026-12-18"
-  },
-  {
-    "id": "digital-ai-community-ai-breakfast-57-lucerne-2027",
-    "title": "AI Breakfast #57 — Wo lohnt sich KI im eigenen Betrieb?",
-    "date": "2027-01-29",
-    "endDate": "2027-01-29",
-    "time": "07:30–09:00",
-    "city": "Lucerne",
-    "venue": "University of Lucerne, Frohburgstrasse 3",
-    "format": "Meetup",
-    "topics": [
-      "Applied AI",
-      "SMEs",
-      "AI adoption"
-    ],
-    "organiser": "Digital & AI Community",
-    "cost": "Free (registration required)",
-    "url": "https://luma.com/k7mkq38o",
-    "source": "ai-community.ch",
-    "blurb": "German-language breakfast session in which Yves Zumbühl of botts.ai shows a simple way to work out where AI pays off in a business, using a case study from a Baar SME and a questionnaire attendees can take back to their team.",
-    "firstSeen": "2026-12-18"
-  },
-  {
-    "id": "netapp-insight-zurich-2027",
-    "title": "NetApp INSIGHT Zürich 2027",
-    "date": "2027-02-02",
-    "endDate": "2027-02-02",
-    "time": "From 08:00",
-    "city": "Zurich",
-    "venue": "SIX Convention Point, Pfingstweidstrasse 110",
-    "format": "Conference",
-    "topics": [
-      "Data infrastructure",
-      "Enterprise AI",
-      "Cloud"
-    ],
-    "organiser": "NetApp Switzerland GmbH",
-    "cost": "Not listed (registration required)",
-    "url": "https://www.netapp.com/insight/zurich/",
-    "source": "netapp.com",
-    "blurb": "Swiss edition of NetApp’s INSIGHT conference, a day on intelligent data infrastructure for AI with sessions and hands-on demos covering data management, cloud integration and AI-driven analytics.",
-    "firstSeen": "2026-12-18"
-  },
-  {
-    "id": "sfta-ai-teammates-for-finance-zurich-2027",
-    "title": "AI Teammates for Finance",
-    "date": "2027-03-02",
-    "endDate": "2027-03-02",
-    "time": "18:00–20:30",
-    "city": "Zurich",
-    "venue": "Spaces Bleicherweg, Bleicherweg 10",
-    "format": "Meetup",
-    "topics": [
-      "AI agents",
-      "Applied AI",
-      "Finance"
-    ],
-    "organiser": "Swiss Finance+Technology Association, with Unique AI",
-    "cost": "Free (registration required)",
-    "url": "https://luma.com/51ho7j4x",
-    "source": "luma.com",
-    "blurb": "An SFTA evening on AI “teammates” that work with a bank’s own data and take on tasks alongside staff in client advisory and compliance, with a client case study, a moderated panel and networking drinks.",
-    "firstSeen": "2026-12-18"
-  },
-  {
-    "id": "physical-ai-pitch-networking-day-zurich-2027",
-    "title": "Physical AI Pitch & Networking Day",
-    "date": "2027-03-05",
-    "endDate": "2027-03-05",
-    "time": "16:00–19:00",
-    "city": "Zurich",
-    "venue": "Amazon Web Services ZRH15, Mythenquai 10",
-    "format": "Networking",
-    "topics": [
-      "Physical AI",
-      "Robotics",
-      "Startups"
-    ],
-    "organiser": "AWS Startups with Emerald Technology Ventures",
-    "cost": "Free (registration subject to approval)",
-    "url": "https://luma.com/bdpsm2z5",
-    "source": "luma.com",
-    "blurb": "Five Swiss physical-AI teams from the Zurich Physical AI Incubator pitch their products after three days of coaching, followed by an apéro with the runner-up teams, investors and corporate robotics buyers.",
-    "firstSeen": "2026-12-18"
-  },
-  {
-    "id": "gdg-cloud-zurich-tech-talks-41-2027",
-    "title": "GDG Cloud Zürich: Tech Talks #41",
-    "date": "2027-01-21",
-    "endDate": "2027-01-21",
-    "time": "17:25–21:00",
-    "city": "Zurich",
-    "venue": "Google Switzerland, Zürich (address shared after registration)",
-    "format": "Meetup",
-    "topics": [
-      "Google Cloud",
-      "Applied AI",
-      "Cloud platforms"
-    ],
-    "organiser": "GDG Cloud Zürich",
-    "cost": "Free (registration subject to host approval)",
-    "url": "https://luma.com/stizfq2x",
-    "source": "luma.com",
-    "blurb": "Evening of technical talks on Google Cloud and Google DeepMind technologies in Google’s largest Zurich auditorium, followed by networking, open to developers of any experience level.",
-    "firstSeen": "2026-12-20"
-  },
-  {
-    "id": "itu-t-fg-tida-second-meeting-geneva-2027",
-    "title": "ITU-T Focus Group on Trust and Identity for Humans and Agentic AI — 2nd meeting",
-    "date": "2027-01-26",
-    "endDate": "2027-01-27",
-    "city": "Geneva",
-    "venue": "ITU headquarters, Place des Nations",
-    "format": "Workshop",
-    "topics": [
-      "AI governance",
-      "Agentic AI",
-      "Standards",
-      "Digital identity"
-    ],
-    "organiser": "ITU-T (International Telecommunication Union)",
-    "cost": "Not listed (registration required)",
-    "url": "https://www.itu.int/en/ITU-T/focusgroups/tida/Pages/default.aspx",
-    "source": "gva-ai.ch",
-    "blurb": "Second working meeting of the ITU standards focus group on trust and identity for humans and agentic AI, held at ITU headquarters in Geneva with on-site and remote participation; registration is required and written contributions are due by 19 January.",
-    "firstSeen": "2026-12-20"
-  },
-  {
-    "id": "fer-geneve-construire-strategie-digitale-ia-2027",
-    "title": "Construire sa stratégie digitale avec l’IA",
-    "date": "2027-01-29",
-    "endDate": "2027-01-29",
-    "time": "09:00–17:00",
-    "city": "Plan-les-Ouates (Geneva)",
-    "venue": "Centre de formation FER Genève – SPARK, Chemin du Champ-des-Filles 4B",
-    "format": "Workshop",
-    "topics": [
-      "AI strategy",
-      "Applied AI",
-      "Digital communication"
-    ],
-    "organiser": "FER Genève",
-    "cost": "CHF 520 members / CHF 730 non-members",
-    "url": "https://www.formations.fer-ge.ch/construire-sa-strategie-digitale-avec-l-ia-2027",
-    "source": "formations.fer-ge.ch",
-    "blurb": "One-day French-language course on building a digital strategy around AI tools for content creation and automation, with case studies and hands-on work on participants’ own laptops.",
-    "firstSeen": "2026-12-20"
-  },
-  {
-    "id": "fer-geneve-deployer-strategie-digitale-ia-2027",
-    "title": "Déployer sa stratégie digitale avec l’IA",
-    "date": "2027-02-26",
-    "endDate": "2027-02-26",
-    "time": "09:00–17:00",
-    "city": "Plan-les-Ouates (Geneva)",
-    "venue": "Centre de formation FER Genève – SPARK, Chemin du Champ-des-Filles 4B",
-    "format": "Workshop",
-    "topics": [
-      "AI strategy",
-      "Applied AI",
-      "Digital communication"
-    ],
-    "organiser": "FER Genève",
-    "cost": "CHF 520 members / CHF 730 non-members",
-    "url": "https://www.formations.fer-ge.ch/deployer-sa-strategie-digitale-avec-l-ia-2027",
-    "source": "formations.fer-ge.ch",
-    "blurb": "One-day French-language course on putting a digital strategy into practice with AI — generating and refining content and measuring what the resulting campaigns actually achieve.",
-    "firstSeen": "2026-12-20"
-  },
-  {
-    "id": "fer-geneve-attirer-recruter-talents-digital-ia-session-1-2027",
-    "title": "Attirer et recruter les meilleurs talents grâce au digital et à l’IA — Session 1",
-    "date": "2027-03-03",
-    "endDate": "2027-03-10",
-    "time": "09:00–17:00",
-    "city": "Plan-les-Ouates (Geneva)",
-    "venue": "Centre de formation FER Genève – SPARK, Chemin du Champ-des-Filles 4B",
-    "format": "Workshop",
-    "topics": [
-      "Applied AI",
-      "Generative engine optimisation",
-      "HR"
-    ],
-    "organiser": "FER Genève",
-    "cost": "CHF 1,050 members / CHF 1,400 non-members",
-    "url": "https://www.formations.fer-ge.ch/attirer-et-recruter-les-meilleurs-talents-grace-au-digital-et-a-l-ia-session-1-2027",
-    "source": "formations.fer-ge.ch",
-    "blurb": "Two-day French-language seminar (3 and 10 March) on bringing AI into recruitment: AI-assisted sourcing, employer branding, visibility in generative AI search engines, job adverts and candidate communication.",
-    "firstSeen": "2026-12-20"
-  },
-  {
-    "id": "gdi-europaeischer-trendtag-2027",
-    "title": "23. Europäischer Trendtag — Who Holds the Switch?",
-    "date": "2027-03-10",
-    "endDate": "2027-03-10",
-    "time": "09:00–17:00",
-    "city": "Rüschlikon (Zurich)",
-    "venue": "GDI Gottlieb Duttweiler Institute, Langhaldenstrasse 21",
-    "format": "Conference",
-    "topics": [
-      "Technological sovereignty",
-      "AI strategy",
-      "Digital policy"
-    ],
-    "organiser": "GDI Gottlieb Duttweiler Institute",
-    "cost": "CHF 1,200 standard / CHF 960 early bird until 31 Dec 2026 / CHF 600 NPO / CHF 490 start-ups",
-    "url": "https://gdi.ch/events/konferenzen/23-europaeischer-trendtag",
-    "source": "netzwoche.ch",
-    "blurb": "GDI’s annual European Trend Day asks how much technological dependence Switzerland and Europe can live with, looking at AI, semiconductors and digital platforms from geopolitical, economic and democratic angles; German and English with simultaneous interpretation.",
-    "firstSeen": "2026-12-20"
-  },
-  {
-    "id": "schwyz-next-workshop-ki-power-user-april-2027",
-    "title": "Workshop: KI-Power-User — Von guten Prompts zur persönlichen Arbeitsweise",
-    "date": "2027-04-01",
-    "endDate": "2027-04-01",
-    "time": "09:00–16:00",
-    "city": "Pfäffikon SZ",
-    "venue": "Wunderraum AG, Churerstrasse 54",
-    "format": "Workshop",
-    "topics": [
-      "Prompting",
-      "Applied AI",
-      "Productivity"
-    ],
-    "organiser": "Schwyz Next",
-    "cost": "CHF 400 members / CHF 500 non-members",
-    "url": "https://schwyz-next.ch/events/workshop-ki-power-user-von-guten-prompts-zur-persoenlichen-arbeitsweise-2/",
-    "source": "ai-community.ch",
-    "blurb": "Hands-on German-language day for a group of five to ten on writing clear prompts, configuring ChatGPT or Claude, setting up structured projects and building simple skills; a paid subscription and a laptop are required.",
-    "firstSeen": "2026-12-20"
-  },
-  {
     "id": "fer-geneve-masterclass-ia-2027-session-4",
     "title": "AI Masterclass 2027 — Session 4",
     "date": "2027-04-13",
@@ -3945,6 +4512,68 @@
     "source": "formations.fer-ge.ch",
     "blurb": "Fourth of FER Genève’s free 2027 lunchtime masterclasses, on what Swiss data protection law, the AI Act and trade-secret rules mean for a company that uses AI.",
     "firstSeen": "2026-12-20"
+  },
+  {
+    "id": "heds-geneve-midi-recherche-cancer-sein-ia-2027",
+    "title": "Midi recherche & innovation santé — Détection du cancer du sein avec IRM ultra-rapide et IA",
+    "date": "2027-04-13",
+    "endDate": "2027-04-13",
+    "time": "12:10–13:15",
+    "city": "Geneva",
+    "venue": "HEdS-Genève, site de Champel, Avenue de Champel 47, salle 04",
+    "format": "Meetup",
+    "topics": [
+      "Applied AI",
+      "Medical imaging",
+      "Research"
+    ],
+    "organiser": "Haute école de santé Genève (HES-SO)",
+    "cost": "Free (open to all; bring your own lunch)",
+    "url": "https://www.hesge.ch/evenements/midi-recherche-innovation-sante-detection-du-cancer-du-sein-irm-ultra-rapide-ia",
+    "source": "gva-ai.ch",
+    "blurb": "Public French-language lunchtime talk by Belinda Lokaj on detecting breast cancer with ultra-fast MRI combined with artificial intelligence; bring your own lunch.",
+    "firstSeen": "2026-12-22"
+  },
+  {
+    "id": "devopsdays-zurich-2027-winterthur",
+    "title": "DevOpsDays Zurich 2027",
+    "date": "2027-04-14",
+    "endDate": "2027-04-15",
+    "city": "Winterthur",
+    "venue": "Alte Kaserne Winterthur, Technikumstrasse 8",
+    "format": "Conference",
+    "topics": [
+      "DevOps",
+      "Platform engineering",
+      "Cloud",
+      "Observability"
+    ],
+    "organiser": "DevOpsDays Zurich community",
+    "cost": "Not yet announced (registration opens later)",
+    "url": "https://devopsdays.org/events/2027-zurich/welcome/",
+    "source": "devopsdays.org",
+    "blurb": "Two days of talks and open spaces on DevOps, platform engineering and running software in production, held in Winterthur despite the Zurich name.",
+    "firstSeen": "2026-12-20"
+  },
+  {
+    "id": "future-symposium-2027-uetliberg-zurich",
+    "title": "Future Symposium 2027 — Where AI Meets Human Impact",
+    "date": "2027-04-15",
+    "endDate": "2027-04-16",
+    "city": "Zurich",
+    "venue": "Uto Kulm, Uetliberg",
+    "format": "Conference",
+    "topics": [
+      "AI strategy",
+      "Data leadership",
+      "Applied AI"
+    ],
+    "organiser": "Swiss Future Institute AG",
+    "cost": "From CHF 149 (two-day ticket; hotel package extra)",
+    "url": "https://eventfrog.ch/futuresymposium",
+    "source": "eventfrog.ch",
+    "blurb": "Two-day, one-night symposium on the Uetliberg above Zurich for board members, CEOs, family offices and entrepreneurs, with keynotes from industry leaders, interactive sessions and business matchmaking on putting AI to work.",
+    "firstSeen": "2026-12-16"
   },
   {
     "id": "fer-geneve-ia-service-rh-maitriser-prompt-session-1-2027",
@@ -3969,445 +4598,6 @@
     "firstSeen": "2026-12-20"
   },
   {
-    "id": "all-signals-green-ai-on-call-basel-2027",
-    "title": "All Signals Green: When AI Is on Call",
-    "date": "2027-01-26",
-    "endDate": "2027-01-26",
-    "time": "17:30–20:30",
-    "city": "Basel",
-    "format": "Meetup",
-    "topics": [
-      "Observability",
-      "AI agents",
-      "Applied AI",
-      "SRE"
-    ],
-    "organiser": "Swiss Digital Network with Grafana Labs, hosted by Machine Learning Architects Basel",
-    "cost": "Free (registration required)",
-    "url": "https://www.meetup.com/machine-learning-architects-basel/events/317871989/",
-    "source": "meetup.com",
-    "blurb": "An evening on what happened when AI moved into observability in 2026: a live demo of an assistant working from alert to root cause, then slide-free discussion tables on agents, cost and reliability, followed by an apéro.",
-    "firstSeen": "2026-12-20"
-  },
-  {
-    "id": "unige-creativity-in-the-age-of-ai-geneva-2027",
-    "title": "Creativity in the Age of AI: What Role for Humans, What Value for Their Work?",
-    "date": "2027-02-23",
-    "endDate": "2027-02-23",
-    "time": "18:30–20:00",
-    "city": "Geneva",
-    "venue": "University of Geneva, Uni Dufour, room U600, Rue Général-Dufour 24",
-    "format": "Networking",
-    "topics": [
-      "AI and law",
-      "Intellectual property",
-      "AI governance",
-      "Generative AI"
-    ],
-    "organiser": "Université de Genève",
-    "cost": "Free",
-    "url": "https://gva-ai.ch/evenements/creativity-in-the-age-of-ai-0223/",
-    "source": "gva-ai.ch",
-    "blurb": "Inaugural lecture by Prof. Yaniv Benhamou on who owns and who benefits from creative work in the age of generative AI, opened by a live music and image performance.",
-    "firstSeen": "2026-12-20"
-  },
-  {
-    "id": "digitalswitzerland-general-assembly-digital-shapers-2027-zurich",
-    "title": "General Assembly & Digital Shapers 2027",
-    "date": "2027-03-18",
-    "endDate": "2027-03-18",
-    "city": "Zurich",
-    "venue": "To be announced",
-    "format": "Networking",
-    "topics": [
-      "Digital transformation",
-      "AI strategy",
-      "Data leadership"
-    ],
-    "organiser": "digitalswitzerland",
-    "cost": "Not listed (venue and registration to be announced)",
-    "url": "https://www.digitalswitzerland.com/events",
-    "source": "digitalswitzerland.com",
-    "blurb": "digitalswitzerland's annual general assembly combined with the Digital Shapers evening, which names the hundred people judged to have moved Switzerland's digital and AI agenda furthest over the year.",
-    "firstSeen": "2026-12-20"
-  },
-  {
-    "id": "start-summit-2027-st-gallen",
-    "title": "START Summit 2027",
-    "date": "2027-03-18",
-    "endDate": "2027-03-19",
-    "city": "St. Gallen",
-    "venue": "Olma Messen St. Gallen, Splügenstrasse 12",
-    "format": "Conference",
-    "topics": [
-      "Applied AI",
-      "Deep tech",
-      "Startups",
-      "Robotics"
-    ],
-    "organiser": "START Global",
-    "cost": "CHF 129 (student) to CHF 749 (investor); Early Access prices until 14 January 2027",
-    "url": "https://www.startglobal.org/start-summit",
-    "source": "startglobal.org",
-    "blurb": "Two-day student-run technology and entrepreneurship conference at the Olma halls, with stages, workshops and a startup fair in which applied AI and deep tech dominate the programme; START Hack runs alongside it from 17 March.",
-    "firstSeen": "2026-12-20"
-  },
-  {
-    "id": "devopsdays-zurich-2027-winterthur",
-    "title": "DevOpsDays Zurich 2027",
-    "date": "2027-04-14",
-    "endDate": "2027-04-15",
-    "city": "Winterthur",
-    "venue": "Alte Kaserne Winterthur, Technikumstrasse 8",
-    "format": "Conference",
-    "topics": [
-      "DevOps",
-      "Platform engineering",
-      "Cloud",
-      "Observability"
-    ],
-    "organiser": "DevOpsDays Zurich community",
-    "cost": "Not yet announced (registration opens later)",
-    "url": "https://devopsdays.org/events/2027-zurich/welcome/",
-    "source": "devopsdays.org",
-    "blurb": "Two days of talks and open spaces on DevOps, platform engineering and running software in production, held in Winterthur despite the Zurich name.",
-    "firstSeen": "2026-12-20"
-  },
-  {
-    "id": "socraft-architecture-entreprise-ia-webinar-2027-01",
-    "title": "L'architecture d'entreprise : le socle pour moderniser le SI et déployer l'IA",
-    "date": "2027-01-12",
-    "endDate": "2027-01-12",
-    "time": "17:00–18:00",
-    "city": "Online (CH)",
-    "venue": "Online (link sent to registered attendees)",
-    "format": "Webinar",
-    "topics": [
-      "Enterprise architecture",
-      "AI strategy",
-      "Data platform"
-    ],
-    "organiser": "Les Renversés by socraft (Lausanne)",
-    "cost": "Free (registration required)",
-    "url": "https://www.meetup.com/les-renverses-by-socraft/events/317469653/",
-    "source": "meetup.com",
-    "blurb": "French-language webinar from the Lausanne consultancy socraft on using enterprise architecture as the foundation for modernising an information system and actually deploying AI on top of it, with Farhdine Boutzakhti and Tito Espinoza (socraft) and Sylvain Melchior (Boldo).",
-    "firstSeen": "2026-12-21"
-  },
-  {
-    "id": "ai-werkstatt-ai-design-system-zurich-2027-01",
-    "title": "Develop your AI Design System for faster content creation",
-    "date": "2027-01-13",
-    "endDate": "2027-01-13",
-    "time": "18:00–21:00",
-    "city": "Zurich",
-    "venue": "Zurich (address shared after registration)",
-    "format": "Workshop",
-    "topics": [
-      "Applied AI",
-      "Generative AI",
-      "Content workflows"
-    ],
-    "organiser": "AI Werkstatt",
-    "cost": "CHF 129",
-    "url": "https://luma.com/q1fu1wm8",
-    "source": "luma.com",
-    "blurb": "Hands-on evening workshop on building a reusable brand library — colours, fonts, visual style, tone of voice and messaging — that an AI tool can work from, and turning it into repeatable AI skills for newsletters, social posts and presentations. No coding or design background needed.",
-    "firstSeen": "2026-12-21"
-  },
-  {
-    "id": "ai-werkstatt-first-app-lovable-zurich-2027-01",
-    "title": "Build your first app with Lovable",
-    "date": "2027-01-27",
-    "endDate": "2027-01-27",
-    "time": "18:00–21:00",
-    "city": "Zurich",
-    "venue": "Zurich (address shared after registration)",
-    "format": "Workshop",
-    "topics": [
-      "Vibe coding",
-      "Applied AI",
-      "No-code"
-    ],
-    "organiser": "AI Werkstatt",
-    "cost": "CHF 29",
-    "url": "https://luma.com/pqlak5mp",
-    "source": "luma.com",
-    "blurb": "Not-for-profit community build night for people with little or no technical background: a short introduction to vibe coding, then building a first web app with Lovable step by step, with optional show-and-tell at the end. Supported by Lovable, which provides free build credits.",
-    "firstSeen": "2026-12-21"
-  },
-  {
-    "id": "artefact-post-davos-ai-debrief-zurich-2027",
-    "title": "Where AI takes Swiss Companies in 2027 — Post-Davos AI Debrief",
-    "date": "2027-01-27",
-    "endDate": "2027-01-27",
-    "time": "16:00–18:30",
-    "city": "Zurich",
-    "venue": "Zurich Altstadt (address shared with approved guests)",
-    "format": "Networking",
-    "topics": [
-      "AI strategy",
-      "Data strategy",
-      "AI governance"
-    ],
-    "organiser": "Artefact Switzerland",
-    "cost": "Free (request to join, host approval required)",
-    "url": "https://luma.com/kfbej7fp",
-    "source": "luma.com",
-    "blurb": "Closed round table for 16 executives from Swiss companies, held under the Chatham House rule five days after Davos closes: a debrief of the AI discussions there, then three working tracks on technology and data, business and ROI, and regulation and risk, followed by an apéro.",
-    "firstSeen": "2026-12-21"
-  },
-  {
-    "id": "zhaw-ki-im-produktmanagement-zurich-2027-01",
-    "title": "Weiterbildungskurs Künstliche Intelligenz im Produktmanagement",
-    "date": "2027-01-28",
-    "endDate": "2027-01-29",
-    "time": "08:30–17:00",
-    "city": "Zurich",
-    "venue": "Pädagogische Hochschule Zürich, Lagerstrasse 2",
-    "format": "Workshop",
-    "topics": [
-      "Applied AI",
-      "Generative AI",
-      "Product management"
-    ],
-    "organiser": "ZHAW School of Management and Law (Institute of Wealth & Asset Management)",
-    "cost": "CHF 1,300",
-    "url": "https://www.zhaw.ch/de/sml/institute-zentren/iwa/weiterbildung/weiterbildungskurs-zur-kuenstlichen-intelligenz-im-produktmanagement",
-    "source": "zhaw.ch",
-    "blurb": "Two-day German-language course, capped at 20 people, on how AI changes the product manager role: the groundwork from machine learning to generative AI and retrieval-augmented generation, the ethical questions, and hands-on generative AI workflows across the product lifecycle.",
-    "firstSeen": "2026-12-21"
-  },
-  {
-    "id": "ai-agents-for-science-zurich-january-2027",
-    "title": "AI Agents for Science Zurich",
-    "date": "2027-01-28",
-    "endDate": "2027-01-28",
-    "time": "18:00–20:00",
-    "city": "Zurich",
-    "venue": "ETH Zurich",
-    "format": "Meetup",
-    "topics": [
-      "AI agents",
-      "AI for science",
-      "AI research"
-    ],
-    "organiser": "AI Agents for Science Zurich",
-    "cost": "Free (registration subject to approval)",
-    "url": "https://luma.com/4jobc0ey",
-    "source": "luma.com",
-    "blurb": "January edition of the monthly, slide-free demo night at ETH Zurich: five-minute live demos of AI agents running simulations, analysing data, searching literature, writing and testing code or proving lemmas in real research, plus breakout demo tables.",
-    "firstSeen": "2026-12-21"
-  },
-  {
-    "id": "ai-werkstatt-ai-agent-news-briefs-thalwil-2027-02",
-    "title": "Build your own AI agent for news briefs and routine tasks",
-    "date": "2027-02-10",
-    "endDate": "2027-02-10",
-    "time": "18:00–21:00",
-    "city": "Thalwil (Zurich)",
-    "venue": "Thalwil (address shared after registration)",
-    "format": "Workshop",
-    "topics": [
-      "AI agents",
-      "Applied AI",
-      "Automation"
-    ],
-    "organiser": "AI Werkstatt",
-    "cost": "CHF 129",
-    "url": "https://luma.com/oq49sd2c",
-    "source": "luma.com",
-    "blurb": "Hands-on evening workshop building an AI agent that assembles a daily news brief from topics and sources you choose, then applying the same pattern to a recurring task from your own work — and looking at where agents still need checking. No coding needed.",
-    "firstSeen": "2026-12-21"
-  },
-  {
-    "id": "ai-werkstatt-first-web-application-thalwil-2027-03",
-    "title": "Develop your first web application with AI",
-    "date": "2027-03-17",
-    "endDate": "2027-03-17",
-    "time": "18:00–21:00",
-    "city": "Thalwil (Zurich)",
-    "venue": "Thalwil (address shared after registration)",
-    "format": "Workshop",
-    "topics": [
-      "Vibe coding",
-      "Applied AI",
-      "No-code"
-    ],
-    "organiser": "AI Werkstatt",
-    "cost": "CHF 129",
-    "url": "https://luma.com/okjgw4ff",
-    "source": "luma.com",
-    "blurb": "Hands-on evening workshop on turning an idea into a working web application without writing code: what vibe coding is, how to brief an AI tool in your own words, and building, testing and improving a first version with help on hand.",
-    "firstSeen": "2026-12-21"
-  },
-  {
-    "id": "trustworthy-ai-circle-swiss-ai-dialogue-zurich-2027",
-    "title": "From survey to conversation: the Swiss AI Dialogue in the room",
-    "date": "2027-01-12",
-    "endDate": "2027-01-12",
-    "time": "18:00–20:30",
-    "city": "Zurich",
-    "venue": "Lagerstrasse 45, room ZL E0.05",
-    "format": "Meetup",
-    "topics": [
-      "AI governance",
-      "Sovereign AI",
-      "AI policy"
-    ],
-    "organiser": "Trustworthy AI Circle (Responsible AI Innovation Group, ZHAW), with Public AI Switzerland",
-    "cost": "Free (registration required)",
-    "url": "https://luma.com/3rh6a6ug",
-    "source": "luma.com",
-    "blurb": "Evening session where participants take the Swiss National AI Dialogue survey themselves with the Public AI Switzerland team, then discuss what human control over AI agents means, what sovereign AI looks like in practice and how public preferences can be turned into model behaviour.",
-    "firstSeen": "2026-12-22"
-  },
-  {
-    "id": "meet-and-learn-context-engineering-databricks-eraneos-zurich-2027",
-    "title": "Meet & Learn: Context Engineering with Databricks & Eraneos",
-    "date": "2027-01-13",
-    "endDate": "2027-01-13",
-    "time": "17:00–19:00",
-    "city": "Zurich",
-    "venue": "Headsquarter – The Historic, Uraniastrasse 31",
-    "format": "Meetup",
-    "topics": [
-      "Databricks",
-      "Context engineering",
-      "AI agents"
-    ],
-    "organiser": "Databricks and Eraneos",
-    "cost": "Free (registration subject to approval)",
-    "url": "https://luma.com/94th9t4p",
-    "source": "luma.com",
-    "blurb": "Interactive session on giving AI agents the business knowledge, enterprise data and technical context they need to work well, with a Q&A with Databricks specialists and preparation support for the Databricks Certified Context Engineer Associate exam.",
-    "firstSeen": "2026-12-22"
-  },
-  {
-    "id": "barcamp-zurich-1-2027",
-    "title": "Barcamp Zürich #1",
-    "date": "2027-01-14",
-    "endDate": "2027-01-14",
-    "time": "18:00–22:00",
-    "city": "Zurich",
-    "venue": "Livingdocs AG, Tellstrasse 31",
-    "format": "Meetup",
-    "topics": [
-      "Applied AI",
-      "Software engineering",
-      "Unconference"
-    ],
-    "organiser": "Barcamp Zürich",
-    "cost": "Not listed",
-    "url": "https://www.meetup.com/barcamp-zurich/events/317907643/",
-    "source": "meetup.com",
-    "blurb": "First gathering of a new Zürich unconference on AI, software development and new technology: bring a topic you are curious about or a project to share, and help shape how future Barcamp Zürich evenings run.",
-    "firstSeen": "2026-12-22"
-  },
-  {
-    "id": "digital-ai-community-ai-breakfast-58-lucerne-2027",
-    "title": "AI Breakfast #58 — KI-Agenten in der Fertigung",
-    "date": "2027-02-26",
-    "endDate": "2027-02-26",
-    "time": "07:30–09:00",
-    "city": "Lucerne",
-    "venue": "University of Lucerne, Frohburgstrasse 3",
-    "format": "Meetup",
-    "topics": [
-      "Applied AI",
-      "AI agents",
-      "Manufacturing"
-    ],
-    "organiser": "Digital & AI Community",
-    "cost": "Free (registration required)",
-    "url": "https://luma.com/him8ttv9",
-    "source": "ai-community.ch",
-    "blurb": "German-language breakfast session in which Chris Ryan, founder and CEO of iosys, uses SME examples to show what AI agents can already do in manufacturing, where their limits are and which tasks can be delegated, closing with advice on getting started.",
-    "firstSeen": "2026-12-22"
-  },
-  {
-    "id": "digital-ai-community-ai-breakfast-59-lucerne-2027",
-    "title": "AI Breakfast #59 — KI, Urheberrecht und Markenrecht",
-    "date": "2027-03-19",
-    "endDate": "2027-03-19",
-    "time": "07:30–09:00",
-    "city": "Lucerne",
-    "venue": "University of Lucerne, Frohburgstrasse 3",
-    "format": "Meetup",
-    "topics": [
-      "Applied AI",
-      "AI governance",
-      "Copyright"
-    ],
-    "organiser": "Digital & AI Community",
-    "cost": "Free (registration required)",
-    "url": "https://luma.com/7djx5hlo",
-    "source": "ai-community.ch",
-    "blurb": "German-language breakfast session where Joëlle Rossé of About Digital recounts how AI in a creative campaign nearly caused a copyright breach, and patent attorney Ellen Zander explains what to watch for in copyright and trademark law when using AI-generated images.",
-    "firstSeen": "2026-12-22"
-  },
-  {
-    "id": "open-farming-hackdays-2027-graenichen",
-    "title": "Open Farming Hackdays 2027",
-    "date": "2027-03-05",
-    "endDate": "2027-03-06",
-    "city": "Gränichen (Aargau)",
-    "venue": "Landwirtschaftliches Zentrum Liebegg, Liebegg 1",
-    "format": "Workshop",
-    "topics": [
-      "Hackathon",
-      "Open data",
-      "Agriculture data"
-    ],
-    "organiser": "Landwirtschaftliches Zentrum Liebegg and Hightech Zentrum Aargau",
-    "cost": "Free (meals and accommodation included)",
-    "url": "https://www.farming-hackdays.ch/",
-    "source": "farming-hackdays.ch",
-    "blurb": "Two-day German-language hackathon for agriculture and food in which interdisciplinary teams of farmers, developers, designers and researchers work on real data challenges, with datasets, tools and mentoring provided; no project idea of your own is needed.",
-    "firstSeen": "2026-12-22"
-  },
-  {
-    "id": "swiss-testing-day-2027-zurich",
-    "title": "Swiss Testing Day 2027 — Proof, not Promises",
-    "date": "2027-04-08",
-    "endDate": "2027-04-08",
-    "city": "Zurich",
-    "venue": "StageOne Event & Convention Hall, Elias-Canetti-Strasse 146",
-    "format": "Conference",
-    "topics": [
-      "Software testing",
-      "Test automation",
-      "AI in QA"
-    ],
-    "organiser": "Swiss Testing Day conference board",
-    "cost": "Not listed",
-    "url": "https://www.swisstestingday.ch/",
-    "source": "sessionize.com",
-    "blurb": "Twentieth-anniversary edition of Switzerland's one-day conference for testers, test managers and automation engineers, with talks on testing AI systems, testing with AI, test strategy and measurable impact.",
-    "firstSeen": "2026-12-22"
-  },
-  {
-    "id": "heds-geneve-midi-recherche-cancer-sein-ia-2027",
-    "title": "Midi recherche & innovation santé — Détection du cancer du sein avec IRM ultra-rapide et IA",
-    "date": "2027-04-13",
-    "endDate": "2027-04-13",
-    "time": "12:10–13:15",
-    "city": "Geneva",
-    "venue": "HEdS-Genève, site de Champel, Avenue de Champel 47, salle 04",
-    "format": "Meetup",
-    "topics": [
-      "Applied AI",
-      "Medical imaging",
-      "Research"
-    ],
-    "organiser": "Haute école de santé Genève (HES-SO)",
-    "cost": "Free (open to all; bring your own lunch)",
-    "url": "https://www.hesge.ch/evenements/midi-recherche-innovation-sante-detection-du-cancer-du-sein-irm-ultra-rapide-ia",
-    "source": "gva-ai.ch",
-    "blurb": "Public French-language lunchtime talk by Belinda Lokaj on detecting breast cancer with ultra-fast MRI combined with artificial intelligence; bring your own lunch.",
-    "firstSeen": "2026-12-22"
-  },
-  {
     "id": "sport-meets-diplomacy-ai-cybersecurity-geneva-2027",
     "title": "Sport Meets Diplomacy: AI, Cybersecurity & the Future of Global Sport",
     "date": "2027-04-20",
@@ -4425,6 +4615,27 @@
     "source": "sportsdiplomacy.ch",
     "blurb": "Public Geneva discussion on responsible AI, cybersecurity, athlete data protection and the future of international sport governance, part of the Road to Geneva AI Summit 2027 programme.",
     "firstSeen": "2026-12-22"
+  },
+  {
+    "id": "ai-stammtisch-basel-april-2027",
+    "title": "AI-Stammtisch Basel: Input und Diskussion am Abend",
+    "date": "2027-04-20",
+    "endDate": "2027-04-20",
+    "time": "17:30–20:00",
+    "city": "Basel",
+    "venue": "iRIX Software Engineering AG, Gundeldinger Feld, Bau 5, Dornacherstrasse 192",
+    "format": "Meetup",
+    "topics": [
+      "Applied AI",
+      "AI community",
+      "Generative AI"
+    ],
+    "organiser": "AI@iRIX",
+    "cost": "Free",
+    "url": "https://www.meetup.com/basel-ai-stammtisch/events/317256285/",
+    "source": "Meetup",
+    "blurb": "Monthly Basel AI round table open to all levels: a guest or iRIX talk to start, then open discussion — bring your own questions — with drinks and snacks, in German and English.",
+    "firstSeen": "2026-12-24"
   },
   {
     "id": "ai-in-marketing-konferenz-2027-zurich",
@@ -4448,89 +4659,25 @@
     "firstSeen": "2026-12-22"
   },
   {
-    "id": "svit-zurich-ki-unternehmen-cybersecurity-2027",
-    "title": "Seminar: Künstliche Intelligenz im Unternehmen und Cybersecurity ist Führungsangelegenheit",
-    "date": "2027-01-26",
-    "endDate": "2027-01-26",
-    "time": "11:00–13:30",
-    "city": "Zurich",
-    "venue": "BDO AG, Schiffbaustrasse 2",
-    "format": "Workshop",
+    "id": "ai-sports-forum-2027-bern",
+    "title": "AI Sports Forum 2027",
+    "date": "2027-04-21",
+    "endDate": "2027-04-22",
+    "time": "13:00 (day 1) / 08:15 (day 2)",
+    "city": "Bern",
+    "venue": "Stadion Wankdorf, Papiermühlestrasse 71",
+    "format": "Conference",
     "topics": [
-      "AI governance",
-      "Cybersecurity",
-      "Data leadership"
-    ],
-    "organiser": "SVIT Zürich",
-    "cost": "Free for SVIT Zürich members / CHF 150 plus VAT for others",
-    "url": "https://www.svit.ch/de/svit-zuerich/event/seminar-kuenstliche-intelligenz-ki-im-unternehmen-und-cybersecurity-ist",
-    "source": "svit.ch",
-    "blurb": "Lunchtime seminar with Nicolas Germiquet of BDO in two parts: setting up AI governance in a company, with a checklist of what to review, and cybersecurity as a leadership responsibility, covering personal liability, cyber maturity assessments and ten questions every executive should ask.",
-    "firstSeen": "2026-12-23"
-  },
-  {
-    "id": "aws-swiss-user-group-geneva-reinvent-recap-romandie-part-2-2027",
-    "title": "Romandie Part II — AWS re:Invent re:Cap 2026",
-    "date": "2027-01-28",
-    "endDate": "2027-01-28",
-    "time": "17:30–20:30",
-    "city": "Petit-Lancy (Geneva)",
-    "venue": "Qim info Genève, Route de Chancy 59, Bâtiment B, 3rd floor",
-    "format": "Meetup",
-    "topics": [
-      "Cloud",
-      "AWS",
       "Applied AI",
-      "Data platforms"
+      "Sports analytics",
+      "Data science"
     ],
-    "organiser": "AWS Swiss User Group – Geneva",
-    "cost": "Free",
-    "url": "https://www.meetup.com/aws-swiss-user-group-geneva/events/317920665/",
-    "source": "meetup.com",
-    "blurb": "Second Romandie recap of AWS re:Invent, going deeper than the December Lausanne session into the announcements that matter most for building data and AI workloads on AWS.",
-    "firstSeen": "2026-12-23"
-  },
-  {
-    "id": "orange-business-agentic-ai-cut-through-the-noise-geneva-2027",
-    "title": "Agentic AI: Cut through the Noise — Geneva",
-    "date": "2027-02-12",
-    "endDate": "2027-02-12",
-    "city": "Geneva",
-    "venue": "Impact Hub Geneva, Rue Fendt 1",
-    "format": "Meetup",
-    "topics": [
-      "Agentic AI",
-      "AI governance",
-      "Enterprise AI",
-      "Data platforms"
-    ],
-    "organiser": "Orange Business",
-    "cost": "Free (registration reviewed by the organiser)",
-    "url": "https://www.orange-business.com/ch-fr/actualites-evenements/evenements/agentic-ai-event-geneva",
-    "source": "orange-business.com",
-    "blurb": "Session on five field lessons from real agentic AI roll-outs — when to pick agents over workflows, how to get out of proof-of-concept purgatory and why governance cannot wait — with Orange Business data and AI leads and a Swiss insurer explaining how it builds and runs its own AI agents.",
-    "firstSeen": "2026-12-23"
-  },
-  {
-    "id": "orange-business-agentic-ai-cut-through-the-noise-zurich-2027",
-    "title": "Agentic AI: Cut through the Noise — Zurich",
-    "date": "2027-03-25",
-    "endDate": "2027-03-25",
-    "city": "Zurich",
-    "venue": "The Artistic (ground floor), Stockerstrasse 33",
-    "format": "Meetup",
-    "topics": [
-      "Agentic AI",
-      "AI governance",
-      "Microsoft Fabric",
-      "Enterprise AI"
-    ],
-    "organiser": "Orange Business, with Microsoft and Snowflake",
-    "cost": "Free (registration reviewed by the organiser)",
-    "url": "https://www.orange-business.com/ch-de/einblicke/veranstaltungen/agentic-ai-event-zurich",
-    "source": "orange-business.com",
-    "blurb": "Zurich edition of the five field lessons on scaling agentic AI and staying in control, with speakers from Orange Business, Microsoft (Azure AI Foundry and Copilot Studio) and Snowflake, including how to modernise architecture and where Microsoft Fabric fits.",
-    "firstSeen": "2026-12-23"
+    "organiser": "Veanu, Newsroom Communication and Playmakers",
+    "cost": "CHF 490",
+    "url": "https://www.aisportsforum.com/",
+    "source": "ai-weeks.ch",
+    "blurb": "Two days at the Wankdorf stadium on AI in sport, with keynotes from Martin Rumo (FHNW), Jesse Davis (KU Leuven) and Diego Kuonen (Statoo Consulting / University of Geneva), club and federation case studies, and parallel streams on athlete performance and on business, data and markets.",
+    "firstSeen": "2026-12-24"
   },
   {
     "id": "fer-geneve-ia-performance-commerciale-session-1-2027",
