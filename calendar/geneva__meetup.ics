@@ -1,0 +1,142 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Swiss Data Events//Calendar feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Swiss Data Events – Geneva – Meetup
+X-WR-CALDESC:Upcoming AI and data events in Switzerland\, from swissdataeve
+ nts.ch
+X-WR-TIMEZONE:Europe/Zurich
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Zurich
+X-LIC-LOCATION:Europe/Zurich
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19810329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19961027T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:producttank-geneva-ai-native-product-work-2027@swissdataevents.ch
+DTSTAMP:20261226T113608Z
+DTSTART;TZID=Europe/Zurich:20270114T183000
+DTEND;TZID=Europe/Zurich:20270114T200000
+SUMMARY:AI-native product work\, with Curtis Barker
+LOCATION:Labster.io\, Place de l’Octroi 5\, Carouge (Geneva)
+DESCRIPTION:Product leader Curtis Barker walks through a case study of buil
+ ding with AI: what got faster\, the quality and review problems that follo
+ wed\, and how the team changed the way it works. No AI background needed.\
+ n\nOrganiser: ProductTank Geneva (Mind the Product)\n\nDetails and registr
+ ation: https://swissdataevents.ch/events/producttank-geneva-ai-native-prod
+ uct-work-2027/
+URL:https://swissdataevents.ch/events/producttank-geneva-ai-native-product-
+ work-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:databricks-user-group-suisse-romande-5-lancy-2027@swissdataevents.ch
+DTSTAMP:20261226T113608Z
+DTSTART;TZID=Europe/Zurich:20270121T180000
+DTEND;TZID=Europe/Zurich:20270121T210000
+SUMMARY:Databricks User Group Suisse Romande #5
+LOCATION:Talan Genève\, Bâtiment ALTO\, Esplanade de Pont-Rouge 9\, Lancy
+  (Geneva)
+DESCRIPTION:Fifth Romandie Databricks evening\, in French and pitch-free: t
+ hree breakout sessions on real project experience — cluster costs after 
+ a migration\, Unity Catalog and Delta Live Tables — then an apéro. Spea
+ kers still wanted.\n\nOrganiser: Databricks User Group Suisse Romande\n\nD
+ etails and registration: https://swissdataevents.ch/events/databricks-user
+ -group-suisse-romande-5-lancy-2027/
+URL:https://swissdataevents.ch/events/databricks-user-group-suisse-romande-
+ 5-lancy-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:swiss-ai-dialogue-02-geneva-2027@swissdataevents.ch
+DTSTAMP:20261226T113608Z
+DTSTART;TZID=Europe/Zurich:20270126T183000
+DTEND;TZID=Europe/Zurich:20270126T213000
+SUMMARY:Swiss AI Dialogue #02
+LOCATION:Impact Hub Geneva\, Rue Fendt 1
+DESCRIPTION:Second edition of a monthly Geneva forum for Swiss organisation
+  leaders\, policymakers and AI builders on how AI is adopted and governed 
+ in Switzerland\, with a Swiss AI project demo and a fireside chat with Her
+ vé Muyal of Outshift by Cisco.\n\nOrganiser: Swiss AI Dialogue (a Traidup
+ p series)\, hosted at Impact Hub Geneva\n\nDetails and registration: https
+ ://swissdataevents.ch/events/swiss-ai-dialogue-02-geneva-2027/
+URL:https://swissdataevents.ch/events/swiss-ai-dialogue-02-geneva-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-swiss-user-group-geneva-reinvent-recap-romandie-part-2-2027@swissda
+ taevents.ch
+DTSTAMP:20261226T113608Z
+DTSTART;TZID=Europe/Zurich:20270128T173000
+DTEND;TZID=Europe/Zurich:20270128T203000
+SUMMARY:Romandie Part II — AWS re:Invent re:Cap 2026
+LOCATION:Qim info Genève\, Route de Chancy 59\, Bâtiment B\, 3rd floor\, 
+ Petit-Lancy (Geneva)
+DESCRIPTION:Second Romandie recap of AWS re:Invent\, going deeper than the 
+ December Lausanne session into the announcements that matter most for buil
+ ding data and AI workloads on AWS.\n\nOrganiser: AWS Swiss User Group – 
+ Geneva\n\nDetails and registration: https://swissdataevents.ch/events/aws-
+ swiss-user-group-geneva-reinvent-recap-romandie-part-2-2027/
+URL:https://swissdataevents.ch/events/aws-swiss-user-group-geneva-reinvent-
+ recap-romandie-part-2-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:orange-business-agentic-ai-cut-through-the-noise-geneva-2027@swissdatae
+ vents.ch
+DTSTAMP:20261226T113608Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Agentic AI: Cut through the Noise — Geneva
+LOCATION:Impact Hub Geneva\, Rue Fendt 1
+DESCRIPTION:Session on five field lessons from real agentic AI roll-outs 
+ — when to pick agents over workflows\, how to get out of proof-of-concep
+ t purgatory and why governance cannot wait — with Orange Business data a
+ nd AI leads and a Swiss insurer explaining how it builds and runs its own 
+ AI agents.\n\nOrganiser: Orange Business\n\nDetails and registration: http
+ s://swissdataevents.ch/events/orange-business-agentic-ai-cut-through-the-n
+ oise-geneva-2027/
+URL:https://swissdataevents.ch/events/orange-business-agentic-ai-cut-throug
+ h-the-noise-geneva-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heds-geneve-midi-recherche-cancer-sein-ia-2027@swissdataevents.ch
+DTSTAMP:20261226T113608Z
+DTSTART;TZID=Europe/Zurich:20270413T121000
+DTEND;TZID=Europe/Zurich:20270413T131500
+SUMMARY:Midi recherche & innovation santé — Détection du cancer du sein
+  avec IRM ultra-rapide et IA
+LOCATION:HEdS-Genève\, site de Champel\, Avenue de Champel 47\, salle 04\,
+  Geneva
+DESCRIPTION:Public French-language lunchtime talk by Belinda Lokaj on detec
+ ting breast cancer with ultra-fast MRI combined with artificial intelligen
+ ce\; bring your own lunch.\n\nOrganiser: Haute école de santé Genève (H
+ ES-SO)\n\nDetails and registration: https://swissdataevents.ch/events/heds
+ -geneve-midi-recherche-cancer-sein-ia-2027/
+URL:https://swissdataevents.ch/events/heds-geneve-midi-recherche-cancer-sei
+ n-ia-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

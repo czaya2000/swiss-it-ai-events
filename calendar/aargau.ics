@@ -1,0 +1,88 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Swiss Data Events//Calendar feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Swiss Data Events – Aargau
+X-WR-CALDESC:Upcoming AI and data events in Switzerland\, from swissdataeve
+ nts.ch
+X-WR-TIMEZONE:Europe/Zurich
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Zurich
+X-LIC-LOCATION:Europe/Zurich
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19810329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19961027T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:previon-digital-talk-februar-2027-aarau@swissdataevents.ch
+DTSTAMP:20261226T113608Z
+DTSTART;TZID=Europe/Zurich:20270218T174500
+DTEND;TZID=Europe/Zurich:20270218T204500
+SUMMARY:Digital Talk Februar 2027 — Versehentlich viral: Storytelling im 
+ Zeitalter der KI
+LOCATION:Aeschbachhalle 6\, Aeschbachweg 8\, Aarau (Aargau)
+DESCRIPTION:Harriet Moser shows how her viral AI videos are actually made 
+ — the tools\, the prompts\, the attempts that never went online and the 
+ legal hurdles — and argues that reach comes from the story rather than t
+ he technology\, followed by a moderated discussion and apéro.\n\nOrganise
+ r: Previon Plus AG\n\nDetails and registration: https://swissdataevents.ch
+ /events/previon-digital-talk-februar-2027-aarau/
+URL:https://swissdataevents.ch/events/previon-digital-talk-februar-2027-aar
+ au/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:open-farming-hackdays-2027-graenichen@swissdataevents.ch
+DTSTAMP:20261226T113608Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270307
+SUMMARY:Open Farming Hackdays 2027
+LOCATION:Landwirtschaftliches Zentrum Liebegg\, Liebegg 1\, Gränichen (Aar
+ gau)
+DESCRIPTION:Two-day German-language hackathon for agriculture and food in w
+ hich interdisciplinary teams of farmers\, developers\, designers and resea
+ rchers work on real data challenges\, with datasets\, tools and mentoring 
+ provided\; no project idea of your own is needed.\n\nOrganiser: Landwirtsc
+ haftliches Zentrum Liebegg and Hightech Zentrum Aargau\n\nDetails and regi
+ stration: https://swissdataevents.ch/events/open-farming-hackdays-2027-gra
+ enichen/
+URL:https://swissdataevents.ch/events/open-farming-hackdays-2027-graenichen
+ /
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:snakemake-workshop-hackathon-psi-2027@swissdataevents.ch
+DTSTAMP:20261226T113608Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270313
+SUMMARY:Snakemake Workshop and Hackathon March 2027
+LOCATION:Paul Scherrer Institute\, Forschungsstrasse 111\, Villigen (Aargau
+ )
+DESCRIPTION:Five-day workshop and development sprint at PSI on the Snakemak
+ e workflow management system: documentation\, core code\, plugins and reus
+ able workflow steps\, with participants fixing issues and opening pull req
+ uests. Python experience expected.\n\nOrganiser: Snakemake community\, hos
+ ted by the Paul Scherrer Institute\n\nDetails and registration: https://sw
+ issdataevents.ch/events/snakemake-workshop-hackathon-psi-2027/
+URL:https://swissdataevents.ch/events/snakemake-workshop-hackathon-psi-2027
+ /
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

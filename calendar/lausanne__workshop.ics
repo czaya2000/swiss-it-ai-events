@@ -1,0 +1,87 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Swiss Data Events//Calendar feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Swiss Data Events – Lausanne – Workshop
+X-WR-CALDESC:Upcoming AI and data events in Switzerland\, from swissdataeve
+ nts.ch
+X-WR-TIMEZONE:Europe/Zurich
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Zurich
+X-LIC-LOCATION:Europe/Zurich
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19810329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19961027T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:socialgpt-ki-soziale-arbeit-lausanne-2027@swissdataevents.ch
+DTSTAMP:20261226T113608Z
+DTSTART;TZID=Europe/Zurich:20270201T090000
+DTEND;TZID=Europe/Zurich:20270201T160000
+SUMMARY:Workshop: Künstliche Intelligenz in der Sozialen Arbeit
+LOCATION:Espace Dickens\, Lausanne
+DESCRIPTION:Full-day SocialGPT workshop for social-work professionals: open
+  questions from the preparatory online course\, a role-play through the st
+ akeholders of an AI project\, shared experience from practice\, and the gr
+ oundwork for professional standards on using AI in social work. Held in Fr
+ ench.\n\nOrganiser: AvenirSocial (SocialGPT project\, with Verein Radarsta
+ tion)\n\nDetails and registration: https://swissdataevents.ch/events/socia
+ lgpt-ki-soziale-arbeit-lausanne-2027/
+URL:https://swissdataevents.ch/events/socialgpt-ki-soziale-arbeit-lausanne-
+ 2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:epfl-managing-innovation-era-data-ai-2027@swissdataevents.ch
+DTSTAMP:20261226T113608Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270313
+SUMMARY:Managing Innovation in the Era of Data and AI
+LOCATION:EPFL\, Lausanne
+DESCRIPTION:Three-day interactive programme at EPFL for managers and execut
+ ives: the AI and data concepts behind the technology\, business examples o
+ f where long-term value sits\, and frameworks for applying both to your ow
+ n organisation.\n\nOrganiser: EPFL Executive Education\n\nDetails and regi
+ stration: https://swissdataevents.ch/events/epfl-managing-innovation-era-d
+ ata-ai-2027/
+URL:https://swissdataevents.ch/events/epfl-managing-innovation-era-data-ai-
+ 2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lemanic-life-sciences-hackathon-2027-lausanne@swissdataevents.ch
+DTSTAMP:20261226T113608Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270411
+SUMMARY:Lemanic Life Sciences Hackathon 2027
+LOCATION:EPFL\, Hall SV\, Lausanne
+DESCRIPTION:Fourth edition of the three-day\, in-person hackathon that puts
+  clinicians\, life scientists and data scientists in interdisciplinary tea
+ ms on healthcare and research challenges\, with mentorship\, a keynote and
+  CHF 4\,000 in prizes across the three best projects.\n\nOrganiser: EPFL S
+ chool of Life Sciences\, EPFL School of Computer and Communication Science
+ s\, EPFL AI Center and the University of Bern\n\nDetails and registration:
+  https://swissdataevents.ch/events/lemanic-life-sciences-hackathon-2027-la
+ usanne/
+URL:https://swissdataevents.ch/events/lemanic-life-sciences-hackathon-2027-
+ lausanne/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

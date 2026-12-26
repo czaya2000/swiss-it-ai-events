@@ -1,0 +1,710 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Swiss Data Events//Calendar feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Swiss Data Events – Geneva
+X-WR-CALDESC:Upcoming AI and data events in Switzerland\, from swissdataeve
+ nts.ch
+X-WR-TIMEZONE:Europe/Zurich
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Zurich
+X-LIC-LOCATION:Europe/Zurich
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19810329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19961027T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:fer-geneve-masterclass-ia-2027-session-1@swissdataevents.ch
+DTSTAMP:20261226T113608Z
+DTSTART;TZID=Europe/Zurich:20270112T123000
+DTEND;TZID=Europe/Zurich:20270112T133000
+SUMMARY:AI Masterclass 2027 — Session 1
+LOCATION:Atrium\, Campus SPARK\, Chemin du Champ-des-Filles 4\, Plan-les-Ou
+ ates (Geneva)
+DESCRIPTION:First of FER Genève's ten free lunchtime masterclasses of 2027
+ \, on how a company can get started with AI\, presented by Pascal Eichenbe
+ rger.\n\nOrganiser: FER Genève\n\nDetails and registration: https://swiss
+ dataevents.ch/events/fer-geneve-masterclass-ia-2027-session-1/
+URL:https://swissdataevents.ch/events/fer-geneve-masterclass-ia-2027-sessio
+ n-1/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fer-geneve-preparer-deployer-ia-organisation-session-1-2027@swissdataev
+ ents.ch
+DTSTAMP:20261226T113608Z
+DTSTART;TZID=Europe/Zurich:20270112T090000
+DTEND;TZID=Europe/Zurich:20270112T170000
+SUMMARY:Préparer et déployer l'intelligence artificielle dans son organis
+ ation — Session 1
+LOCATION:Centre de formation FER Genève – SPARK\, Chemin du Champ-des-Fi
+ lles 4B\, Plan-les-Ouates (Geneva)
+DESCRIPTION:Two-day French-language seminar (12 and 19 January) on mapping 
+ business processes\, using the AI Business Canvas to identify and prioriti
+ se AI projects\, and leaving with a roadmap for a first deployment.\n\nRun
+ s until 19 Jan — see the event page for session dates.\n\nOrganiser: FER
+  Genève\n\nDetails and registration: https://swissdataevents.ch/events/fe
+ r-geneve-preparer-deployer-ia-organisation-session-1-2027/
+URL:https://swissdataevents.ch/events/fer-geneve-preparer-deployer-ia-organ
+ isation-session-1-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fer-geneve-comprendre-utiliser-ia-generatives-session-1-2027@swissdatae
+ vents.ch
+DTSTAMP:20261226T113608Z
+DTSTART;TZID=Europe/Zurich:20270113T090000
+DTEND;TZID=Europe/Zurich:20270113T170000
+SUMMARY:Comprendre et utiliser les intelligences artificielles générative
+ s — Session 1
+LOCATION:Centre de formation FER Genève – SPARK\, Chemin du Champ-des-Fi
+ lles 4B\, Plan-les-Ouates (Geneva)
+DESCRIPTION:One-day French-language seminar on how generative AI tools work
+ \, with hands-on prompting practice for text\, image\, sound and video mod
+ els\, aimed at communicators\, marketers and entrepreneurs.\n\nOrganiser: 
+ FER Genève\n\nDetails and registration: https://swissdataevents.ch/events
+ /fer-geneve-comprendre-utiliser-ia-generatives-session-1-2027/
+URL:https://swissdataevents.ch/events/fer-geneve-comprendre-utiliser-ia-gen
+ eratives-session-1-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ocei-forum-economie-numerique-geneva-2027@swissdataevents.ch
+DTSTAMP:20261226T113608Z
+DTSTART;TZID=Europe/Zurich:20270114T080000
+DTEND;TZID=Europe/Zurich:20270114T140000
+SUMMARY:Forum économie numérique 2027 — Données et intelligence artifi
+ cielle
+LOCATION:FER Genève\, Rue de Saint-Jean 98\, Geneva
+DESCRIPTION:Morning conference for Geneva businesses on making data the fou
+ ndation of AI projects\, with talks on data sovereignty and AI readiness\,
+  company case studies\, and practical sessions on querying internal docume
+ nts and governing an AI agent.\n\nOrganiser: Office cantonal de l’écono
+ mie et de l’innovation (OCEI)\, Canton of Geneva\n\nDetails and registra
+ tion: https://swissdataevents.ch/events/ocei-forum-economie-numerique-gene
+ va-2027/
+URL:https://swissdataevents.ch/events/ocei-forum-economie-numerique-geneva-
+ 2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:producttank-geneva-ai-native-product-work-2027@swissdataevents.ch
+DTSTAMP:20261226T113608Z
+DTSTART;TZID=Europe/Zurich:20270114T183000
+DTEND;TZID=Europe/Zurich:20270114T200000
+SUMMARY:AI-native product work\, with Curtis Barker
+LOCATION:Labster.io\, Place de l’Octroi 5\, Carouge (Geneva)
+DESCRIPTION:Product leader Curtis Barker walks through a case study of buil
+ ding with AI: what got faster\, the quality and review problems that follo
+ wed\, and how the team changed the way it works. No AI background needed.\
+ n\nOrganiser: ProductTank Geneva (Mind the Product)\n\nDetails and registr
+ ation: https://swissdataevents.ch/events/producttank-geneva-ai-native-prod
+ uct-work-2027/
+URL:https://swissdataevents.ch/events/producttank-geneva-ai-native-product-
+ work-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:innkick-human-first-agent-next-geneva-2027@swissdataevents.ch
+DTSTAMP:20261226T113608Z
+DTSTART;TZID=Europe/Zurich:20270118T183000
+DTEND;TZID=Europe/Zurich:20270118T200000
+SUMMARY:Human First. Agent Next.
+LOCATION:Swiss School of Business and Management Geneva\, 12 Avenue des Mor
+ gines\, Petit-Lancy (Geneva)
+DESCRIPTION:Hands-on evening workshop on working alongside AI agents: where
+  they realistically fit into daily work\, how to move from experimenting t
+ o applying\, and how to keep judgement and decision-making with people.\n\
+ nOrganiser: InnKick\n\nDetails and registration: https://swissdataevents.c
+ h/events/innkick-human-first-agent-next-geneva-2027/
+URL:https://swissdataevents.ch/events/innkick-human-first-agent-next-geneva
+ -2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:afterwork-intelligence-drink-geneva-7-2027@swissdataevents.ch
+DTSTAMP:20261226T113608Z
+DTSTART;TZID=Europe/Zurich:20270121T180000
+DTEND;TZID=Europe/Zurich:20270121T193000
+SUMMARY:A.fterwork I.ntelligence Drink Geneva #7
+LOCATION:Ruby Claire Hotel Geneva\, Rue du Rhône 46
+DESCRIPTION:An afterwork with no slides and no talks: three rounds of small
+ -group conversation\, capped at 25 people\, on how AI is changing work\, e
+ thics and wellbeing.\n\nOrganiser: Homo Promptus\, co-hosted with InnKick\
+ n\nDetails and registration: https://swissdataevents.ch/events/afterwork-i
+ ntelligence-drink-geneva-7-2027/
+URL:https://swissdataevents.ch/events/afterwork-intelligence-drink-geneva-7
+ -2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:databricks-user-group-suisse-romande-5-lancy-2027@swissdataevents.ch
+DTSTAMP:20261226T113608Z
+DTSTART;TZID=Europe/Zurich:20270121T180000
+DTEND;TZID=Europe/Zurich:20270121T210000
+SUMMARY:Databricks User Group Suisse Romande #5
+LOCATION:Talan Genève\, Bâtiment ALTO\, Esplanade de Pont-Rouge 9\, Lancy
+  (Geneva)
+DESCRIPTION:Fifth Romandie Databricks evening\, in French and pitch-free: t
+ hree breakout sessions on real project experience — cluster costs after 
+ a migration\, Unity Catalog and Delta Live Tables — then an apéro. Spea
+ kers still wanted.\n\nOrganiser: Databricks User Group Suisse Romande\n\nD
+ etails and registration: https://swissdataevents.ch/events/databricks-user
+ -group-suisse-romande-5-lancy-2027/
+URL:https://swissdataevents.ch/events/databricks-user-group-suisse-romande-
+ 5-lancy-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:itu-t-fg-tida-second-meeting-geneva-2027@swissdataevents.ch
+DTSTAMP:20261226T113608Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270128
+SUMMARY:ITU-T Focus Group on Trust and Identity for Humans and Agentic AI 
+ — 2nd meeting
+LOCATION:ITU headquarters\, Place des Nations\, Geneva
+DESCRIPTION:Second working meeting of the ITU standards focus group on trus
+ t and identity for humans and agentic AI\, held at ITU headquarters in Gen
+ eva with on-site and remote participation\; registration is required and w
+ ritten contributions are due by 19 January.\n\nOrganiser: ITU-T (Internati
+ onal Telecommunication Union)\n\nDetails and registration: https://swissda
+ taevents.ch/events/itu-t-fg-tida-second-meeting-geneva-2027/
+URL:https://swissdataevents.ch/events/itu-t-fg-tida-second-meeting-geneva-2
+ 027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:swiss-ai-dialogue-02-geneva-2027@swissdataevents.ch
+DTSTAMP:20261226T113608Z
+DTSTART;TZID=Europe/Zurich:20270126T183000
+DTEND;TZID=Europe/Zurich:20270126T213000
+SUMMARY:Swiss AI Dialogue #02
+LOCATION:Impact Hub Geneva\, Rue Fendt 1
+DESCRIPTION:Second edition of a monthly Geneva forum for Swiss organisation
+  leaders\, policymakers and AI builders on how AI is adopted and governed 
+ in Switzerland\, with a Swiss AI project demo and a fireside chat with Her
+ vé Muyal of Outshift by Cisco.\n\nOrganiser: Swiss AI Dialogue (a Traidup
+ p series)\, hosted at Impact Hub Geneva\n\nDetails and registration: https
+ ://swissdataevents.ch/events/swiss-ai-dialogue-02-geneva-2027/
+URL:https://swissdataevents.ch/events/swiss-ai-dialogue-02-geneva-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fer-geneve-anticiper-risques-ia-gouvernance-2027@swissdataevents.ch
+DTSTAMP:20261226T113608Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270129
+SUMMARY:Anticiper les risques des IA : exigences réglementaires et gouvern
+ ance
+LOCATION:Centre de formation FER Genève – SPARK\, Chemin du Champ-des-Fi
+ lles 4B\, Plan-les-Ouates (Geneva)
+DESCRIPTION:Two-day French-language seminar on assessing the security\, gov
+ ernance\, compliance and data-protection risks of AI solutions\, covering 
+ GDPR\, the AI Act and the Cyber Resilience Act and how to build a governan
+ ce approach that fits an SME.\n\nOrganiser: FER Genève\n\nDetails and reg
+ istration: https://swissdataevents.ch/events/fer-geneve-anticiper-risques-
+ ia-gouvernance-2027/
+URL:https://swissdataevents.ch/events/fer-geneve-anticiper-risques-ia-gouve
+ rnance-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-swiss-user-group-geneva-reinvent-recap-romandie-part-2-2027@swissda
+ taevents.ch
+DTSTAMP:20261226T113608Z
+DTSTART;TZID=Europe/Zurich:20270128T173000
+DTEND;TZID=Europe/Zurich:20270128T203000
+SUMMARY:Romandie Part II — AWS re:Invent re:Cap 2026
+LOCATION:Qim info Genève\, Route de Chancy 59\, Bâtiment B\, 3rd floor\, 
+ Petit-Lancy (Geneva)
+DESCRIPTION:Second Romandie recap of AWS re:Invent\, going deeper than the 
+ December Lausanne session into the announcements that matter most for buil
+ ding data and AI workloads on AWS.\n\nOrganiser: AWS Swiss User Group – 
+ Geneva\n\nDetails and registration: https://swissdataevents.ch/events/aws-
+ swiss-user-group-geneva-reinvent-recap-romandie-part-2-2027/
+URL:https://swissdataevents.ch/events/aws-swiss-user-group-geneva-reinvent-
+ recap-romandie-part-2-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gaigi-afterwork-signals-early-2027-geneva@swissdataevents.ch
+DTSTAMP:20261226T113608Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Reading the Signals of Early 2027 — AI Governance at the Start of
+  the Summit Year
+LOCATION:Geneva
+DESCRIPTION:The fourth afterwork in GAIGI’s Road to Geneva series\, readi
+ ng what the first months of 2027 say about the Summit year\, for diplomati
+ c missions and civil society under the Chatham House Rule.\n\nOrganiser: G
+ AIGI — Geneva AI Governance Institute\n\nDetails and registration: https
+ ://swissdataevents.ch/events/gaigi-afterwork-signals-early-2027-geneva/
+URL:https://swissdataevents.ch/events/gaigi-afterwork-signals-early-2027-ge
+ neva/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fer-geneve-construire-strategie-digitale-ia-2027@swissdataevents.ch
+DTSTAMP:20261226T113608Z
+DTSTART;TZID=Europe/Zurich:20270129T090000
+DTEND;TZID=Europe/Zurich:20270129T170000
+SUMMARY:Construire sa stratégie digitale avec l’IA
+LOCATION:Centre de formation FER Genève – SPARK\, Chemin du Champ-des-Fi
+ lles 4B\, Plan-les-Ouates (Geneva)
+DESCRIPTION:One-day French-language course on building a digital strategy a
+ round AI tools for content creation and automation\, with case studies and
+  hands-on work on participants’ own laptops.\n\nOrganiser: FER Genève\n
+ \nDetails and registration: https://swissdataevents.ch/events/fer-geneve-c
+ onstruire-strategie-digitale-ia-2027/
+URL:https://swissdataevents.ch/events/fer-geneve-construire-strategie-digit
+ ale-ia-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fer-geneve-optimisez-productivite-microsoft-copilot-session-1-2027@swis
+ sdataevents.ch
+DTSTAMP:20261226T113608Z
+DTSTART;TZID=Europe/Zurich:20270203T090000
+DTEND;TZID=Europe/Zurich:20270203T170000
+SUMMARY:Optimisez votre productivité avec Microsoft Copilot — Session 1
+LOCATION:Centre de formation FER Genève – SPARK\, Chemin du Champ-des-Fi
+ lles 4B\, Plan-les-Ouates (Geneva)
+DESCRIPTION:Hands-on French-language course on using Microsoft Copilot in e
+ veryday work — writing effective prompts and working with it in Word\, E
+ xcel\, PowerPoint and Teams\; a Copilot licence and a laptop are required.
+ \n\nOrganiser: FER Genève\n\nDetails and registration: https://swissdatae
+ vents.ch/events/fer-geneve-optimisez-productivite-microsoft-copilot-sessio
+ n-1-2027/
+URL:https://swissdataevents.ch/events/fer-geneve-optimisez-productivite-mic
+ rosoft-copilot-session-1-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:geneva-ai-trade-forum-2027@swissdataevents.ch
+DTSTAMP:20261226T113608Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270205
+SUMMARY:Geneva AI Trade Forum 2027 (GAITF)
+LOCATION:Geneva
+DESCRIPTION:The second edition of GAIGI’s high-level forum on the regulat
+ ory interoperability of AI — an opening dinner followed by a full day of
+  dialogue for diplomatic missions\, international organisations and indust
+ ry.\n\nOrganiser: GAIGI — Geneva AI Governance Institute\n\nDetails and 
+ registration: https://swissdataevents.ch/events/geneva-ai-trade-forum-2027
+ /
+URL:https://swissdataevents.ch/events/geneva-ai-trade-forum-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:it-ai-service-providers-roundtable-geneva-2027@swissdataevents.ch
+DTSTAMP:20261226T113608Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:IT & AI Service Providers Roundtable
+LOCATION:La Mère Royaume\, Place Simon-Goulard 4\, Geneva
+DESCRIPTION:A small roundtable lunch in Geneva for IT and AI service provid
+ ers working with the commodity trading sector: short introductions\, then 
+ open discussion of technology choices\, AI adoption and what trading busin
+ esses actually need.\n\nOrganiser: CommodityThursdays\n\nDetails and regis
+ tration: https://swissdataevents.ch/events/it-ai-service-providers-roundta
+ ble-geneva-2027/
+URL:https://swissdataevents.ch/events/it-ai-service-providers-roundtable-ge
+ neva-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fer-geneve-masterclass-ia-2027-session-2@swissdataevents.ch
+DTSTAMP:20261226T113608Z
+DTSTART;TZID=Europe/Zurich:20270209T123000
+DTEND;TZID=Europe/Zurich:20270209T133000
+SUMMARY:AI Masterclass 2027 — Session 2
+LOCATION:Atrium\, Campus SPARK\, Chemin du Champ-des-Filles 4\, Plan-les-Ou
+ ates (Geneva)
+DESCRIPTION:Second of FER Genève's free 2027 lunchtime masterclasses\, on 
+ how AI is changing what each job function actually does.\n\nOrganiser: FER
+  Genève\n\nDetails and registration: https://swissdataevents.ch/events/fe
+ r-geneve-masterclass-ia-2027-session-2/
+URL:https://swissdataevents.ch/events/fer-geneve-masterclass-ia-2027-sessio
+ n-2/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cern-pgday-2027-geneva@swissdataevents.ch
+DTSTAMP:20261226T113608Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:CERN PGDay 2027
+LOCATION:CERN\, Esplanade des Particules 1\, Meyrin (Geneva)
+DESCRIPTION:A single-track\, English-language PostgreSQL conference at CERN
+  with seven sessions on high-performance and big-data workloads\, AI and v
+ ector search with pgvector\, enterprise security and compliance\, and core
+  database development\, followed by a social evening.\n\nOrganiser: Swiss 
+ PostgreSQL Users Group (SwissPUG) with CERN\n\nDetails and registration: h
+ ttps://swissdataevents.ch/events/cern-pgday-2027-geneva/
+URL:https://swissdataevents.ch/events/cern-pgday-2027-geneva/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:orange-business-agentic-ai-cut-through-the-noise-geneva-2027@swissdatae
+ vents.ch
+DTSTAMP:20261226T113608Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Agentic AI: Cut through the Noise — Geneva
+LOCATION:Impact Hub Geneva\, Rue Fendt 1
+DESCRIPTION:Session on five field lessons from real agentic AI roll-outs 
+ — when to pick agents over workflows\, how to get out of proof-of-concep
+ t purgatory and why governance cannot wait — with Orange Business data a
+ nd AI leads and a Swiss insurer explaining how it builds and runs its own 
+ AI agents.\n\nOrganiser: Orange Business\n\nDetails and registration: http
+ s://swissdataevents.ch/events/orange-business-agentic-ai-cut-through-the-n
+ oise-geneva-2027/
+URL:https://swissdataevents.ch/events/orange-business-agentic-ai-cut-throug
+ h-the-noise-geneva-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-days-2027-geneva@swissdataevents.ch
+DTSTAMP:20261226T113608Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:AI Days 2027 — Geneva
+LOCATION:Geneva
+DESCRIPTION:Geneva leg of the fifth AI Days\, the Swiss AI Center’s appli
+ ed-AI conference for SMEs\, with workshops\, talks\, research and demos. R
+ egistration not yet open.\n\nOrganiser: HES-SO / Swiss AI Center\n\nDetail
+ s and registration: https://swissdataevents.ch/events/ai-days-2027-geneva/
+URL:https://swissdataevents.ch/events/ai-days-2027-geneva/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:unige-creativity-in-the-age-of-ai-geneva-2027@swissdataevents.ch
+DTSTAMP:20261226T113608Z
+DTSTART;TZID=Europe/Zurich:20270223T183000
+DTEND;TZID=Europe/Zurich:20270223T200000
+SUMMARY:Creativity in the Age of AI: What Role for Humans\, What Value for 
+ Their Work?
+LOCATION:University of Geneva\, Uni Dufour\, room U600\, Rue Général-Dufo
+ ur 24
+DESCRIPTION:Inaugural lecture by Prof. Yaniv Benhamou on who owns and who b
+ enefits from creative work in the age of generative AI\, opened by a live 
+ music and image performance.\n\nOrganiser: Université de Genève\n\nDetai
+ ls and registration: https://swissdataevents.ch/events/unige-creativity-in
+ -the-age-of-ai-geneva-2027/
+URL:https://swissdataevents.ch/events/unige-creativity-in-the-age-of-ai-gen
+ eva-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fer-geneve-deployer-strategie-digitale-ia-2027@swissdataevents.ch
+DTSTAMP:20261226T113608Z
+DTSTART;TZID=Europe/Zurich:20270226T090000
+DTEND;TZID=Europe/Zurich:20270226T170000
+SUMMARY:Déployer sa stratégie digitale avec l’IA
+LOCATION:Centre de formation FER Genève – SPARK\, Chemin du Champ-des-Fi
+ lles 4B\, Plan-les-Ouates (Geneva)
+DESCRIPTION:One-day French-language course on putting a digital strategy in
+ to practice with AI — generating and refining content and measuring what
+  the resulting campaigns actually achieve.\n\nOrganiser: FER Genève\n\nDe
+ tails and registration: https://swissdataevents.ch/events/fer-geneve-deplo
+ yer-strategie-digitale-ia-2027/
+URL:https://swissdataevents.ch/events/fer-geneve-deployer-strategie-digital
+ e-ia-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aicd-geneva-2027@swissdataevents.ch
+DTSTAMP:20261226T113608Z
+DTSTART;TZID=Europe/Zurich:20270302T083000
+DTEND;TZID=Europe/Zurich:20270302T180000
+SUMMARY:AICD Genève 2027 — AI\, Data\, Agents & Cybersecurity
+LOCATION:Geneva
+DESCRIPTION:A one-day community conference in Geneva with talks and hands-o
+ n workshops in English and French across four tracks: data platforms and g
+ overnance for AI\, AI agents at work\, securing AI\, and AI for cybersecur
+ ity.\n\nOrganiser: AI Community Days\n\nDetails and registration: https://
+ swissdataevents.ch/events/aicd-geneva-2027/
+URL:https://swissdataevents.ch/events/aicd-geneva-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fer-geneve-attirer-recruter-talents-digital-ia-session-1-2027@swissdata
+ events.ch
+DTSTAMP:20261226T113608Z
+DTSTART;TZID=Europe/Zurich:20270303T090000
+DTEND;TZID=Europe/Zurich:20270303T170000
+SUMMARY:Attirer et recruter les meilleurs talents grâce au digital et à l
+ ’IA — Session 1
+LOCATION:Centre de formation FER Genève – SPARK\, Chemin du Champ-des-Fi
+ lles 4B\, Plan-les-Ouates (Geneva)
+DESCRIPTION:Two-day French-language seminar (3 and 10 March) on bringing AI
+  into recruitment: AI-assisted sourcing\, employer branding\, visibility i
+ n generative AI search engines\, job adverts and candidate communication.\
+ n\nRuns until 10 Mar — see the event page for session dates.\n\nOrganise
+ r: FER Genève\n\nDetails and registration: https://swissdataevents.ch/eve
+ nts/fer-geneve-attirer-recruter-talents-digital-ia-session-1-2027/
+URL:https://swissdataevents.ch/events/fer-geneve-attirer-recruter-talents-d
+ igital-ia-session-1-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isai-2027-ai-societal-challenges-geneva@swissdataevents.ch
+DTSTAMP:20261226T113608Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:International Symposium on AI and Societal Challenges 2027
+LOCATION:Campus Biotech\, Chemin des Mines 9\, Geneva
+DESCRIPTION:First edition of a University of Geneva symposium bringing rese
+ archers\, educators\, industry and public bodies together on three themes 
+ where AI is reshaping practice — education\, digital sovereignty and tru
+ stworthiness — with expert panels\, workshops and a poster session.\n\nO
+ rganiser: University of Geneva (Institute of Information Service Science a
+ nd Geneva School of Economics and Management)\n\nDetails and registration:
+  https://swissdataevents.ch/events/isai-2027-ai-societal-challenges-geneva
+ /
+URL:https://swissdataevents.ch/events/isai-2027-ai-societal-challenges-gene
+ va/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:voxxed-days-cern-2027@swissdataevents.ch
+DTSTAMP:20261226T113608Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Voxxed Days CERN 2027
+LOCATION:CERN Science Gateway\, Esplanade des Particules 1\, Meyrin (Geneva
+ )
+DESCRIPTION:A one-day developer conference held at the CERN Science Gateway
+ \, with tracks on AI and agentic engineering\, cloud native data and infra
+ structure\, software architecture and modernisation\, and an optional tour
+  of CERN’s underground facilities.\n\nOrganiser: Exteso Sagl\, in collab
+ oration with CERN\n\nDetails and registration: https://swissdataevents.ch/
+ events/voxxed-days-cern-2027/
+URL:https://swissdataevents.ch/events/voxxed-days-cern-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fer-geneve-masterclass-ia-2027-session-3@swissdataevents.ch
+DTSTAMP:20261226T113608Z
+DTSTART;TZID=Europe/Zurich:20270309T123000
+DTEND;TZID=Europe/Zurich:20270309T133000
+SUMMARY:AI Masterclass 2027 — Session 3
+LOCATION:Atrium\, Campus SPARK\, Chemin du Champ-des-Filles 4\, Plan-les-Ou
+ ates (Geneva)
+DESCRIPTION:Third of FER Genève's free 2027 lunchtime masterclasses\, on b
+ ringing AI into teams and supporting day-to-day adoption.\n\nOrganiser: FE
+ R Genève\n\nDetails and registration: https://swissdataevents.ch/events/f
+ er-geneve-masterclass-ia-2027-session-3/
+URL:https://swissdataevents.ch/events/fer-geneve-masterclass-ia-2027-sessio
+ n-3/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pictet-hackathon-2027-geneva@swissdataevents.ch
+DTSTAMP:20261226T113608Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270313
+SUMMARY:Pictet Hackathon 2027 — Agentic AI Meets Investment
+LOCATION:Pictet\, Lab 66\, Geneva
+DESCRIPTION:A two-day hackathon in Geneva\, run as an official side event o
+ f the Applied Machine Learning Days\, where mixed teams of Pictet employee
+ s\, students and external builders turn real financial-services challenges
+  into working agentic-AI prototypes\; applications close on 7 January 2027
+ .\n\nOrganiser: Tenity with the Pictet Group\n\nDetails and registration: 
+ https://swissdataevents.ch/events/pictet-hackathon-2027-geneva/
+URL:https://swissdataevents.ch/events/pictet-hackathon-2027-geneva/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fer-geneve-ia-fonctions-administratives-session-1-2027@swissdataevents.
+ ch
+DTSTAMP:20261226T113608Z
+DTSTART;TZID=Europe/Zurich:20270317T090000
+DTEND;TZID=Europe/Zurich:20270317T123000
+SUMMARY:L’IA au service des fonctions administratives — Session 1
+LOCATION:Centre de formation FER Genève – SPARK\, Chemin du Champ-des-Fi
+ lles 4B\, Plan-les-Ouates (Geneva)
+DESCRIPTION:Half-day hands-on course in French on cutting repetitive admini
+ strative work with AI — drafting\, summarising\, email and meeting repor
+ ts — where participants build reusable templates to take away.\n\nOrgani
+ ser: FER Genève\n\nDetails and registration: https://swissdataevents.ch/e
+ vents/fer-geneve-ia-fonctions-administratives-session-1-2027/
+URL:https://swissdataevents.ch/events/fer-geneve-ia-fonctions-administrativ
+ es-session-1-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gaigi-afterwork-public-ai-register-geneva-2027@swissdataevents.ch
+DTSTAMP:20261226T113608Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:What Is a Public AI Register\, and What Is It For?
+LOCATION:Geneva
+DESCRIPTION:The fifth Road to Geneva afterwork\, presenting the Geneva Regi
+ ster to permanent missions and asking what a public register of AI systems
+  is actually for.\n\nOrganiser: GAIGI — Geneva AI Governance Institute\n
+ \nDetails and registration: https://swissdataevents.ch/events/gaigi-afterw
+ ork-public-ai-register-geneva-2027/
+URL:https://swissdataevents.ch/events/gaigi-afterwork-public-ai-register-ge
+ neva-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:swiss-ai-observatory-awards-2027-geneva@swissdataevents.ch
+DTSTAMP:20261226T113608Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:Swiss AI Observatory Awards 2027
+LOCATION:Haute école de gestion de Genève (HEG)\, Aula\, Geneva
+DESCRIPTION:Award ceremony on the theme "from AI to results": Swiss organis
+ ations whose AI projects improved a service\, changed a way of working or 
+ produced measurable results\, shortlisted in February and presented at the
+  HEG in Geneva.\n\nOrganiser: Observatoire suisse data & IA with Colombus 
+ Consulting\, Oracle\, HEG Genève and Alp ICT\n\nDetails and registration:
+  https://swissdataevents.ch/events/swiss-ai-observatory-awards-2027-geneva
+ /
+URL:https://swissdataevents.ch/events/swiss-ai-observatory-awards-2027-gene
+ va/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fer-geneve-masterclass-ia-2027-session-4@swissdataevents.ch
+DTSTAMP:20261226T113608Z
+DTSTART;TZID=Europe/Zurich:20270413T123000
+DTEND;TZID=Europe/Zurich:20270413T133000
+SUMMARY:AI Masterclass 2027 — Session 4
+LOCATION:Atrium\, Campus SPARK\, Chemin du Champ-des-Filles 4\, Plan-les-Ou
+ ates (Geneva)
+DESCRIPTION:Fourth of FER Genève’s free 2027 lunchtime masterclasses\, o
+ n what Swiss data protection law\, the AI Act and trade-secret rules mean 
+ for a company that uses AI.\n\nOrganiser: FER Genève\n\nDetails and regis
+ tration: https://swissdataevents.ch/events/fer-geneve-masterclass-ia-2027-
+ session-4/
+URL:https://swissdataevents.ch/events/fer-geneve-masterclass-ia-2027-sessio
+ n-4/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heds-geneve-midi-recherche-cancer-sein-ia-2027@swissdataevents.ch
+DTSTAMP:20261226T113608Z
+DTSTART;TZID=Europe/Zurich:20270413T121000
+DTEND;TZID=Europe/Zurich:20270413T131500
+SUMMARY:Midi recherche & innovation santé — Détection du cancer du sein
+  avec IRM ultra-rapide et IA
+LOCATION:HEdS-Genève\, site de Champel\, Avenue de Champel 47\, salle 04\,
+  Geneva
+DESCRIPTION:Public French-language lunchtime talk by Belinda Lokaj on detec
+ ting breast cancer with ultra-fast MRI combined with artificial intelligen
+ ce\; bring your own lunch.\n\nOrganiser: Haute école de santé Genève (H
+ ES-SO)\n\nDetails and registration: https://swissdataevents.ch/events/heds
+ -geneve-midi-recherche-cancer-sein-ia-2027/
+URL:https://swissdataevents.ch/events/heds-geneve-midi-recherche-cancer-sei
+ n-ia-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fer-geneve-ia-service-rh-maitriser-prompt-session-1-2027@swissdataevent
+ s.ch
+DTSTAMP:20261226T113608Z
+DTSTART;TZID=Europe/Zurich:20270419T090000
+DTEND;TZID=Europe/Zurich:20270419T170000
+SUMMARY:L’IA au service des RH : maîtriser le prompt — Session 1
+LOCATION:Centre de formation FER Genève – SPARK\, Chemin du Champ-des-Fi
+ lles 4B\, Plan-les-Ouates (Geneva)
+DESCRIPTION:One-day French-language course on using generative AI responsib
+ ly in HR — the nLPD and GDPR framework\, drafting an AI charter\, prompt
+  technique and deciding which tasks should stay with people.\n\nOrganiser:
+  FER Genève\n\nDetails and registration: https://swissdataevents.ch/event
+ s/fer-geneve-ia-service-rh-maitriser-prompt-session-1-2027/
+URL:https://swissdataevents.ch/events/fer-geneve-ia-service-rh-maitriser-pr
+ ompt-session-1-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sport-meets-diplomacy-ai-cybersecurity-geneva-2027@swissdataevents.ch
+DTSTAMP:20261226T113608Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:Sport Meets Diplomacy: AI\, Cybersecurity & the Future of Global Sp
+ ort
+LOCATION:Geneva
+DESCRIPTION:Public Geneva discussion on responsible AI\, cybersecurity\, at
+ hlete data protection and the future of international sport governance\, p
+ art of the Road to Geneva AI Summit 2027 programme.\n\nOrganiser: SwissDO 
+ and LTT Sports\, with the Geneva School of Diplomacy\n\nDetails and regist
+ ration: https://swissdataevents.ch/events/sport-meets-diplomacy-ai-cyberse
+ curity-geneva-2027/
+URL:https://swissdataevents.ch/events/sport-meets-diplomacy-ai-cybersecurit
+ y-geneva-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fer-geneve-ia-performance-commerciale-session-1-2027@swissdataevents.ch
+DTSTAMP:20261226T113608Z
+DTSTART;TZID=Europe/Zurich:20270422T090000
+DTEND;TZID=Europe/Zurich:20270422T123000
+SUMMARY:L'IA au service de la performance commerciale — Session 1
+LOCATION:Centre de formation FER Genève – SPARK\, Chemin du Champ-des-Fi
+ lles 4B\, Plan-les-Ouates (Geneva)
+DESCRIPTION:Half-day French-language workshop on building your own AI sales
+  copilot: qualifying prospects\, preparing meetings\, drafting proposals a
+ nd follow-up emails\, and configuring a reusable assistant around your own
+  sales process.\n\nOrganiser: FER Genève\n\nDetails and registration: htt
+ ps://swissdataevents.ch/events/fer-geneve-ia-performance-commerciale-sessi
+ on-1-2027/
+URL:https://swissdataevents.ch/events/fer-geneve-ia-performance-commerciale
+ -session-1-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

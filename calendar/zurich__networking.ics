@@ -1,0 +1,184 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Swiss Data Events//Calendar feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Swiss Data Events – Zurich – Networking
+X-WR-CALDESC:Upcoming AI and data events in Switzerland\, from swissdataeve
+ nts.ch
+X-WR-TIMEZONE:Europe/Zurich
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Zurich
+X-LIC-LOCATION:Europe/Zurich
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19810329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19961027T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ai-society-ai-coffee-chats-zurich-2027-01@swissdataevents.ch
+DTSTAMP:20261226T113608Z
+DTSTART;TZID=Europe/Zurich:20270115T090000
+DTEND;TZID=Europe/Zurich:20270115T100000
+SUMMARY:AI Society — AI Coffee Chats Zurich
+LOCATION:BRIDGE\, Europaallee 22\, Zurich
+DESCRIPTION:An early-morning coffee meetup in Zurich for people working wit
+ h or thinking about AI\, run by the AI Society community.\n\nOrganiser: AI
+  Society\n\nDetails and registration: https://swissdataevents.ch/events/ai
+ -society-ai-coffee-chats-zurich-2027-01/
+URL:https://swissdataevents.ch/events/ai-society-ai-coffee-chats-zurich-202
+ 7-01/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-davos-future-of-generative-ai-dinner-2027@swissdataevents.ch
+DTSTAMP:20261226T113608Z
+DTSTART;TZID=Europe/Zurich:20270119T180000
+DTEND;TZID=Europe/Zurich:20270119T220000
+SUMMARY:AI@Davos: Future of Generative AI Dinner
+LOCATION:Montana Stube\, Bahnhofstrasse 2\, Davos
+DESCRIPTION:A free networking dinner during Davos week where people from ac
+ ademia\, business and civil society discuss how generative AI is reshaping
+  work\, creativity and collaboration.\n\nOrganiser: TUM Chair for Strategy
+  & Organization\n\nDetails and registration: https://swissdataevents.ch/ev
+ ents/ai-davos-future-of-generative-ai-dinner-2027/
+URL:https://swissdataevents.ch/events/ai-davos-future-of-generative-ai-dinn
+ er-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:davos-women-in-ai-finance-2027@swissdataevents.ch
+DTSTAMP:20261226T113608Z
+DTSTART;TZID=Europe/Zurich:20270119T113000
+DTEND;TZID=Europe/Zurich:20270119T143000
+SUMMARY:Davos Women in AI & Finance 2027
+LOCATION:Sessions Restaurant\, Hard Rock Hotel Davos\, Tobelmühlestrasse 2
+DESCRIPTION:A curated networking lunch during World Economic Forum week bri
+ nging together 30 women founders\, investors and executives working in AI 
+ and finance.\n\nOrganiser: Fea Money\n\nDetails and registration: https://
+ swissdataevents.ch/events/davos-women-in-ai-finance-2027/
+URL:https://swissdataevents.ch/events/davos-women-in-ai-finance-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:digitalswitzerland-davos-2027@swissdataevents.ch
+DTSTAMP:20261226T113608Z
+DTSTART;TZID=Europe/Zurich:20270119T090000
+DTEND;TZID=Europe/Zurich:20270119T180000
+SUMMARY:digitalswitzerland @ Davos
+LOCATION:Davos
+DESCRIPTION:A full day in Davos on Switzerland's digital future\, with spea
+ kers from business\, government and research building on the national AI A
+ ction Plan and looking ahead to the Geneva AI Summit 2027. Programme detai
+ ls still to be published.\n\nOrganiser: digitalswitzerland\n\nDetails and 
+ registration: https://swissdataevents.ch/events/digitalswitzerland-davos-2
+ 027/
+URL:https://swissdataevents.ch/events/digitalswitzerland-davos-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-outlook-2027-new-year-apero-zurich@swissdataevents.ch
+DTSTAMP:20261226T113608Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:AI Outlook 2027 & New Year Apéro
+LOCATION:Josefstrasse 206\, Zurich
+DESCRIPTION:A New Year gathering at Zurich’s House of Intelligence to loo
+ k ahead at what AI is likely to bring in 2027\, with room for one-to-one c
+ onversations and an apéro.\n\nOrganiser: Kuble — House of Intelligence\
+ n\nDetails and registration: https://swissdataevents.ch/events/ai-outlook-
+ 2027-new-year-apero-zurich/
+URL:https://swissdataevents.ch/events/ai-outlook-2027-new-year-apero-zurich
+ /
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:artefact-post-davos-ai-debrief-zurich-2027@swissdataevents.ch
+DTSTAMP:20261226T113608Z
+DTSTART;TZID=Europe/Zurich:20270127T160000
+DTEND;TZID=Europe/Zurich:20270127T183000
+SUMMARY:Where AI takes Swiss Companies in 2027 — Post-Davos AI Debrief
+LOCATION:Zurich Altstadt (address shared with approved guests)
+DESCRIPTION:Closed round table for 16 executives from Swiss companies\, hel
+ d under the Chatham House rule five days after Davos closes: a debrief of 
+ the AI discussions there\, then three working tracks on technology and dat
+ a\, business and ROI\, and regulation and risk\, followed by an apéro.\n\
+ nOrganiser: Artefact Switzerland\n\nDetails and registration: https://swis
+ sdataevents.ch/events/artefact-post-davos-ai-debrief-zurich-2027/
+URL:https://swissdataevents.ch/events/artefact-post-davos-ai-debrief-zurich
+ -2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-society-ai-coffee-chats-zurich-2027-01-29@swissdataevents.ch
+DTSTAMP:20261226T113608Z
+DTSTART;TZID=Europe/Zurich:20270129T090000
+DTEND;TZID=Europe/Zurich:20270129T100000
+SUMMARY:AI Society — AI Coffee Chats Zurich
+LOCATION:BRIDGE\, Europaallee 22\, Zurich
+DESCRIPTION:A drop-in morning coffee hour in Zurich with no presentations\,
+  for anyone working with or curious about AI: recent tools and models\, ad
+ option at work\, and AI security and safety.\n\nOrganiser: AI Society\n\nD
+ etails and registration: https://swissdataevents.ch/events/ai-society-ai-c
+ offee-chats-zurich-2027-01-29/
+URL:https://swissdataevents.ch/events/ai-society-ai-coffee-chats-zurich-202
+ 7-01-29/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:physical-ai-pitch-networking-day-zurich-2027@swissdataevents.ch
+DTSTAMP:20261226T113608Z
+DTSTART;TZID=Europe/Zurich:20270305T160000
+DTEND;TZID=Europe/Zurich:20270305T190000
+SUMMARY:Physical AI Pitch & Networking Day
+LOCATION:Amazon Web Services ZRH15\, Mythenquai 10\, Zurich
+DESCRIPTION:Five Swiss physical-AI teams from the Zurich Physical AI Incuba
+ tor pitch their products after three days of coaching\, followed by an ap
+ éro with the runner-up teams\, investors and corporate robotics buyers.\n
+ \nOrganiser: AWS Startups with Emerald Technology Ventures\n\nDetails and 
+ registration: https://swissdataevents.ch/events/physical-ai-pitch-networki
+ ng-day-zurich-2027/
+URL:https://swissdataevents.ch/events/physical-ai-pitch-networking-day-zuri
+ ch-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:digitalswitzerland-general-assembly-digital-shapers-2027-zurich@swissda
+ taevents.ch
+DTSTAMP:20261226T113608Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:General Assembly & Digital Shapers 2027
+LOCATION:To be announced\, Zurich
+DESCRIPTION:digitalswitzerland's annual general assembly combined with the 
+ Digital Shapers evening\, which names the hundred people judged to have mo
+ ved Switzerland's digital and AI agenda furthest over the year.\n\nOrganis
+ er: digitalswitzerland\n\nDetails and registration: https://swissdataevent
+ s.ch/events/digitalswitzerland-general-assembly-digital-shapers-2027-zuric
+ h/
+URL:https://swissdataevents.ch/events/digitalswitzerland-general-assembly-d
+ igital-shapers-2027-zurich/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

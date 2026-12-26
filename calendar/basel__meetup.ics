@@ -1,0 +1,81 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Swiss Data Events//Calendar feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Swiss Data Events – Basel – Meetup
+X-WR-CALDESC:Upcoming AI and data events in Switzerland\, from swissdataeve
+ nts.ch
+X-WR-TIMEZONE:Europe/Zurich
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Zurich
+X-LIC-LOCATION:Europe/Zurich
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19810329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19961027T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ai-stammtisch-basel-january-2027@swissdataevents.ch
+DTSTAMP:20261226T113608Z
+DTSTART;TZID=Europe/Zurich:20270119T173000
+DTEND;TZID=Europe/Zurich:20270119T193000
+SUMMARY:AI-Stammtisch Basel: Input und Diskussion am Abend
+LOCATION:iRIX Software Engineering AG\, Gundeldinger Feld\, Bau 5\, Dornach
+ erstrasse 192\, Basel
+DESCRIPTION:The Basel AI Stammtisch returns for the new year with a guest t
+ alk or an in-house topic\, followed by open discussion over drinks at the 
+ iRIX bistro.\n\nOrganiser: AI@iRIX\n\nDetails and registration: https://sw
+ issdataevents.ch/events/ai-stammtisch-basel-january-2027/
+URL:https://swissdataevents.ch/events/ai-stammtisch-basel-january-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:all-signals-green-ai-on-call-basel-2027@swissdataevents.ch
+DTSTAMP:20261226T113608Z
+DTSTART;TZID=Europe/Zurich:20270126T173000
+DTEND;TZID=Europe/Zurich:20270126T203000
+SUMMARY:All Signals Green: When AI Is on Call
+LOCATION:Basel
+DESCRIPTION:An evening on what happened when AI moved into observability in
+  2026: a live demo of an assistant working from alert to root cause\, then
+  slide-free discussion tables on agents\, cost and reliability\, followed 
+ by an apéro.\n\nOrganiser: Swiss Digital Network with Grafana Labs\, host
+ ed by Machine Learning Architects Basel\n\nDetails and registration: https
+ ://swissdataevents.ch/events/all-signals-green-ai-on-call-basel-2027/
+URL:https://swissdataevents.ch/events/all-signals-green-ai-on-call-basel-20
+ 27/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-stammtisch-basel-april-2027@swissdataevents.ch
+DTSTAMP:20261226T113608Z
+DTSTART;TZID=Europe/Zurich:20270420T173000
+DTEND;TZID=Europe/Zurich:20270420T200000
+SUMMARY:AI-Stammtisch Basel: Input und Diskussion am Abend
+LOCATION:iRIX Software Engineering AG\, Gundeldinger Feld\, Bau 5\, Dornach
+ erstrasse 192\, Basel
+DESCRIPTION:Monthly Basel AI round table open to all levels: a guest or iRI
+ X talk to start\, then open discussion — bring your own questions — wi
+ th drinks and snacks\, in German and English.\n\nOrganiser: AI@iRIX\n\nDet
+ ails and registration: https://swissdataevents.ch/events/ai-stammtisch-bas
+ el-april-2027/
+URL:https://swissdataevents.ch/events/ai-stammtisch-basel-april-2027/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
