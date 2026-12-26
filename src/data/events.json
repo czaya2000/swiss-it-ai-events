@@ -2699,6 +2699,27 @@
     "firstSeen": "2026-12-14"
   },
   {
+    "id": "ng-switzerland-2027-kriens",
+    "title": "NG Switzerland 2027",
+    "date": "2027-02-11",
+    "endDate": "2027-02-12",
+    "city": "Kriens (Lucerne)",
+    "venue": "ICT-Berufsbildung Zentralschweiz, Am Mattenhof 8",
+    "format": "Conference",
+    "topics": [
+      "Angular",
+      "Web development",
+      "AI-assisted development",
+      "Software engineering"
+    ],
+    "organiser": "NG Switzerland",
+    "cost": "Not listed (workshops CHF 750 each)",
+    "url": "https://ng-switzerland.ch/",
+    "source": "informatik-aktuell.de",
+    "blurb": "Independent Swiss Angular community conference near Lucerne: a day of full-day workshops on the Thursday followed by a single-track conference day, with sessions on modern Angular architectures, signal state and AI in the development workflow.",
+    "firstSeen": "2026-12-26"
+  },
+  {
     "id": "cern-pgday-2027-geneva",
     "title": "CERN PGDay 2027",
     "date": "2027-02-12",
@@ -4620,6 +4641,28 @@
     "firstSeen": "2026-12-22"
   },
   {
+    "id": "richmond-it-forum-2027-interlaken",
+    "title": "13th Richmond IT Forum",
+    "date": "2027-04-13",
+    "endDate": "2027-04-14",
+    "city": "Interlaken (Bern)",
+    "venue": "Victoria-Jungfrau Grand Hotel & Spa, Höheweg 41",
+    "format": "Conference",
+    "topics": [
+      "AI governance",
+      "Data governance",
+      "Data leadership",
+      "Digital sovereignty",
+      "Cybersecurity"
+    ],
+    "organiser": "Richmond Events Switzerland",
+    "cost": "By invitation (free for delegates)",
+    "url": "https://richmondevents.com/find-a-forum",
+    "source": "informatik-aktuell.de",
+    "blurb": "Invitation-only one-and-a-half-day forum for Swiss CIOs and senior IT leaders, pairing a conference programme on AI governance and operationalisation, data governance and analytics, digital sovereignty and cyber risk with pre-arranged one-to-one meetings.",
+    "firstSeen": "2026-12-26"
+  },
+  {
     "id": "devopsdays-zurich-2027-winterthur",
     "title": "DevOpsDays Zurich 2027",
     "date": "2027-04-14",
@@ -4659,6 +4702,28 @@
     "source": "eventfrog.ch",
     "blurb": "Two-day, one-night symposium on the Uetliberg above Zurich for board members, CEOs, family offices and entrepreneurs, with keynotes from industry leaders, interactive sessions and business matchmaking on putting AI to work.",
     "firstSeen": "2026-12-16"
+  },
+  {
+    "id": "microsoft-frontier-tour-zurich-2027",
+    "title": "Microsoft Frontier Tour Zurich",
+    "date": "2027-04-15",
+    "endDate": "2027-04-15",
+    "time": "07:00–18:00",
+    "city": "Zurich",
+    "venue": "Messe Zürich, Wallisellenstrasse 49",
+    "format": "Conference",
+    "topics": [
+      "Applied AI",
+      "Enterprise AI",
+      "Microsoft Copilot",
+      "AI adoption"
+    ],
+    "organiser": "b.telligent, with Microsoft",
+    "cost": "Free",
+    "url": "https://www.btelligent.com/en/events/microsoft-frontier-tour-zurich",
+    "source": "btelligent.com",
+    "blurb": "Free full-day Microsoft AI roadshow at Messe Zürich for business and IT decision-makers, with expert sessions, customer stories, practical business scenarios and hands-on time with Microsoft AI solutions (registration opens closer to the date).",
+    "firstSeen": "2026-12-26"
   },
   {
     "id": "fer-geneve-ia-service-rh-maitriser-prompt-session-1-2027",
