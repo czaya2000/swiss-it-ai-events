@@ -379,6 +379,27 @@
     "firstSeen": "2026-12-18"
   },
   {
+    "id": "swisspug-webinar-nl2sql-postgresql-2027-01",
+    "title": "Webinar: Lokales NL2SQL für PostgreSQL mit Data-Dictionary-Kontext",
+    "date": "2027-01-14",
+    "endDate": "2027-01-14",
+    "time": "16:00–17:00",
+    "city": "Online (CH)",
+    "format": "Webinar",
+    "topics": [
+      "PostgreSQL",
+      "Natural language to SQL",
+      "Metadata",
+      "Open-weight models"
+    ],
+    "organiser": "Swiss PostgreSQL Users Group (SwissPUG), with OST – Ostschweizer Fachhochschule",
+    "cost": "Not listed (registration by email)",
+    "url": "https://www.swisspug.org/",
+    "source": "swisspug.org",
+    "blurb": "Lukas Weibel and Prof. Stefan Keller show how they extended the psql-chat tool with open-weight models so natural-language questions become SQL locally, using the database’s own data dictionary as context.",
+    "firstSeen": "2026-12-27"
+  },
+  {
     "id": "zurich-applied-ai-club-january-meetup-2027",
     "title": "Zürich Applied AI Club — January Meetup",
     "date": "2027-01-14",
@@ -1635,6 +1656,26 @@
     "firstSeen": "2026-11-20"
   },
   {
+    "id": "gaigi-round-table-military-uses-ai-geneva-2027",
+    "title": "Round Table: Military Uses of Artificial Intelligence",
+    "date": "2027-01-26",
+    "endDate": "2027-01-26",
+    "time": "18:30",
+    "city": "Geneva",
+    "format": "Networking",
+    "topics": [
+      "AI governance",
+      "AI policy",
+      "AI safety"
+    ],
+    "organiser": "GAIGI — Geneva AI Governance Institute, with RMS+ and CHPM",
+    "cost": "Not listed (by invitation, request to attend)",
+    "url": "https://www.gaigi.org/en/events/",
+    "source": "gaigi.org",
+    "blurb": "A Chatham House Rule round table on how states and international bodies are approaching military applications of AI, held with Revue Militaire Suisse+ and the Centre d’histoire et de prospective militaires.",
+    "firstSeen": "2026-12-27"
+  },
+  {
     "id": "itu-t-fg-tida-second-meeting-geneva-2027",
     "title": "ITU-T Focus Group on Trust and Identity for Humans and Agentic AI — 2nd meeting",
     "date": "2027-01-26",
@@ -2008,6 +2049,28 @@
     "source": "Meetup",
     "blurb": "German-language hybrid community evening at The Circle: one session on moving from simply using Copilot to sustained adoption and real value, and one on Entra Conditional Access in banking, insurance and public administration.",
     "firstSeen": "2026-12-18"
+  },
+  {
+    "id": "manufacture-thinking-agents-ia-ontologie-neuchatel-session-1-2027",
+    "title": "Workshop Manufacture Thinking — Agents IA & Ontologie (Session 1)",
+    "date": "2027-01-28",
+    "endDate": "2027-01-28",
+    "time": "12:00–14:00",
+    "city": "Neuchâtel",
+    "venue": "Microcity, Rue Pierre-à-Mazel 39, 3e étage",
+    "format": "Workshop",
+    "topics": [
+      "AI agents",
+      "Ontologies",
+      "Data governance",
+      "Industry 4.0"
+    ],
+    "organiser": "Manufacture Thinking, with Micronarc",
+    "cost": "Free, lunch included (session fully booked)",
+    "url": "https://micronarc.ch/event/workshop-manufacture-thinking-la-seconde-digitalisation-des-entreprises-agents-ia-ontologie/",
+    "source": "micronarc.ch",
+    "blurb": "A hands-on lunchtime workshop for Romandy industrial SMEs on moving from collecting data to extracting knowledge: a demonstration of AI agents, an introduction to ontologies as a map of company knowledge, and an exercise applying both to your own organisation.",
+    "firstSeen": "2026-12-27"
   },
   {
     "id": "ost-generative-ai-agentic-systems-rapperswil-2027",
@@ -2385,6 +2448,27 @@
     "firstSeen": "2026-11-21"
   },
   {
+    "id": "le-tout-connecte-2027-delemont",
+    "title": "Le Tout Connecté 2027 — Du micron à l’algorithme",
+    "date": "2027-02-03",
+    "endDate": "2027-02-03",
+    "time": "18:00–20:00",
+    "city": "Delémont (Basel)",
+    "venue": "Centre de formation Strate-J, Route de Moutier 14",
+    "format": "Networking",
+    "topics": [
+      "Applied AI",
+      "Data in manufacturing",
+      "Digital transformation"
+    ],
+    "organiser": "Basel Area Business & Innovation, with the Canton of Jura",
+    "cost": "Free (registration required by 26 January 2027)",
+    "url": "https://baselarea.swiss/events/le-tout-connecte-2027/",
+    "source": "baselarea.swiss",
+    "blurb": "An evening in the Jura on where mechanical precision meets digital precision, with a keynote by Dr Badre Belabbess on data, simulation and traceability in precision manufacturing, a round table on industrial SMEs going digital, and startup pitches.",
+    "firstSeen": "2026-12-27"
+  },
+  {
     "id": "medicusdata-ai-festival-zurich-2027",
     "title": "Medicusdata AI Festival 2027",
     "date": "2027-02-03",
@@ -2615,6 +2699,28 @@
     "source": "startupticker.ch",
     "blurb": "Lunchtime online course with Evelyn Leu and Andreas Scherpel on AI-supported autonomous workflows: spotting the cases worth automating, structuring a workflow from trigger to action, and keeping control through checks, approvals and exception handling.",
     "firstSeen": "2026-12-12"
+  },
+  {
+    "id": "manufacture-thinking-agents-ia-ontologie-neuchatel-session-2-2027",
+    "title": "Workshop Manufacture Thinking — Agents IA & Ontologie (Session 2)",
+    "date": "2027-02-09",
+    "endDate": "2027-02-09",
+    "time": "12:00–14:00",
+    "city": "Neuchâtel",
+    "venue": "Microcity, Rue Pierre-à-Mazel 39, 3e étage",
+    "format": "Workshop",
+    "topics": [
+      "AI agents",
+      "Ontologies",
+      "Data governance",
+      "Industry 4.0"
+    ],
+    "organiser": "Manufacture Thinking, with Micronarc",
+    "cost": "Free, lunch included (registration required, limited places)",
+    "url": "https://micronarc.ch/event/workshop-manufacture-thinking-la-seconde-digitalisation-des-entreprises-agents-ia-ontologie-09022027/",
+    "source": "micronarc.ch",
+    "blurb": "Repeat of the Manufacture Thinking lunchtime workshop on AI agents and ontologies, for industrial SMEs that want to turn the data they already collect into usable knowledge about how their own operations work.",
+    "firstSeen": "2026-12-27"
   },
   {
     "id": "swissict-webinar-ki-tools-effizienz-2027",
@@ -3938,6 +4044,28 @@
     "firstSeen": "2026-12-07"
   },
   {
+    "id": "ddm-research-innovation-day-bern-2027",
+    "title": "DDM Research & Innovation Day",
+    "date": "2027-03-11",
+    "endDate": "2027-03-11",
+    "time": "08:45–15:45",
+    "city": "Bern",
+    "venue": "Langhans Hörsaal, Inselspital, Rosenbühlgasse 22",
+    "format": "Conference",
+    "topics": [
+      "Data governance",
+      "AI validation",
+      "Health data",
+      "Applied AI"
+    ],
+    "organiser": "Department of Digital Medicine, University of Bern",
+    "cost": "Not listed (registration required)",
+    "url": "https://www.eventbrite.com/e/ddm-research-innovation-day-tickets-2006244256578",
+    "source": "eventbrite.com",
+    "blurb": "A day of keynotes, research pitches and workshops at the Inselspital on making research data interoperable and reusable for analytics and AI, and on how AI solutions in healthcare are evaluated and validated, from performance assessment to real-world evidence.",
+    "firstSeen": "2026-12-27"
+  },
+  {
     "id": "implement-scaling-ai-use-case-factory-zurich-2027",
     "title": "Scaling AI: How to Build an AI Use Case Factory",
     "date": "2027-03-11",
@@ -4850,5 +4978,24 @@
     "source": "formations.fer-ge.ch",
     "blurb": "Half-day French-language workshop on building your own AI sales copilot: qualifying prospects, preparing meetings, drafting proposals and follow-up emails, and configuring a reusable assistant around your own sales process.",
     "firstSeen": "2026-12-23"
+  },
+  {
+    "id": "gaigi-afterwork-national-ai-policy-geneva-2027",
+    "title": "Writing a National AI Policy With a Team of Three",
+    "date": "2027-04-22",
+    "endDate": "2027-04-22",
+    "city": "Geneva",
+    "format": "Networking",
+    "topics": [
+      "AI governance",
+      "AI policy",
+      "AI strategy"
+    ],
+    "organiser": "GAIGI — Geneva AI Governance Institute",
+    "cost": "Not listed (by invitation, request to attend)",
+    "url": "https://www.gaigi.org/en/events/",
+    "source": "gaigi.org",
+    "blurb": "The sixth Road to Geneva afterwork, on what a small team can realistically do when asked to draft a country’s AI policy, for diplomatic missions and civil society under the Chatham House Rule.",
+    "firstSeen": "2026-12-27"
   }
 ]
