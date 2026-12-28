@@ -1,5 +1,26 @@
 [
   {
+    "id": "coders-only-software-craft-study-group-ai-science-2026-12-30",
+    "title": "Software Craft Study Group: The Paradox at the Heart of AI and Science",
+    "date": "2026-12-30",
+    "endDate": "2026-12-30",
+    "time": "19:00",
+    "city": "Online (CH)",
+    "venue": "Online (link visible to registered attendees)",
+    "format": "Webinar",
+    "topics": [
+      "Applied AI",
+      "AI and science",
+      "Software engineering"
+    ],
+    "organiser": "Coders Only (Zurich)",
+    "cost": "Not listed (registration required)",
+    "url": "https://www.meetup.com/coders-only/events/317851660/",
+    "source": "meetup.com",
+    "blurb": "Year-end session of the Zurich software-craft community’s remote study group: participants watch the Terence Tao interview \"The paradox at the heart of AI and science\" beforehand, then discuss what it means for engineering practice, with a short intro and plenty of open conversation.",
+    "firstSeen": "2026-12-28"
+  },
+  {
     "id": "dream-machines-robot-learning-paper-club-agentic-robotics-2027",
     "title": "Robot Learning Paper Club — The Agentic Robotics Edition",
     "date": "2027-01-07",
@@ -18,6 +39,27 @@
     "source": "luma.com",
     "blurb": "Zurich robot-learning paper club on agentic robotics, with short talks from local researchers and five-minute slots for attendees to present recent papers on LLM and VLM agents that plan and call robot skills.",
     "firstSeen": "2026-12-18"
+  },
+  {
+    "id": "applied-ai-journal-club-bern-11-january-2027",
+    "title": "Applied AI Journal Club Bern #11 — January",
+    "date": "2027-01-07",
+    "endDate": "2027-01-07",
+    "time": "17:30–18:30",
+    "city": "Bern",
+    "venue": "inpeek AG, Bogenschützenstrasse 9 (PostParc, next to the station)",
+    "format": "Meetup",
+    "topics": [
+      "Applied AI",
+      "LLMs",
+      "AI research"
+    ],
+    "organiser": "Applied AI Journal Club Bern, powered by inpeek",
+    "cost": "Not listed (registration required)",
+    "url": "https://www.meetup.com/applied-ai-journal-club-bern/events/317930986/",
+    "source": "meetup.com",
+    "blurb": "Monthly English-language journal club in Bern where everyone reads the same paper in advance and then talks it through — January takes on \"LLMs can natively read & write neural network weights\" and the idea of weight-space programming.",
+    "firstSeen": "2026-12-28"
   },
   {
     "id": "fer-geneve-masterclass-ia-2027-session-1",
@@ -2743,6 +2785,27 @@
     "firstSeen": "2026-11-24"
   },
   {
+    "id": "swiss-insurtech-hub-cyber-resilience-symposium-zurich-2027",
+    "title": "Cyber Resilience Symposium",
+    "date": "2027-02-09",
+    "endDate": "2027-02-09",
+    "time": "09:00–17:00 (coffee from 08:30)",
+    "city": "Zurich",
+    "venue": "ETH Zürich KOF, Leonhardstrasse 21",
+    "format": "Conference",
+    "topics": [
+      "AI and cybersecurity",
+      "Cyber risk",
+      "Digital sovereignty"
+    ],
+    "organiser": "Swiss InsurTech Hub",
+    "cost": "Not listed",
+    "url": "https://www.eventbrite.ch/e/cyber-resilience-symposium-tickets-2005761503651",
+    "source": "eventbrite.ch",
+    "blurb": "A day at ETH Zurich on how AI is reshaping cyber risk, opening with Arthur Gervais on how AI agents are changing cyberattacks and running on through digital sovereignty, insurability, an executive crisis simulation and roundtables.",
+    "firstSeen": "2026-12-28"
+  },
+  {
     "id": "ai-werkstatt-ai-agent-news-briefs-thalwil-2027-02",
     "title": "Build your own AI agent for news briefs and routine tasks",
     "date": "2027-02-10",
@@ -4810,6 +4873,26 @@
     "source": "devopsdays.org",
     "blurb": "Two days of talks and open spaces on DevOps, platform engineering and running software in production, held in Winterthur despite the Zurich name.",
     "firstSeen": "2026-12-20"
+  },
+  {
+    "id": "game-changer-summit-geneva-institutional-edition-2027",
+    "title": "The Game Changer Summit — Geneva (Institutional Edition)",
+    "date": "2027-04-14",
+    "endDate": "2027-04-15",
+    "time": "09:00–18:00",
+    "city": "Geneva",
+    "format": "Conference",
+    "topics": [
+      "AI governance",
+      "Technology policy",
+      "Institutional finance"
+    ],
+    "organiser": "The Game Changer (Innovation Advisory)",
+    "cost": "Not listed (tickets not yet on sale)",
+    "url": "https://thegamechanger-innovation.com/events/programme/geneva-2027",
+    "source": "thegamechanger-innovation.com",
+    "blurb": "Two-day Geneva edition of the Game Changer summit series, built around institutional finance, multilateral policy and AI governance, with keynotes, panels, an awards ceremony and networking; venue still to be announced.",
+    "firstSeen": "2026-12-28"
   },
   {
     "id": "future-symposium-2027-uetliberg-zurich",
