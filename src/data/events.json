@@ -21,6 +21,27 @@
     "firstSeen": "2026-12-28"
   },
   {
+    "id": "swisslean-ki-agenten-und-manager-2027-01-06",
+    "title": "Webinar: KI-Agenten und Manager — wie digitale Mitarbeiter im KMU entstehen",
+    "date": "2027-01-06",
+    "endDate": "2027-01-06",
+    "time": "15:30–17:00",
+    "city": "Online (CH)",
+    "venue": "Online (Microsoft Teams)",
+    "format": "Webinar",
+    "topics": [
+      "Applied AI",
+      "AI agents",
+      "SMEs"
+    ],
+    "organiser": "swissLean AG",
+    "cost": "Free",
+    "url": "https://www.swissai.ch/events/ki-agenten-und-manager-wie-digitale-mitarbeiter-im-kmu-entstehen-und-w-2",
+    "source": "swissai.ch",
+    "blurb": "German-language webinar walking through AI agents built inside Swiss SMEs by the staff who use them — what the \"digital colleagues\" actually take over, where they stop being useful, and two breaks for questions.",
+    "firstSeen": "2026-12-30"
+  },
+  {
     "id": "dream-machines-robot-learning-paper-club-agentic-robotics-2027",
     "title": "Robot Learning Paper Club — The Agentic Robotics Edition",
     "date": "2027-01-07",
@@ -291,27 +312,6 @@
     "source": "satw.ch",
     "blurb": "Afternoon conference on autonomous AI agents moving from demo to production across biotechnology, healthcare, agriculture, food and environmental science, with company keynotes, ICLS research spotlights, a podium discussion and a networking apéro; registration closes 21 December 2026.",
     "firstSeen": "2026-11-24"
-  },
-  {
-    "id": "barcamp-zurich-1-2027",
-    "title": "Barcamp Zürich #1",
-    "date": "2027-01-14",
-    "endDate": "2027-01-14",
-    "time": "18:00–22:00",
-    "city": "Zurich",
-    "venue": "Livingdocs AG, Tellstrasse 31",
-    "format": "Meetup",
-    "topics": [
-      "Applied AI",
-      "Software engineering",
-      "Unconference"
-    ],
-    "organiser": "Barcamp Zürich",
-    "cost": "Not listed",
-    "url": "https://www.meetup.com/barcamp-zurich/events/317907643/",
-    "source": "meetup.com",
-    "blurb": "First gathering of a new Zürich unconference on AI, software development and new technology: bring a topic you are curious about or a project to share, and help shape how future Barcamp Zürich evenings run.",
-    "firstSeen": "2026-12-22"
   },
   {
     "id": "ccif-mieux-decider-anticiper-ia-fribourg-2027",
@@ -688,6 +688,27 @@
     "source": "avenirsocial.ch",
     "blurb": "Full-day SocialGPT workshop for social-work professionals: open questions from the preparatory online course, a role-play through the stakeholders of an AI project, shared experience from practice, and the groundwork for professional standards on using AI in social work. Held in German.",
     "firstSeen": "2026-12-19"
+  },
+  {
+    "id": "barcamp-zurich-1-2027",
+    "title": "Barcamp Zürich #1",
+    "date": "2027-01-19",
+    "endDate": "2027-01-19",
+    "time": "18:00–20:00",
+    "city": "Zurich",
+    "venue": "Livingdocs AG, Tellstrasse 31",
+    "format": "Meetup",
+    "topics": [
+      "Applied AI",
+      "Software engineering",
+      "Unconference"
+    ],
+    "organiser": "Barcamp Zürich",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/barcamp-zurich/events/317907643/",
+    "source": "meetup.com",
+    "blurb": "First gathering of a new Zürich unconference on AI, software development and new technology: bring a topic you are curious about or a project to share, and help shape how future Barcamp Zürich evenings run.",
+    "firstSeen": "2026-12-22"
   },
   {
     "id": "ai-davos-future-of-generative-ai-dinner-2027",
@@ -2911,6 +2932,27 @@
     "firstSeen": "2026-12-26"
   },
   {
+    "id": "swisslean-ki-agenten-und-manager-2027-02-11",
+    "title": "Webinar: KI-Agenten und Manager — wie digitale Mitarbeiter im KMU entstehen",
+    "date": "2027-02-11",
+    "endDate": "2027-02-11",
+    "time": "15:30–17:00",
+    "city": "Online (CH)",
+    "venue": "Online (Microsoft Teams)",
+    "format": "Webinar",
+    "topics": [
+      "Applied AI",
+      "AI agents",
+      "SMEs"
+    ],
+    "organiser": "swissLean AG",
+    "cost": "Free",
+    "url": "https://www.swissai.ch/events/ki-agenten-und-manager-wie-digitale-mitarbeiter-im-kmu-entstehen-und-w-3",
+    "source": "swissai.ch",
+    "blurb": "Repeat of the German-language webinar on AI agents built inside Swiss SMEs by the staff who use them: what the \"digital colleagues\" take over, where they stop being useful, and two breaks for questions.",
+    "firstSeen": "2026-12-30"
+  },
+  {
     "id": "cern-pgday-2027-geneva",
     "title": "CERN PGDay 2027",
     "date": "2027-02-12",
@@ -3361,6 +3403,27 @@
     "source": "gva-ai.ch",
     "blurb": "Inaugural lecture by Prof. Yaniv Benhamou on who owns and who benefits from creative work in the age of generative AI, opened by a live music and image performance.",
     "firstSeen": "2026-12-20"
+  },
+  {
+    "id": "imd-whats-new-in-ai-masterclass-2027",
+    "title": "Masterclass: What's New in AI — The Latest Developments Leaders Need to Know",
+    "date": "2027-02-23",
+    "endDate": "2027-02-23",
+    "time": "11:00–12:00",
+    "city": "Online (CH)",
+    "venue": "Online (link sent on registration)",
+    "format": "Webinar",
+    "topics": [
+      "AI strategy",
+      "Data leadership",
+      "Digital transformation"
+    ],
+    "organiser": "IMD Business School, Lausanne",
+    "cost": "Not listed (registration required)",
+    "url": "https://www.imd.org/event/digital-transformation/2027-02-23/masterclass-information-session/",
+    "source": "imd.org",
+    "blurb": "Prof. Misiek Piskorski gives leaders a one-hour read on which recent AI developments actually matter for strategy, competitive advantage and ways of working, then helps weigh opportunity against risk and organisational readiness; a short programme introduction and Q&A follow.",
+    "firstSeen": "2026-12-30"
   },
   {
     "id": "eth-ai-club-pretrain-1-build-a-gpt-zurich-2027",
@@ -4339,6 +4402,27 @@
     "source": "staatslabor.ch",
     "blurb": "A full-day German-language basic course for public-sector staff on how language models work and how to prompt them for real tasks — long reports, letters and research — within internal guidelines and data-protection rules.",
     "firstSeen": "2026-12-07"
+  },
+  {
+    "id": "imd-ai-in-the-boardroom-masterclass-2027",
+    "title": "Masterclass: AI in the Boardroom — What Directors Need to Get Right",
+    "date": "2027-03-16",
+    "endDate": "2027-03-16",
+    "time": "12:00–13:00",
+    "city": "Online (CH)",
+    "venue": "Online (link sent on registration)",
+    "format": "Webinar",
+    "topics": [
+      "AI governance",
+      "Data leadership",
+      "AI strategy"
+    ],
+    "organiser": "IMD Business School, Lausanne",
+    "cost": "Not listed (registration required)",
+    "url": "https://www.imd.org/event/board/2027-03-16/masterclass-information-session/",
+    "source": "imd.org",
+    "blurb": "Prof. Goutam Challagalla on what AI changes for a board: the strategic questions directors should be asking beyond pilots, where AI creates value at scale, and the governance blind spots that leave accountability and risk oversight unclear.",
+    "firstSeen": "2026-12-30"
   },
   {
     "id": "ai-werkstatt-first-web-application-thalwil-2027-03",
