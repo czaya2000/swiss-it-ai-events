@@ -5230,5 +5230,235 @@
     "source": "formations.fer-ge.ch",
     "blurb": "Half-day French-language course treating cybersecurity as a leadership matter rather than an IT one, covering current threats, the opportunities and risks AI brings, a cyber-maturity self-assessment and a crisis simulation.",
     "firstSeen": "2026-12-29"
+  },
+  {
+    "id": "erni-zurich-software-engineering-architecture-of-power-2027",
+    "title": "The architecture of power",
+    "date": "2027-01-14",
+    "endDate": "2027-01-14",
+    "time": "18:00–21:00",
+    "city": "Zurich",
+    "venue": "ERNI Schweiz AG, Löwenstrasse 11",
+    "format": "Meetup",
+    "topics": [
+      "Software architecture",
+      "Engineering culture",
+      "Technical decision-making"
+    ],
+    "organiser": "Zürich Software Engineering Community by ERNI",
+    "cost": "Free (registration required, 40 places on site)",
+    "url": "https://www.meetup.com/erni-meetup-group/events/317577410/",
+    "source": "meetup.com",
+    "blurb": "English-language evening talk by independent systems architect Yevgen Nebesov on the “power loop” that keeps a team dependent on one architect, and how engineers can work out what their better architecture idea actually depends on, followed by Q&A and an apéro.",
+    "firstSeen": "2026-12-31"
+  },
+  {
+    "id": "cloudflare-community-switzerland-4-zurich-2027",
+    "title": "Cloudflare Community Switzerland #4 — New Year’s Edition",
+    "date": "2027-01-20",
+    "endDate": "2027-01-20",
+    "time": "17:30–19:30",
+    "city": "Zurich",
+    "venue": "Zurich (address shared with registered attendees)",
+    "format": "Meetup",
+    "topics": [
+      "AI agents",
+      "Cloud platforms",
+      "Developer tooling"
+    ],
+    "organiser": "Cloudflare Community Switzerland",
+    "cost": "Free (registration subject to host approval)",
+    "url": "https://luma.com/k12htl1c",
+    "source": "luma.com",
+    "blurb": "Fourth gathering of the Swiss Cloudflare community to open 2027, with a main talk, a live demo of the Cloudflare AI Agents SDK, short “what others are building” slots from attendees and open discussion over food and drinks.",
+    "firstSeen": "2026-12-31"
+  },
+  {
+    "id": "innkick-homo-promptus-leadership-ai-ready-geneva-2027",
+    "title": "Adapting, Reacting or Transforming? Is Your Leadership Team AI-Ready?",
+    "date": "2027-01-21",
+    "endDate": "2027-01-21",
+    "time": "08:30–09:30",
+    "city": "Petit-Lancy (Geneva)",
+    "venue": "Swiss School of Business and Management Geneva, Av. des Morgines 12",
+    "format": "Networking",
+    "topics": [
+      "AI strategy",
+      "Data leadership",
+      "AI adoption"
+    ],
+    "organiser": "InnKick and Homo Promptus, hosted at SSBM Geneva",
+    "cost": "Free (breakfast included, registration subject to approval)",
+    "url": "https://luma.com/gh1wstnz",
+    "source": "luma.com",
+    "blurb": "English-language business breakfast for up to 30 decision makers: two short provocations on leadership readiness and on hybrid intelligence, then peer discussion of whether an organisation is really augmenting human judgement with AI or just automating what it already did.",
+    "firstSeen": "2026-12-31"
+  },
+  {
+    "id": "socrates-conference-switzerland-2027-ilanz",
+    "title": "SoCraTes Conference Switzerland 2027",
+    "date": "2027-01-28",
+    "endDate": "2027-01-31",
+    "city": "Ilanz (Graubünden)",
+    "venue": "Haus der Begegnung, Kloster Ilanz, Klosterweg 16",
+    "format": "Conference",
+    "topics": [
+      "Software craftsmanship",
+      "Open Space",
+      "Software engineering"
+    ],
+    "organiser": "SoCraTes Switzerland (Patrick Baumgartner)",
+    "cost": "Up to CHF 600 single room / CHF 500 shared room, accommodation and meals included",
+    "url": "https://socrates-ch.org/",
+    "source": "dev.events",
+    "blurb": "Non-profit residential unconference for software crafters in the mountains of Graubünden: two Open Space days where participants set the agenda on the spot, bracketed by a welcome evening and optional Sunday workshops.",
+    "firstSeen": "2026-12-31"
+  },
+  {
+    "id": "bfh-fachtag-wirtschaft-fuersorge-ki-bern-2027",
+    "title": "Fachtag Wirtschaft und Fürsorge — Künstliche Intelligenz",
+    "date": "2027-02-04",
+    "endDate": "2027-02-04",
+    "time": "09:00–13:00",
+    "city": "Bern",
+    "venue": "BFH Departement Gesundheit, Schwarztorstrasse 48",
+    "format": "Conference",
+    "topics": [
+      "AI and society",
+      "Digital responsibility",
+      "AI governance"
+    ],
+    "organiser": "Berner Fachhochschule (BFH), Departement Wirtschaft",
+    "cost": "Not listed (registration required by 28 January 2027)",
+    "url": "https://www.bfh.ch/wirtschaft/de/aktuell/fachveranstaltungen/fachtag-wirtschaft-fuersorge-ki/",
+    "source": "bfh.ch",
+    "blurb": "German-language half-day on how AI can be made to serve people, the economy and society, opening with a keynote by Cornelia Diethelm of the Center for Digital Responsibility and continuing with a plenary debate and a roundtable of researchers and practitioners.",
+    "firstSeen": "2026-12-31"
+  },
+  {
+    "id": "kpmg-risk-controls-excellence-club-zurich-2027",
+    "title": "Risk & Controls Excellence Club — Risk Technology, Innovation & AI",
+    "date": "2027-02-09",
+    "endDate": "2027-02-09",
+    "time": "14:00–18:00",
+    "city": "Zurich",
+    "venue": "KPMG Switzerland, Badenerstrasse 172",
+    "format": "Networking",
+    "topics": [
+      "AI governance",
+      "Data privacy",
+      "Risk and compliance"
+    ],
+    "organiser": "KPMG Switzerland",
+    "cost": "Not listed (registration subject to approval)",
+    "url": "https://kpmg.com/ch/en/events/2027/02/risk-controls-zurich.html",
+    "source": "kpmg.com",
+    "blurb": "English-language afternoon for risk, audit and compliance leaders on where automation, analytics and AI actually help risk functions, with live demonstrations and peer discussion of practical implementation.",
+    "firstSeen": "2026-12-31"
+  },
+  {
+    "id": "datafterwork-march-2027-geneva",
+    "title": "DatAfterwork · March 2027 Edition",
+    "date": "2027-03-04",
+    "endDate": "2027-03-04",
+    "time": "17:30–23:00",
+    "city": "Geneva",
+    "venue": "Geneva (venue to be confirmed)",
+    "format": "Networking",
+    "topics": [
+      "Data leadership",
+      "Applied AI",
+      "Data community"
+    ],
+    "organiser": "DatAfterwork Suisse",
+    "cost": "CHF 150 incl. VAT (included for club members)",
+    "url": "https://www.datafterwork.com/en/event/datafterwork-march-2027-edition-23",
+    "source": "datafterwork.com",
+    "blurb": "Geneva edition of the bilingual data-and-AI club evening for in-house practitioners, consultants and independents to talk shop among peers without commercial pitching; programme announced closer to the date.",
+    "firstSeen": "2026-12-31"
+  },
+  {
+    "id": "datafterwork-april-2027-lausanne",
+    "title": "DatAfterwork · April 2027 Edition",
+    "date": "2027-04-22",
+    "endDate": "2027-04-22",
+    "time": "17:30–23:00",
+    "city": "Lausanne",
+    "venue": "Lausanne (venue to be confirmed)",
+    "format": "Networking",
+    "topics": [
+      "Data leadership",
+      "Applied AI",
+      "Data community"
+    ],
+    "organiser": "DatAfterwork Suisse",
+    "cost": "CHF 150 incl. VAT (included for club members)",
+    "url": "https://www.datafterwork.com/en/event/datafterwork-april-2027-edition-24",
+    "source": "datafterwork.com",
+    "blurb": "Lausanne edition of the data-and-AI club evening, capped at 30 selected guests, where data experts, managers and decision-makers exchange among peers in French and English; programme announced closer to the date.",
+    "firstSeen": "2026-12-31"
+  },
+  {
+    "id": "bfh-transform-2027-ki-oeffentlicher-sektor-bern",
+    "title": "TRANSFORM 2027 — KI im öffentlichen Sektor: Next Level",
+    "date": "2027-04-27",
+    "endDate": "2027-04-27",
+    "time": "09:00–17:00",
+    "city": "Bern",
+    "venue": "Rathaus Bern, Rathausplatz 2",
+    "format": "Conference",
+    "topics": [
+      "AI in public administration",
+      "AI governance",
+      "Digital sovereignty"
+    ],
+    "organiser": "Berner Fachhochschule (BFH), Institut Public Sector Transformation",
+    "cost": "CHF 450 (CHF 380 public administration and associations, CHF 120 students)",
+    "url": "https://www.bfh.ch/wirtschaft/de/aktuell/fachveranstaltungen/transform-2027/",
+    "source": "bfh.ch",
+    "blurb": "Annual BFH conference bringing about 150 people from politics, administration, business and research together on AI in public administration, alongside cybersecurity, digital identity, digital sovereignty and data protection, with Monika Simmler (HSG), Martin Jaggi (EPFL) on Apertus and Susanne Kuster of the Federal Office of Justice on Swiss AI regulation.",
+    "firstSeen": "2026-12-31"
+  },
+  {
+    "id": "bfh-ki-days-geschaeftsmodellinnovation-bern-2027",
+    "title": "KI-Days: Wie nutze ich KI für Geschäftsmodellinnovation?",
+    "date": "2027-04-29",
+    "endDate": "2027-04-29",
+    "time": "16:30–19:00",
+    "city": "Bern",
+    "venue": "BFH, Effingerstrasse 47",
+    "format": "Workshop",
+    "topics": [
+      "Generative AI",
+      "Prompt engineering",
+      "SMEs"
+    ],
+    "organiser": "Berner Fachhochschule (BFH), Think Tank «Future of Work»",
+    "cost": "Free",
+    "url": "https://www.bfh.ch/de/aktuell/fachveranstaltungen/ki-days-wie-nutze-ich-ki-fuer-geschaeftsmodellinnovation/",
+    "source": "bfh.ch",
+    "blurb": "German-language hands-on workshop with Roman Rietsche and Thiemo Wambsganss on using generative AI as a sparring partner for business-model innovation: three prompting methods, exercises for SMEs on rethinking customer needs, and a closing apéro.",
+    "firstSeen": "2026-12-31"
+  },
+  {
+    "id": "digital-ai-community-ai-breakfast-60-lucerne-2027",
+    "title": "AI Breakfast #60 — KI als Fundament statt Add-on",
+    "date": "2027-04-30",
+    "endDate": "2027-04-30",
+    "time": "07:30–09:00",
+    "city": "Lucerne",
+    "venue": "University of Lucerne, Frohburgstrasse 3",
+    "format": "Meetup",
+    "topics": [
+      "Applied AI",
+      "AI agents",
+      "SMEs"
+    ],
+    "organiser": "Digital & AI Community",
+    "cost": "Free (registration required)",
+    "url": "https://luma.com/gztzmmvy",
+    "source": "ai-community.ch",
+    "blurb": "German-language breakfast session in which serial founder and AI strategist Michael Breiter draws on his own startups and client SMEs to show how AI agents are used across marketing, sales, administration and operations, where they still fall short, and how to start.",
+    "firstSeen": "2026-12-31"
   }
 ]
