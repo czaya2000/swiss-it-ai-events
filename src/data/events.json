@@ -42,6 +42,27 @@
     "firstSeen": "2026-12-30"
   },
   {
+    "id": "bitcoin-meetup-geneva-agents-ia-2027-01",
+    "title": "Et si ton IA ne se contentait plus de répondre, mais agissait pour toi ?",
+    "date": "2027-01-06",
+    "endDate": "2027-01-06",
+    "time": "18:45–20:00",
+    "city": "Geneva",
+    "venue": "Université Ouvrière de Genève (UOG), Place des Grottes 3",
+    "format": "Meetup",
+    "topics": [
+      "AI agents",
+      "Applied AI",
+      "Automation"
+    ],
+    "organiser": "Bitcoin Meetup Geneva",
+    "cost": "Free",
+    "url": "https://www.meetup.com/bitcoin-meetup-geneva/events/318031201/",
+    "source": "meetup.com",
+    "blurb": "An evening talk in Geneva on AI agents that act rather than just answer, with live demonstrations of agent workflows, practical use cases, and a look at how to keep your own data under control.",
+    "firstSeen": "2027-01-01"
+  },
+  {
     "id": "dream-machines-robot-learning-paper-club-agentic-robotics-2027",
     "title": "Robot Learning Paper Club — The Agentic Robotics Edition",
     "date": "2027-01-07",
@@ -228,6 +249,29 @@
     "source": "luma.com",
     "blurb": "Evening session where participants take the Swiss National AI Dialogue survey themselves with the Public AI Switzerland team, then discuss what human control over AI agents means, what sovereign AI looks like in practice and how public preferences can be turned into model behaviour.",
     "firstSeen": "2026-12-22"
+  },
+  {
+    "id": "data-ai-intelligent-cloud-rag-fabric-onelake-2027-01",
+    "title": "RAG on Fabric Data: Grounding Your Own Agent in OneLake",
+    "date": "2027-01-12",
+    "endDate": "2027-01-12",
+    "time": "18:30–20:00",
+    "city": "Online (CH)",
+    "venue": "Online (streamed on YouTube and LinkedIn; link after RSVP)",
+    "format": "Webinar",
+    "topics": [
+      "Microsoft Fabric",
+      "OneLake",
+      "RAG",
+      "AI agents",
+      "Data platform"
+    ],
+    "organiser": "Data & AI for Intelligent Cloud (Zürich), hosted by Matthias Falland",
+    "cost": "Free",
+    "url": "https://www.meetup.com/ai-and-intelligent-cloud/events/317963971/",
+    "source": "meetup.com",
+    "blurb": "Online session from the Zürich-based Data & AI for Intelligent Cloud group on building a retrieval-augmented generation setup over Microsoft Fabric, so an agent answers from your own OneLake data.",
+    "firstSeen": "2027-01-01"
   },
   {
     "id": "ai-werkstatt-ai-design-system-zurich-2027-01",
@@ -2031,6 +2075,28 @@
     "source": "swissict.ch",
     "blurb": "Repeat of the 20-minute AI strategy session with Prof. Bramwell Kaltenrieder of BFH: six proven approaches compared and a Swiss-focused standard process from AI ambition to use-case prioritisation and scaling.",
     "firstSeen": "2026-11-24"
+  },
+  {
+    "id": "tfz-start-up-insights-2027-cham",
+    "title": "tfz Start-Up Insights 2027 — Beyond Traditional Computing",
+    "date": "2027-01-27",
+    "endDate": "2027-01-27",
+    "time": "08:30–13:30",
+    "city": "Cham (Zug)",
+    "venue": "Lorzensaal, Dorfplatz 3",
+    "format": "Conference",
+    "topics": [
+      "Quantum computing",
+      "Neuromorphic computing",
+      "Photonic computing",
+      "Deep tech"
+    ],
+    "organiser": "Technologieforum Zug (tfz)",
+    "cost": "Free for tfz members, CHF 110 non-members (CHF 65 early bird), CHF 290 consultants",
+    "url": "https://tfz.ch/de/event/public-50271-tfz-startup-27",
+    "source": "tfz.ch",
+    "blurb": "Morning conference in Cham where curated start-ups pitch their technology to more than 200 decision-makers under the theme “Beyond Traditional Computing” — quantum, neuromorphic and photonic computing — followed by pre-matched Collaboration Talks and hands-on show cases.",
+    "firstSeen": "2027-01-01"
   },
   {
     "id": "ai-agents-for-science-zurich-january-2027",
@@ -5439,6 +5505,29 @@
     "source": "bfh.ch",
     "blurb": "German-language hands-on workshop with Roman Rietsche and Thiemo Wambsganss on using generative AI as a sparring partner for business-model innovation: three prompting methods, exercises for SMEs on rethinking customer needs, and a closing apéro.",
     "firstSeen": "2026-12-31"
+  },
+  {
+    "id": "uphill-conf-2027-bern",
+    "title": "Uphill Conf 2027 — AI in Production",
+    "date": "2027-04-29",
+    "endDate": "2027-04-30",
+    "time": "09:00",
+    "city": "Wabern (Bern)",
+    "venue": "Gurten — Park im Grünen, Pavillon",
+    "format": "Conference",
+    "topics": [
+      "Applied AI",
+      "Agentic workflows",
+      "RAG",
+      "LLM observability",
+      "Software engineering"
+    ],
+    "organiser": "Uphill Conf (Communite, Bern), with Schaltstelle, Peak Scale and Software Catering",
+    "cost": "Student tickets CHF 250; regular conference and workshop tickets via the ticket shop (CHF 160 off when booking both, until 31 January)",
+    "url": "https://uphillconf.com/",
+    "source": "uphillconf.com",
+    "blurb": "Two days on the Gurten above Bern about AI in production for software engineers: a full workshop day on agents, agent harnesses and AI product design patterns, then a conference day of talks covering small models, MCP, coding agents, guardrails, evals and LLM observability.",
+    "firstSeen": "2027-01-01"
   },
   {
     "id": "digital-ai-community-ai-breakfast-60-lucerne-2027",
