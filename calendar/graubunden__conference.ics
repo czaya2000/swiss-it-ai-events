@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Swiss Data Events//Calendar feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Swiss Data Events – Graubünden – Conference
+X-WR-CALDESC:Upcoming AI and data events in Switzerland\, from swissdataeve
+ nts.ch
+X-WR-TIMEZONE:Europe/Zurich
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Zurich
+X-LIC-LOCATION:Europe/Zurich
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19810329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19961027T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:socrates-conference-switzerland-2027-ilanz@swissdataevents.ch
+DTSTAMP:20270102T120910Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270201
+SUMMARY:SoCraTes Conference Switzerland 2027
+LOCATION:Haus der Begegnung\, Kloster Ilanz\, Klosterweg 16\, Ilanz (Graub
+ ünden)
+DESCRIPTION:Non-profit residential unconference for software crafters in th
+ e mountains of Graubünden: two Open Space days where participants set the
+  agenda on the spot\, bracketed by a welcome evening and optional Sunday w
+ orkshops.\n\nOrganiser: SoCraTes Switzerland (Patrick Baumgartner)\n\nDeta
+ ils and registration: https://swissdataevents.ch/events/socrates-conferenc
+ e-switzerland-2027-ilanz/
+URL:https://swissdataevents.ch/events/socrates-conference-switzerland-2027-
+ ilanz/
+SEQUENCE:0
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
