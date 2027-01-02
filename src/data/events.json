@@ -929,7 +929,7 @@
     "title": "Governing Global Value Flows — Business Integrity at WEF 2027",
     "date": "2027-01-19",
     "endDate": "2027-01-20",
-    "time": "10:15–16:45 on 19 January, 10:30–17:35 on 20 January",
+    "time": "10:15–16:15 on 19 January, 10:30–17:45 on 20 January",
     "city": "Davos",
     "venue": "Innovation Center Davos, Obere Strasse 22",
     "format": "Conference",
@@ -941,8 +941,8 @@
     ],
     "organiser": "FHGR Prättigau/Davos Lab (University of Applied Sciences of the Grisons) with the PRME Working Group on Anti-Corruption",
     "cost": "Free (registration required)",
-    "url": "https://www.fhgr.ch/en/forschung-und-dienstleistung/forschungslabore/praettigau-davos-lab/wef-2027/",
-    "source": "genevaaisummit.swiss",
+    "url": "https://www.fhgr.ch/forschung-und-dienstleistung/forschungslabore/praettigaudavos-lab/fhgr-davos-2027/",
+    "source": "fhgr.ch",
     "blurb": "Six English-language sessions alongside the WEF following the global flows of goods, money, carbon, influence, data and truth, and asking where AI makes companies more transparent and accountable — with slots on digital sovereignty, responsible AI and Big Tech influence on states.",
     "firstSeen": "2026-12-12"
   },
@@ -5549,5 +5549,26 @@
     "source": "ai-community.ch",
     "blurb": "German-language breakfast session in which serial founder and AI strategist Michael Breiter draws on his own startups and client SMEs to show how AI agents are used across marketing, sales, administration and operations, where they still fall short, and how to start.",
     "firstSeen": "2026-12-31"
+  },
+  {
+    "id": "bioalps-deep-dive-scale-smarter-2027",
+    "title": "Deep Dive: Scale Smarter, Not Bigger",
+    "date": "2027-01-26",
+    "endDate": "2027-01-26",
+    "time": "16:00–18:30 (start 16:15)",
+    "city": "Lausanne",
+    "venue": "EPFL Innovation Park, Building D, room Uranus",
+    "format": "Networking",
+    "topics": [
+      "Applied AI",
+      "Life sciences",
+      "Operations"
+    ],
+    "organiser": "BioAlps with Deloitte Switzerland",
+    "cost": "Free for organisations in Western Switzerland, CHF 50 for others",
+    "url": "https://bioalps.org/deep-dive-scale-smarter-not-bigger/",
+    "source": "alpict.ch",
+    "blurb": "English-language evening session on how life sciences companies can use AI to grow without doubling their costs, with talks from ONWARD Medical and Haleon, a panel with Q&A and a closing apéro.",
+    "firstSeen": "2027-01-02"
   }
 ]
